@@ -35,6 +35,7 @@ Current Items:
 * Dried Kelp
 * Glow Ink Sac
 * Raw Squid
+* Scute
 * Trident
 
 Current Structures:
