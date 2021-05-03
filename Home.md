@@ -14,7 +14,7 @@ Current Mobs:
 Current Blocks:
 * [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)
 * [Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves)
-* Coconut Sapling
+* [Coconut Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling)
 * Coral
 * Coral Blocks
 * Coral Fans
