@@ -5,7 +5,9 @@ Crabs are neutral mobs. They dig up items from sand, which Players can barter fi
 Crabs do not spawn yet.
 
 ## Drops
-Upon death, adult crabs drop 1–2‌ Exp when killed by a player or tamed wolf.
+When killed, adult crabs drop:
+* 1–3 Exp when killed by a player or tamed wolf.
+
 Like other baby animals, killing a baby crab yields no experience
 
 Crabs drop any item they have dug up or picked up and are still holding.
