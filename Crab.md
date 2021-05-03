@@ -23,7 +23,7 @@ If an adult crab is standing on a sand-like material, such as gravel or sand, ev
 
 Dig Loot Table:
 80% Weight
-> Flint - Map - Jungle Sapling - Coconut Sapling - Coconut
+> Flint - Map - Jungle Sapling - Coconut Sapling - [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)
 
 10% Weight
 > Leather Boots - Stick - Rotten Flesh - Bone - Glass Bottle - Paper
