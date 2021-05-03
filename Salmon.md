@@ -1,0 +1,18 @@
+Salmon are a type of passive fish.
+
+## Spawning
+Salmon do not spawn naturally yet. 
+
+Salmon spawn in 3 different sizes, 34% Small (NBT 'Size' 1), 51% Normal (NBT 'Size' 2), and 15% Large (NBT 'Size' 3). Using /summon, the player can spawn salmon of any size between 0-255.
+
+## Drops
+When killed, adult salmon drop:
+* 1 Raw Salmon (1 Cooked Salmon if killed while on fire)
+* 1–3 Exp when killed by a player or tamed wolf.
+* 1 Bonemeal (5% chance)
+
+## Behavior
+When outside of water, salmon flop about randomly. After 20 seconds outside of water, they will begin to suffocate.
+
+### Breeding
+Salmon can be bred using any type of vanilla seeds.
