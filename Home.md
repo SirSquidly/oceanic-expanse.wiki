@@ -5,7 +5,7 @@ Current Mobs:
 * [Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab)
 * Cod
 * Glow Squid
-* Salmon
+* [Salmon](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Salmon)
 * Pufferfish
 * Turtle
 * Drowned
