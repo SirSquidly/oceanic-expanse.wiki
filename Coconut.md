@@ -8,7 +8,7 @@ Coconuts can be mined by hand. Using any tool or sword (beside a hoe) will resul
 Every random game tick there is a 20% chance for flowering coconut leaves to spawn a coconut below it, as long as the space below is only occupied by air.
 
 ### Drops
-Crabs holding a coconut will drop it upon death. Alternatively, the player can drop or right-click a food item on the crab to attempt a barter. Bartering will only have a 50% chance to succeed.
+[Crabs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab) holding a coconut will drop it upon death. Alternatively, the player can drop or right-click a food item on the crab to attempt a barter. Bartering will only have a 50% chance to succeed.
 
 ## Usage
 Coconuts grown from flowering coconut leaves are in a hanging state, and will grow overtime. Bonemeal can be used to speed the growth of a hanging coconut up. When a coconut is at full maturity, it will fall on it's next random tick.
