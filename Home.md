@@ -37,6 +37,9 @@ Current Items:
 * Raw Squid
 * Trident
 
+Current Structures:
+* Coconut Tree
+
 Current Enchantments:
 * Waterjet
 * Impaling
