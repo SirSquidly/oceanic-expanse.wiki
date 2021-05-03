@@ -30,7 +30,7 @@ Current Blocks:
 * Turtle Egg
 
 Current Items:
-* Chlorine
+* [Chlorine](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Chlorine)
 * [Cracked Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut)
 * Dried Kelp
 * Glow Ink Sac
