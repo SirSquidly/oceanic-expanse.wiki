@@ -3,7 +3,7 @@ This Wiki is a Work-In-Progress for the mod, and is highly subject to change as 
 
 Current Mobs:
 * [Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab)
-* Cod
+* [Cod](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cod)
 * Glow Squid
 * [Salmon](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Salmon)
 * Pufferfish
