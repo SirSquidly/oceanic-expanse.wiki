@@ -1,7 +1,7 @@
 A Coconut Tree is a variant of tree grown from Coconut Saplings, and used for growing and obtaining [Coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut).
 
 ## Structure
-Coconut Tree trunks are made of Jungle logs, and spawn 5 - 7 blocks tall, sometimes feature horizontal bending similar to Acacia trees. Unlike Acacia, this bending is more likely to occur around the middle up on the tree, and can only move up to two block out. The canopy of Coconut Trees is always the same size, with a thin, hanging layer of [coconut leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves), and four flowering coconut leaves wrapping around the top trunk log.
+Coconut Tree trunks are made of Jungle logs, and spawn 5 - 7 blocks tall, sometimes feature horizontal bending similar to Acacia trees. Unlike Acacia, this bending is more likely to occur around the middle up on the tree, and can only move up to two block out. The canopy of Coconut Trees is always the same size, with a thin, hanging layer of [coconut leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves), and four [flowering coconut leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Flowering-Coconut-Leaves) wrapping around the top trunk log.
 
 ## Generation
 Coconut Trees do not yet naturally generate.
@@ -10,7 +10,7 @@ Coconut Trees do not yet naturally generate.
 Items obtained from Coconut Trees:
 * [Coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut) (grown from flowering coconut leaves, harvestable by hand or any non-tool or non-sword)
 * [Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves) (harvested using shears or a Silk Touch enchanted tool)
-* Flowering Coconut Leaves (_non-harvestable_, generates at the top leaves, nearest to the trunk)
+* [Flowering Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Flowering-Coconut-Leaves) (_non-harvestable_, generates at the top leaves, nearest to the trunk)
 * [Cracked Coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut) (harvested from a coconut using any non-hoe tool or sword, or from a coconut falling >=6 blocks)
 * Jungle Logs (harvested by hand or with a tool)
 * Jungle Planks (crafted from jungle logs)
