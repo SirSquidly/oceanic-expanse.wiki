@@ -24,8 +24,10 @@ If an adult crab is standing on a sand-like material, such as gravel or sand, ev
 Loot Table:
 80% Weight
 > Flint - Map - Jungle Sapling - Coconut Sapling - Coconut
+
 10% Weight
 > Leather Boots - Stick - Rotten Flesh - Bone - Glass Bottle - Paper
+
 5% Weight
 > Tripwire Hook - Emerald - Gold Nugget - Enchanted Fishing Rod
 
