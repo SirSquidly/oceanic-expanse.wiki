@@ -1,0 +1,13 @@
+Flowering coconut leaves are non-harvestable block that spawn as part of [coconut trees](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Tree), and grows [coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut).
+
+## Obtaining
+Flowering coconut leaves can be obtained using the creative menu or commands, but otherwise cannot be obtained in survival mode.
+
+### Breaking
+Flowering coconut leaves cannot be obtained when mined, even using shears or a Silk Touch enchanted tool.
+
+### Post-generation
+Flowering coconut leaves spawn as part of [coconut trees](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Tree) around the top log, when grown from Coconut Saplings.
+
+## Usage
+Each random tick, there is a 20% chance of spawning a [coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut) below it, as long as the space below is only occupied by air. Bonemeal can be used to imminently run this chance. 
