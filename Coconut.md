@@ -2,7 +2,7 @@ A coconut is a block affected by gravity. They grow from flowering coconut leave
 
 ## Obtaining
 ### Breaking
-Coconuts can be mined by hand. Using any tool or sword (beside a hoe) will result in it dropping two cracked coconuts, with an Axe being the fastest. If mined when not at full age, it drops nothing.
+Coconuts can be mined by hand. Using any tool or sword (beside a hoe) will result in it dropping two [cracked coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut), with an Axe being the fastest. If mined when not at full age, it drops nothing.
 
 ### Flowering coconut leaves
 Every random game tick there is a 20% chance for flowering coconut leaves to spawn a coconut below it, as long as the space below is only occupied by air.
