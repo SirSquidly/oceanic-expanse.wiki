@@ -7,7 +7,7 @@ Current Mobs:
 * Glow Squid
 * [Salmon](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Salmon)
 * Pufferfish
-* Turtle
+* [Turtle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle)
 * Drowned
 * Pickled
 
