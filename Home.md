@@ -31,7 +31,7 @@ Current Blocks:
 
 Current Items:
 * Chlorine
-* Cracked Coconut
+* [Cracked Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut)
 * Dried Kelp
 * Glow Ink Sac
 * Raw Squid
