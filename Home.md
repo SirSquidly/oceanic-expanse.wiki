@@ -1,2 +1,42 @@
 Welcome to the Oceanic-Expanse wiki!
 This Wiki is a Work-In-Progress for the mod, and is highly subject to change as elements of the mod are altered and tweaked overtime!
+
+Current Mobs:
+* [Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab)
+* Cod
+* Glow Squid
+* Salmon
+* Pufferfish
+* Turtle
+* Drowned
+* Pickled
+
+Current Blocks:
+* [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)
+* Coconut Leaves
+* Coconut Sapling
+* Coral
+* Coral Blocks
+* Coral Fans
+* Dead Coral
+* Dead Coral Blocks
+* Dead Coral Fans
+* Dried Kelp Block
+* Flowering Coconut Leaves
+* Guardian Spike
+* Kelp
+* Seagrass
+* Sea Pickle
+* Turtle Egg
+
+Current Items:
+* Chlorine
+* Cracked Coconut
+* Dried Kelp
+* Glow Ink Sac
+* Raw Squid
+* Trident
+
+Current Enchantments:
+* Waterjet
+* Impaling
