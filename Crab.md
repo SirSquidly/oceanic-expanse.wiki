@@ -21,6 +21,23 @@ Crabs are neutral, but if a player or mob attacks one, they will attack, dealing
 ### Digging
 If an adult crab is standing on a sand-like material, such as gravel or sand, every game tick there is a 1⁄1000 chance the crab will dig. Doing this, a crab will obtain a random item from a loot table, which they will carry in their claw.
 
+Loot Table:
+> Flint             80%
+> Map               80%
+> Jungle Sapling    80%
+> Coconut Sapling   80%
+> Coconut           80%
+> Leather Boots
+> Stick
+> Rotten Flesh
+> Bone
+> Glass Bottle
+> Paper 10
+> Tripwire Hook 5
+> Emerald
+> Gold Nugget
+> Enchanted Fishing Rod 5
+
 If a crab digs while already holding an item, it will remove the item.
 
 ### Crab Bartering
