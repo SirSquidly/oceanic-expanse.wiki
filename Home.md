@@ -38,7 +38,7 @@ Current Items:
 * Trident
 
 Current Structures:
-* Coconut Tree
+* [Coconut Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Tree)
 
 Current Enchantments:
 * Waterjet
