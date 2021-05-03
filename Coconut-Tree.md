@@ -1,4 +1,4 @@
-A Coconut Tree is a variant of tree grown from Coconut Saplings, and used for growing and obtaining [Coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut).
+A Coconut Tree is a variant of tree grown from [Coconut Saplings](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling), and used for growing and obtaining [Coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut).
 
 ## Structure
 Coconut Tree trunks are made of Jungle logs, and spawn 5 - 7 blocks tall, sometimes feature horizontal bending similar to Acacia trees. Unlike Acacia, this bending is more likely to occur around the middle up on the tree, and can only move up to two block out. The canopy of Coconut Trees is always the same size, with a thin, hanging layer of [coconut leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves), and four [flowering coconut leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Flowering-Coconut-Leaves) wrapping around the top trunk log.
@@ -16,4 +16,4 @@ Items obtained from Coconut Trees:
 * Jungle Planks (crafted from jungle logs)
 
 ## Breeding
-Coconut Saplings can be planted on any blocks of a sand or dirt material, such as gravel or grass blocks.
+[Coconut Saplings](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling) can be planted on any blocks of a sand or dirt material, such as gravel or grass blocks.
