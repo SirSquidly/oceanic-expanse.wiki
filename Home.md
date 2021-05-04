@@ -26,7 +26,7 @@ Current Blocks:
 * Guardian Spike
 * Kelp
 * Seagrass
-* Sea Pickle
+* [Sea Pickle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle)
 * Turtle Egg
 
 Current Items:
