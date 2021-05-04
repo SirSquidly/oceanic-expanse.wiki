@@ -3,6 +3,12 @@ Drowned are an underwater zombie variant.
 ## Spawning
 Drowned do not spawn naturally yet. 
 
+## Variants
+### Pickled
+_Main page: [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled)_
+
+Pickled are functionally identical, except they are change visually when removed from water, and can drop sea pickles.
+
 ## Drops
 When killed, drowned drop:
 * 0-2 Rotten Flesh (+1 per looting level)
