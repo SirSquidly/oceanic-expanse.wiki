@@ -9,7 +9,7 @@ Current Mobs:
 * [Salmon](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Salmon)
 * Pufferfish
 * [Turtle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle)
-* Pickled
+* [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled)
 
 Current Blocks:
 * [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)
