@@ -16,8 +16,10 @@ Coconuts grown from [flowering coconut leaves](https://github.com/SirSquidly/Oce
 A coconut placed by the player requires a supporting block below it, or it will fall to the next available block.
 
 ### Falling coconuts
-A fully aged coconut will either at a random tick, or if there is not supporting block above it, fall in the same way anvils or sand does. Coconuts make a comedic clonk sound when landing on an entity.
+A fully aged coconut will either at a random tick, or if there is not supporting block above it, fall in the same way anvils or sand does. Coconuts make a comedic clonk sound when landing on an entity⁽¹⁾.
 
-A falling coconut damages any player, mod, or item it falls on. This damage is proportional to the fall distance: each block after the first adds 1, with a cap of 19 damage. Just like the anvil, wearing a helmet reduces the damage by 1⁄4, at the cost of durability on the helmet.
+A falling coconut damages any player, mod, or item it falls on. This damage is proportional to the fall distance: each block after the first adds 1 damage⁽¹⁾, with a cap of 19 damage⁽¹⁾. Just like the anvil, wearing a helmet reduces the damage by 1⁄4, at the cost of durability on the helmet.
 
-A coconut falling from a height greater than or equal to 6 blocks will instead break upon touching the ground, dropping two cracked coconuts.
+A coconut falling from a height greater than or equal to 6 blocks⁽¹⁾ will instead break upon touching the ground, dropping two cracked coconuts.
+
+1. ↑ Features are configurable.
