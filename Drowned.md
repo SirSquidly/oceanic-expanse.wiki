@@ -7,7 +7,7 @@ Drowned do not spawn naturally yet.
 ### Pickled
 _Main page: [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled)_
 
-Pickled are functionally identical, except they are change visually when removed from water, and can drop sea pickles.
+Pickled are functionally identical, except they are change visually when removed from water, and can drop [sea pickles](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle).
 
 ## Drops
 When killed, drowned drop:
