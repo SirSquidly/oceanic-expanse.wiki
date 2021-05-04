@@ -6,7 +6,7 @@ Pickled do not spawn naturally yet.
 ## Drops
 When killed, pickled drop:
 * 0-2 Rotten Flesh (+1 per looting level)
-* 0-1 Sea Pickle (+1 per looting level)
+* 0-1 [Sea Pickle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle) (+1 per looting level)
 * 5 Exp when killed by a player or tamed wolf.
 * 1 Gold Ingot (5% chance, +1% per looting level)
 
