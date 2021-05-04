@@ -36,6 +36,7 @@ Current Items:
 * Glow Ink Sac
 * Raw Squid
 * Scute
+* Spawn Bucket
 * Trident
 
 Current Structures:
