@@ -1,7 +1,7 @@
 Salmon are a type of passive fish.
 
 ## Spawning
-Salmon do not spawn naturally yet. 
+Salmon spawn underwater in any variant of River, in groups of 1-5.
 
 Salmon spawn in 3 different sizes, 34% Small (NBT 'Size' 1), 51% Normal (NBT 'Size' 2), and 15% Large (NBT 'Size' 3). Using /summon, the player can spawn salmon of any size between 0-255.
 
