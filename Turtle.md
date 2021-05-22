@@ -1,7 +1,7 @@
 Turtles are passive mobs.
 
 ## Spawning
-Turtles do not spawn yet.
+Turtles spawn atop Sand blocks in Beach Biomes, in groups of 2 - 6. They require a light level of 8 or higher, and between Y-levels 60-67.
 
 ## Drops
 When killed, adult turtles drop:
