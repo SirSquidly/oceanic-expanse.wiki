@@ -2,7 +2,7 @@ Crabs are neutral mobs. They dig up items from sand, which Players can barter fi
 
 
 ## Spawning
-Crabs do not spawn yet.
+Crabs spawn atop sand blocks in beach biomes, in groups of 1-5.
 
 ## Drops
 When killed, adult crabs drop:
