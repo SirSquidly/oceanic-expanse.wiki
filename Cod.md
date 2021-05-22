@@ -1,7 +1,7 @@
 Cod are a type of passive fish.
 
 ## Spawning
-Cod do not spawn naturally yet. 
+Cod spawn underwater in any variant of Oceans, in groups of 3-7.
 
 ## Drops
 When killed, adult cod drop:
