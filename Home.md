@@ -39,8 +39,10 @@ Current Items:
 * Spawn Bucket
 * Trident
 
-Current Structures:
+Current Generation:
 * [Coconut Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Tree)
+* Kelp Forests
+* Shore Rocks
 
 Current Enchantments:
 * Waterjet
