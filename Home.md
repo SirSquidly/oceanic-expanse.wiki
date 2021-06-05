@@ -25,6 +25,7 @@ Current Blocks:
 * [Flowering Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Flowering-Coconut-Leaves)
 * Guardian Spike
 * Kelp
+* Sea Oats
 * Seagrass
 * [Sea Pickle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle)
 * Turtle Egg
