@@ -50,7 +50,7 @@ Current Items:
 * Barnacle Shells
 * Charm
 * [Chlorine](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Chlorine)
-* Conch
+* [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch)
 * [Cracked Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut)
 * Dried Dulse
 * Dried Kelp
