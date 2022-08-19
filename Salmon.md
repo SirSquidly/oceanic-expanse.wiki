@@ -20,5 +20,8 @@ Salmon can be bred using any type of vanilla seeds.
 ### Expansion⁽²⁾
 When feeding a Salmon using any breeding items, they will grow in size. This growth changes their hitbox and visual size, but not their health.
 
+## Entity Data
+* Size: The size of the Salmon and it's hitbox. This value is zero-based, so 0 is the smallest size.
+
 1. ↑ Features are configurable.
 2. ↑ Non-Default config, starts disabled.
