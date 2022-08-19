@@ -26,7 +26,7 @@ Current Blocks:
 * Dead Coral Fans
 * Dried Dulse Block
 * [Dried Kelp Block](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Kelp-Block)
-* Dulse
+* [Dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dulse)
 * [Flowering Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Flowering-Coconut-Leaves)
 * Guardian Spike
 * Kelp
