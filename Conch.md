@@ -7,13 +7,13 @@ A conch has a rare chance of being gathered from Shelly sand by either using a s
 The Conch's Sound is then randomly chosen.
 
 ## Usage
-When used, they play a loud horn sound, heard from _256 blocks away_(configurable).
+When used, they play a loud horn sound, heard from _256 blocks away_⁽¹⁾.
 
 The Pitch of the sound changes depending on the Player's head position, raising in pitch when looking up, and lowering when looking down. This only applies right when the sound begins, so sound pitch cannot be altered mid-playing.
 
 Sneaking while using the Conch will always play it at the base pitch.
 
-Conches have a cooldown of _~four seconds_(configurable) before they can be used again. This applies to all conches in the inventory.
+Conches have a cooldown of _~four seconds_⁽¹⁾ before they can be used again. This applies to all conches in the inventory.
 
 ## Item Data
 * sound: The registry name of the conch sound.
@@ -31,3 +31,5 @@ For example, the command:
 > /give @p oe:conch 1 0 {Sound:ambient.cave,Cooldown:0}
 
 Will give the nearest player a Conch that plays the Minecraft Cave sound, with zero cooldown.
+
+1. ↑ Features are configurable.
