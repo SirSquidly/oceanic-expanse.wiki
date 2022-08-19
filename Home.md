@@ -69,7 +69,7 @@ Current Generation:
 * Fake Frozen Ocean
 * Icebergs
 
-* [Palm Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Tree)
+* [Palm Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree)
 * Kelp Forests
 * Shell Patches
 * Shipwrecks
