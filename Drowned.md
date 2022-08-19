@@ -5,7 +5,7 @@ Drowned are an underwater zombie variant.
 Drowned spawn in Oceans and Rivers as long as there is proper darkness.
 
 ### Shipwrecks
-Drowned spawn in packs in/around Shipwrecks, with 1 pack spawning per chest. (configurable)
+Drowned spawn in packs in/around Shipwrecks, with 1 pack spawning per chest⁽¹⁾.
 
 ## Variants
 ### Pickled
@@ -13,15 +13,15 @@ _Main page: [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled
 
 Pickled are functionally identical, except they are change visually when removed from water, and can drop [sea pickles](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle).
 
-### Armored Drowned
+### Armored Drowned⁽¹⁾
 Some Drowned may spawn wearing Armor, which can be randomly enchanted. This functions in the same way [Geared Zombies](https://minecraft.fandom.com/wiki/Zombie#Geared_zombies) do.
 
 Can be disabled via Config.
 
 ## Appearance
-Bright blue parts of the Drowned's body, including the eyes and mouth, glow in the dark (configurable).
+Bright blue parts of the Drowned's body, including the eyes and mouth, glow in the dark⁽¹⁾.
 
-When in water, Drowned slightly tilt and bob their bodies (configurable).
+When in water, Drowned slightly tilt and bob their bodies⁽¹⁾.
 
 ## Drops
 When killed, drowned drop:
@@ -33,8 +33,8 @@ When killed, drowned drop:
 * Random Armor (If spawned wearing).
 
 Main Hand (Mutually Exclusive):
-* 6.25% spawn with a Trident (configurable).
-* 3.75% spawn with a Fishing Rod (configurable).
+* 6.25% spawn with a Trident⁽¹⁾.
+* 3.75% spawn with a Fishing Rod⁽¹⁾.
 
 Offhand:
 * 3% spawn with a Nautilus Shell.
@@ -46,7 +46,7 @@ Nautilus Shells always drop.
 ## Behavior
 Drowned are functionally very similar to zombies, with the exception that they prefer traveling through water, and are much faster in it. They also do not require oxygen.
 
-Drowned can step up a full block while moving in in water, but _not on land_ (configurable).
+Drowned can step up a full block while moving in in water, but _not on land_⁽¹⁾.
 
 ### Swimming
 When in water, Drowned will swim to match their target, and move in to attack. If it is day, they will keep their lower body submerged in order not to burn.
@@ -54,4 +54,6 @@ When in water, Drowned will swim to match their target, and move in to attack. I
 ### Trident Usage
 Drowned that spawn holding a Trident will use it as a ranged weapon. They move within 20 blocks of their target, and throw their trident every 1.5 seconds. This will not remove their trident, and tridents thrown by Drowned cannot be picked up.
 
-If their target is within _3 blocks_ (configurable), the Drowned will instead move to melee attack them with the Trident.
+If their target is within _3 blocks_⁽¹⁾, the Drowned will instead move to melee attack them with the Trident.
+
+1. ↑ Features are configurable.
