@@ -65,9 +65,9 @@ Current Items:
 
 Current Generation:
 * Fake Warm Ocean
- - Coral Reefs
+* Coral Reefs
 * Fake Frozen Ocean
- - Icebergs
+* Icebergs
 
 * [Palm Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Tree)
 * Kelp Forests
