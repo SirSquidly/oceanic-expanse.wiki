@@ -17,7 +17,7 @@ Blocks:
 * [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)
 * [Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves)
 * [Coconut Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling)
-* Conduit
+* [Conduit](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit)
 * Coral
 * Coral Blocks
 * Coral Fans
