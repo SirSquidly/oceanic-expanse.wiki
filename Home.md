@@ -1,7 +1,7 @@
 Welcome to the Oceanic-Expanse wiki!
 This Wiki is a Work-In-Progress for the mod, and is highly subject to change as elements of the mod are altered and tweaked overtime. _Only_ features currently in the mod are added to the wiki.
 
-Current Mobs:
+Mobs:
 * Clam
 * [Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab)
 * [Cod](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cod)
@@ -12,7 +12,7 @@ Current Mobs:
 * [Turtle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle)
 * [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled)
 
-Current Blocks:
+Blocks:
 * Blue Ice
 * [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)
 * [Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves)
@@ -64,19 +64,24 @@ Current Items:
 * Spawn Bucket
 * Trident
 
-Current Generation:
+Generation:
 * Fake Warm Ocean
 * Coral Reefs
 * Fake Frozen Ocean
 * Icebergs
-
 * [Palm Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree)
 * Kelp Forests
 * Shell Patches
 * Shipwrecks
 
-Current Enchantments:
+Enchantments:
 * Channeling
 * Impaling
 * Loyalty
 * Waterjet
+
+Mechanics:
+* Bucketting
+* Squid Flopping
+* Squid Pushing
+* Underwater Bone Mealing
