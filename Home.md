@@ -76,7 +76,7 @@ Generation:
 * Shipwrecks
 
 Effects:
-* Conduit Power
+* [Conduit Power](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit-Power)
 * Descent
 
 Enchantments:
