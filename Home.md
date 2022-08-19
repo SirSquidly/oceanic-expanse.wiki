@@ -2,6 +2,7 @@ Welcome to the Oceanic-Expanse wiki!
 This Wiki is a Work-In-Progress for the mod, and is highly subject to change as elements of the mod are altered and tweaked overtime. _Only_ features currently in the mod are added to the wiki.
 
 Current Mobs:
+* Clam
 * [Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab)
 * [Cod](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cod)
 * [Drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned)
@@ -12,39 +13,69 @@ Current Mobs:
 * [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled)
 
 Current Blocks:
+* Blue Ice
 * [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)
 * [Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves)
 * [Coconut Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling)
+* Conduit
 * Coral
 * Coral Blocks
 * Coral Fans
 * Dead Coral
 * Dead Coral Blocks
 * Dead Coral Fans
+* Dried Dulse Block
 * [Dried Kelp Block](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Kelp-Block)
 * [Flowering Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Flowering-Coconut-Leaves)
 * Guardian Spike
 * Kelp
+* Palm Logs
+* Palm Wood
+* Palm Planks
+* Palm Slab
+* Palm Stairs
+* Palm Fence
+* Palm Fence Gate
+* Palm Door
+* Shelly Sand
 * Sea Oats
+* Sea Star
 * Seagrass
 * [Sea Pickle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle)
 * Turtle Egg
+* Tube Sponge
+* Underwater Torch
 
 Current Items:
+* Barnacle Shells
+* Charm
 * [Chlorine](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Chlorine)
+* Conch
 * [Cracked Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut)
+* Dried Dulse
 * Dried Kelp
 * Glow Ink Sac
+* Heart of the Sea
+* Nautilus Shell
+* Pearl
 * Raw Squid
 * Scute
 * Spawn Bucket
 * Trident
 
 Current Generation:
-* [Coconut Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Tree)
+* Fake Warm Ocean
+ - Coral Reefs
+* Fake Frozen Ocean
+ - Icebergs
+
+* [Palm Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Tree)
 * Kelp Forests
-* Shore Rocks
+* Shell Patches
+* Shipwrecks
 
 Current Enchantments:
-* Waterjet
+* Channeling
 * Impaling
+* Loyalty
+* Waterjet
