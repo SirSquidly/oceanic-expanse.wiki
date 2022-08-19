@@ -16,7 +16,8 @@ Sneaking while using the Conch will always play it at the base pitch.
 Conches have a cooldown of _~four seconds_(configurable) before they can be used again. This applies to all conches in the inventory.
 
 ## Item Data
-sound: The registry name of the conch sound.   |   cooldown: Integer cooldown between uses.
+* sound: The registry name of the conch sound.
+* cooldown: Integer cooldown between uses.
 
 The "sound" tag is which sound the Conch plays when used. This accepts any registered sound.
 
