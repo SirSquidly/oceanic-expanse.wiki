@@ -1,4 +1,4 @@
-A conduit is a block that gives Conduit Power when active, and can attack nearby underwater hostile mobs.
+A conduit is a block that gives [Conduit Power](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit-Power) when active, and can attack nearby underwater hostile mobs.
 
 ## Obtaining
 ### Breaking
@@ -13,7 +13,7 @@ To be activated, a Conduit required a frame to be constructed around it. The fra
 * The inner 3x3x3 area to only be water or water plants
 * The outer 5x5x5 area built out of, at minimum, 12 frame blocks. _Accepted frame blocks are Prismarine and Sea Lanterns_⁽¹⁾.
 
-When active, the Conduit grants Conduit Power to any Player within range. The range of the conduit is equal to 16 blocks per each 7 blocks in the frame, and extends out in a circle centered on the Conduit. 
+When active, the Conduit grants [Conduit Power](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit-Power) to any Player within range. The range of the conduit is equal to 16 blocks per each 7 blocks in the frame, and extends out in a circle centered on the Conduit. 
 
 Active Conduits will gently bob in place, with their nautilus case open and spinning, pulling currents of water around itself and _conduit particles_⁽¹⁾. The center of the conduit is the Heart of the Sea, which _gently pulses_⁽¹⁾,
 
