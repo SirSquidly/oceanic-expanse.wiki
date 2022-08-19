@@ -16,3 +16,9 @@ When outside of water, salmon flop about randomly. After 20 seconds outside of w
 
 ### Breeding
 Salmon can be bred using any type of vanilla seeds.
+
+### Expansion⁽²⁾
+When feeding a Salmon using any breeding items, they will grow in size. This growth changes their hitbox and visual size, but not their health.
+
+1. ↑ Features are configurable.
+2. ↑ Non-Default config, starts disabled.
