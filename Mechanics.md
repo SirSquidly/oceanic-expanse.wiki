@@ -1,5 +1,5 @@
 # Bucketting
-Using a Bucket or Bucket of Water on an applicable mob lets you obtain it in a mob bucket. 
+Using a Bucket or Bucket of Water on an _applicable mob_⁽¹⁾ lets you obtain it in a mob bucket. 
 
 If the mob is named, the bucket adopts the name of the mob as "Bucket of [Name]".
 
