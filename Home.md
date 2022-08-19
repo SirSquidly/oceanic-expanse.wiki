@@ -59,6 +59,7 @@ Current Items:
 * Heart of the Sea
 * Nautilus Shell
 * Pearl
+* Potion of the Turtle Master
 * Raw Squid
 * Scute
 * Spawn Bucket
@@ -73,6 +74,10 @@ Generation:
 * Kelp Forests
 * Shell Patches
 * Shipwrecks
+
+Effects:
+* Conduit Power
+* Descent
 
 Enchantments:
 * Channeling
