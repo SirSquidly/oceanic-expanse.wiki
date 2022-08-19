@@ -2,6 +2,8 @@ Palm Logs are blocks that spawn as part of [palm trees](https://github.com/SirSq
 
 Palm Planks are crafted from Palm Logs, and can be made into Slabs, Stairs, Fences, Fence Gates, and Doors.
 
+For simplicity, all Palm blocks share this page.
+
 ## Obtaining
 ### Breaking
 Palm Woods can be mined by hand, but an axe speeds up the process.
