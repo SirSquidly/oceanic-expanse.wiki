@@ -19,3 +19,10 @@ Turtles die instantly when struck my lightning.
 
 ### Home Beach
 Adult Turtles remember the spot they spawned at. Every tick there is a 1⁄1000 chance they decide to return home.
+
+## Entity Data
+* Going_Home: If the Turtle is currently headed home.
+* Has_Egg: If the Turtle has an Egg.
+* HomePosX: The X coordinate where the turtle spawned, and will go to lay an egg.
+* HomePosY: The Y coordinate where the turtle spawned, and will go to lay an egg.
+* HomePosZ: The Z coordinate where the turtle spawned, and will go to lay an egg.
