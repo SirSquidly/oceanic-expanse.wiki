@@ -57,9 +57,11 @@ Current Items:
 * Dried Kelp
 * Glow Ink Sac
 * Heart of the Sea
+* Heavy Boots
 * Nautilus Shell
 * Pearl
 * Potion of the Turtle Master
+* Potion of Descent
 * Raw Squid
 * Scute
 * Spawn Bucket
@@ -77,7 +79,7 @@ Generation:
 
 Effects:
 * [Conduit Power](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit-Power)
-* Descent
+* [Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Descent)
 
 Enchantments:
 * Channeling
