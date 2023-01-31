@@ -23,4 +23,4 @@ If a Pickled is named `Rick` (using either a name tag or a renamed spawn egg/spa
 This skin is based on the character Rick Sanchez from Rick and Morty, and specifically reverences the 'Pickle Rick' meme.
 
 ## Trivia
-* The Pickled is based off of the Minecraft [Coral Crafters Skin Pack](https://mcstore.io/minecraft/coral-crafters-skin-pack), specifically the [Sea Pickle Wanderer](https://www.minecraft.net/nb-no/article/new-aquatic-skins-out-now) skin. The facial structure and placement of sea pickle parts are directly inspired by the skin.
+* The Pickled is based off of the Minecraft [Coral Crafters Skin Pack](https://www.minecraft.net/it-it/article/new-aquatic-skins-out-now), specifically the [Sea Pickle Wanderer](https://www.minecraft.net/it-it/article/new-aquatic-skins-out-now) skin. The facial structure and placement of sea pickle parts are directly inspired by the skin.
