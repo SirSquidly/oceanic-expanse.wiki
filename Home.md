@@ -19,10 +19,10 @@ Blocks:
 * [Coconut Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling)
 * [Conduit](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit)
 * [Coquina](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina)
-* Coquina Brick
-* Coquina Brick Slab
-* Coquina Brick Stairs
-* Coquina Brick Wall
+* [Coquina Brick](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Brick)
+* [Coquina Brick Slab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Brick)
+* [Coquina Brick Stairs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Brick)
+* [Coquina Brick Wall](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Brick)
 * Coral
 * Coral Blocks
 * Coral Fans
@@ -43,7 +43,7 @@ Blocks:
 * [Palm Fence](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
 * [Palm Fence Gate](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
 * [Palm Door](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
-* Shelly Sand
+* [Shelly Sand](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shelly-Sand)
 * Sea Oats
 * Sea Star
 * Seagrass
