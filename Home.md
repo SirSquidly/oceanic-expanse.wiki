@@ -90,6 +90,7 @@ Enchantments:
 * [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling)
 * Impaling
 * Loyalty
+* [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide)
 * Waterjet
 
 Mechanics:
