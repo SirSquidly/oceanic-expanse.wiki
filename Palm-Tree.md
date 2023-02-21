@@ -14,8 +14,8 @@ Items obtained from Palm Trees:
 * [Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves) (harvested using shears or a Silk Touch enchanted tool)
 * [Flowering Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Flowering-Coconut-Leaves) (_non-harvestable_, generates at the top leaves, nearest to the trunk)
 * [Cracked Coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut) (harvested from a coconut using any non-hoe tool or sword, or from a coconut falling >=6 blocks)
-* Palm/Jungle Logs (harvested by hand or with a tool)⁽¹⁾
-* Palm/Jungle Planks (crafted from logs)
+* [Palm](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Log)/Jungle Logs (harvested by hand or with a tool)⁽¹⁾
+* [Palm](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)/Jungle Planks (crafted from logs)
 
 ## Breeding
 [Palm Saplings](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling) can be planted on any blocks of a sand or dirt material, such as gravel or grass blocks.
