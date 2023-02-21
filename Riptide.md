@@ -8,4 +8,4 @@ The formula for the number of blocks the trident throws the user is (6.5 × leve
 If the player use riptide near a mob or another player, the trident deals throwing damage. Using riptide costs 1 durability, with an addition 1 durability per mob damaged. This damage bypasses shields.
 
 ## Incompatibilities
-Riptide is mutually exclusive with Loyalty and Channeling.
+Riptide is mutually exclusive with Loyalty and [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling).
