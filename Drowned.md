@@ -33,7 +33,7 @@ When killed, drowned drop:
 * Random Armor (If spawned wearing).
 
 Main Hand (Mutually Exclusive):
-* 6.25% spawn with a Trident⁽¹⁾.
+* 6.25% spawn with a [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)⁽¹⁾.
 * 3.75% spawn with a Fishing Rod⁽¹⁾.
 
 Offhand:
@@ -52,7 +52,7 @@ Drowned can step up a full block while moving in in water, but _not on land_⁽�
 When in water, Drowned will swim to match their target, and move in to attack. If it is day, they will keep their lower body submerged in order not to burn.
 
 ### Trident Usage
-Drowned that spawn holding a Trident will use it as a ranged weapon. They move within 20 blocks of their target, and throw their trident every 1.5 seconds. This will not remove their trident, and tridents thrown by Drowned cannot be picked up.
+Drowned that spawn holding a [trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident) will use it as a ranged weapon. They move within 20 blocks of their target, and throw their trident every 1.5 seconds. This will not remove their trident, and tridents thrown by Drowned cannot be picked up.
 
 If their target is within _3 blocks_⁽¹⁾, the Drowned will instead move to melee attack them with the Trident.
 
