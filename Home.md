@@ -35,14 +35,14 @@ Blocks:
 * [Flowering Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Flowering-Coconut-Leaves)
 * Guardian Spike
 * Kelp
-* [Palm Logs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood)
+* [Palm Logs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Log)
 * [Palm Wood](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood)
-* [Palm Planks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood)
-* [Palm Slab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood)
-* [Palm Stairs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood)
-* [Palm Fence](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood)
-* [Palm Fence Gate](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood)
-* [Palm Door](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood)
+* [Palm Planks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
+* [Palm Slab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
+* [Palm Stairs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
+* [Palm Fence](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
+* [Palm Fence Gate](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
+* [Palm Door](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
 * Shelly Sand
 * Sea Oats
 * Sea Star
