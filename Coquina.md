@@ -1,3 +1,5 @@
+![](https://i.imgur.com/yR0e5F8.png)
+
 Coquina is a block of soft limestone, found in Outcrops on beaches.
 
 ## Obtaining
