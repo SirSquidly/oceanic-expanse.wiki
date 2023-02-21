@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/LN93e0o.png)
 
-Palm Planks are crafted from Palm Logs, and can be made into Slabs, Stairs, Fences, Fence Gates, and Doors.
+Palm Planks are crafted from [Palm Logs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Log) or [Palm Wood](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood), and can be made into Slabs, Stairs, Fences, Fence Gates, and Doors.
 
 ## Obtaining
 ### Breaking
