@@ -87,7 +87,7 @@ Effects:
 * [Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Descent)
 
 Enchantments:
-* Channeling
+* [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling)
 * Impaling
 * Loyalty
 * Waterjet
