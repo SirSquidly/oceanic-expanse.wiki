@@ -1,3 +1,5 @@
+![](https://i.imgur.com/VpjEYIh.png)
+
 Dried kelp blocks are blocks used primarily for fuel or storage.
 
 ## Obtaining
