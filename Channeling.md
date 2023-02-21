@@ -11,6 +11,6 @@ or if the mob is riding a Boat or Minecart⁽¹⁾.
 Channeling tridents thrown at Iron Bars always create lightning without the need for a mob.
 
 ## Incompatibilities
-Channeling and Riptide are mutually exclusive, and cannot be combined.
+Channeling and [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide) are mutually exclusive, and cannot be combined.
 
 1. ↑ Features are configurable.
