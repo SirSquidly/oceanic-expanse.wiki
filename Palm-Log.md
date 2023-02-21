@@ -9,7 +9,7 @@ Stripped Palm Logs can be made by using an Axe on a Palm Log. This cannot be rev
 Palm Woods can be mined by hand, but an axe speeds up the process.
 
 ### Post-generation
-Palm Logs spawn as part of [palm trees](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree) when grown from Palm Saplings.
+Palm Logs spawn as part of [palm trees](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree) when grown from [Palm Saplings](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling).
 
 ## Usage
 ### Crafting Ingredient
