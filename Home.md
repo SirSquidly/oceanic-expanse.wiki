@@ -69,7 +69,7 @@ Current Items:
 * Potion of Descent
 * Scute
 * Spawn Bucket
-* Trident
+* [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)
 
 Generation:
 * Warm Oceans
