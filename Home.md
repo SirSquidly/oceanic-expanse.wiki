@@ -18,7 +18,7 @@ Blocks:
 * [Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves)
 * [Coconut Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling)
 * [Conduit](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit)
-* Coquina
+* [Coquina](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina)
 * Coquina Brick
 * Coquina Brick Slab
 * Coquina Brick Stairs
