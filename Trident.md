@@ -11,7 +11,7 @@ Tridents thrown by a player in survival mode can be picked up off the ground. If
 Tridents can only be repaired by combining them with another Trident. Combining can either be done in a crafting table (removing all enchantments) or in an Anvil, preserving the enchantments.
 
 ### Crafting
-Tridents can be crafted using 3 Guardian Spikes and 2 Prismarine Shards.
+Tridents can be crafted using 3 [Guardian Spikes](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Guardian-Spike) and 2 Prismarine Shards.
 
 ## Usage
 
