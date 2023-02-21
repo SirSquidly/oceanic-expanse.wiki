@@ -16,4 +16,4 @@ Coquina can be crafted from Barnacle Shells and Bonemeal.
 Coquina has a blast resistance of 9, putting it at the same amount as End stone.
 
 ### Crafting Ingredient
-Coquina can be crafted Coquina Brick.
+Coquina can be crafted [Coquina Brick](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Brick).
