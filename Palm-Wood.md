@@ -1,8 +1,8 @@
+![](https://i.imgur.com/GJIKYm8.png) ![](https://i.imgur.com/Fw4Nmvy.png)
+
 Palm Logs are blocks that spawn as part of [palm trees](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree).
 
-Palm Planks are crafted from Palm Logs, and can be made into Slabs, Stairs, Fences, Fence Gates, and Doors.
-
-For simplicity, all Palm blocks share this page.
+Stripped Palm Logs can be made by using an Axe on a Palm Log. This cannot be reversed.
 
 ## Obtaining
 ### Breaking
@@ -14,5 +14,3 @@ Palm Logs spawn as part of [palm trees](https://github.com/SirSquidly/Oceanic-Ex
 ## Usage
 ### Crafting Ingredient
 Palm Logs can be crafted into Palm Wood or Palm Planks.
-
-Palm Planks can be crafted into Slabs, Stairs, Fences, Fence Gates, and Doors.
