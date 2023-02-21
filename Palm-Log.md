@@ -13,5 +13,5 @@ Palm Logs spawn as part of [palm trees](https://github.com/SirSquidly/Oceanic-Ex
 
 ## Usage
 ### Crafting Ingredient
-Palm Logs can be crafted into Palm Wood or Palm Planks.
-Stripped Palm Logs can be crafted into Stripped Palm Wood or Palm Planks.
+Palm Logs can be crafted into [Palm Wood](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood) or Palm Planks.
+Stripped Palm Logs can be crafted into [Stripped Palm Wood](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood) or Palm Planks.
