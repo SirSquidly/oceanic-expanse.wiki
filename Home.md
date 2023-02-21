@@ -18,6 +18,11 @@ Blocks:
 * [Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves)
 * [Coconut Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling)
 * [Conduit](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit)
+* Coquina
+* Coquina Brick
+* Coquina Brick Slab
+* Coquina Brick Stairs
+* Coquina Brick Wall
 * Coral
 * Coral Blocks
 * Coral Fans
@@ -62,15 +67,15 @@ Current Items:
 * Pearl
 * Potion of the Turtle Master
 * Potion of Descent
-* Raw Squid
 * Scute
 * Spawn Bucket
 * Trident
 
 Generation:
-* Fake Warm Ocean
+* Warm Oceans
 * Coral Reefs
-* Fake Frozen Ocean
+* Coquina Outcrops
+* Frozen Oceans
 * Icebergs
 * [Palm Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree)
 * Kelp Forests
