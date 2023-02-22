@@ -1,4 +1,4 @@
-![dulse](https://imgur.com/1S4pB1U.gif)
+![dulse](https://imgur.com/1S4pB1U.gif) ![](https://i.imgur.com/OP5BX0K.png)
 
 
 Dulse is a seaweed that can be planted underwater, or cooked to make Dried Dulse.
