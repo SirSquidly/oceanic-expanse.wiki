@@ -50,7 +50,7 @@ Blocks:
 * [Sea Pickle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle)
 * Turtle Egg
 * Tube Sponge
-* Underwater Torch
+* [Underwater Torch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Underwater-Torch)
 
 Current Items:
 * Barnacle Shells
