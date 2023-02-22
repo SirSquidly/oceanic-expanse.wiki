@@ -1,4 +1,4 @@
-![](https://i.imgur.com/UIVHhiH.png)
+![](https://i.imgur.com/UIVHhiH.png) ![](https://i.imgur.com/lbJuGPn.png)
 
 Guardian Spikes are a rare block used in crafting [tridents](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident).
 
