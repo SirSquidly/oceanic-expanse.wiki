@@ -1,3 +1,5 @@
+![](https://i.imgur.com/WmwJc3A.png)
+
 A coconut is a block affected by gravity. They grow from [flowering coconut leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Flowering-Coconut-Leaves) on a [coconut tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Tree).
 
 ## Obtaining
