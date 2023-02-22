@@ -74,7 +74,7 @@ Current Items:
 Generation:
 * Warm Oceans
 * Coral Reefs
-* Coquina Outcrops
+* [Coquina Outcrops](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Outcrop)
 * Frozen Oceans
 * Icebergs
 * [Palm Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree)
