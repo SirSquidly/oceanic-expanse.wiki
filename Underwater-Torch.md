@@ -13,4 +13,6 @@ Underwater Torches can be crafted from a Glow Ink Sac and Iron Ingot.
 An Underwater Torch can be placed on top or on the sides of most solid blocks, exactly like a normal torch. Unlike normal torches, Underwater torches can be placed and operate underwater.
 
 ### Light
-Underwater Torches emit a light level of _14_.
+Underwater Torches emit a light level of _14_⁽¹⁾.
+
+1. ↑ Features are configurable.
