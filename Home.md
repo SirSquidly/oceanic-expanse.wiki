@@ -79,7 +79,7 @@ Generation:
 * Icebergs
 * [Palm Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree)
 * Kelp Forests
-* Shell Patches
+* [Shell Patches](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shell-Patches)
 * Shipwrecks
 
 Effects:
