@@ -1,3 +1,5 @@
+![](https://i.imgur.com/7OftVG8.png)
+
 Cracked Coconut is a food item.
 
 ## Obtaining
