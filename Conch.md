@@ -1,3 +1,5 @@
+![](https://i.imgur.com/1kMYEPU.png)
+
 A conch is a shell instrument dug from [Shelly Sand](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shelly-Sand). It has four types, each playing a unique sound when used.
 
 ## Obtaining
