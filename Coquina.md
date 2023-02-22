@@ -1,13 +1,13 @@
 ![](https://i.imgur.com/yR0e5F8.png)
 
-Coquina is a block of soft limestone, found in Outcrops on beaches.
+Coquina is a block of soft limestone, found in [coquina outcrops](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Outcrop) on beaches.
 
 ## Obtaining
 ### Breaking
 Coquina requires a pickaxe to be picked up.
 
 ### Natural generation
-Coquina spawns in Coquina Outcrops on beaches.
+Coquina spawns in [coquina outcrops](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Outcrop) on beaches.
 
 ### Crafting
 Coquina can be crafted from Barnacle Shells and Bonemeal.
