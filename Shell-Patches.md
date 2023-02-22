@@ -10,7 +10,7 @@ Shelly sand in shell patches will never generate more than 1 block deep, keeping
 ## Blocks and Items
 Items obtained from Shell Patches:
 * Shelly sand (harvested with Silk Touch)
-* Seastar (harvested by hand)
+* Sea Star (harvested by hand)
 
 
 1. ↑ Features are configurable.
