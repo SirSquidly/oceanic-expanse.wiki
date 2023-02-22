@@ -1,6 +1,6 @@
 <img src='https://i.imgur.com/McjWTMV.png' width='400'>
 
-Shell Patches are features of shelly sand and rarely seastars that generates on beaches.
+Shell Patches are features of [shelly sand](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shelly-Sand) and rarely seastars that generates on beaches.
 
 ## Generation
 Shell Patches generate on beaches, on sand blocks at or less than _2 blocks_⁽¹⁾ above sea level.
@@ -9,7 +9,7 @@ Shelly sand in shell patches will never generate more than 1 block deep, keeping
 
 ## Blocks and Items
 Items obtained from Shell Patches:
-* Shelly sand (harvested with Silk Touch)
+* [Shelly sand](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shelly-Sand) (harvested with Silk Touch)
 * Sea Star (harvested by hand)
 
 
