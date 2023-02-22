@@ -1,3 +1,5 @@
+![](https://i.imgur.com/SrJZvSX.png) ![](https://i.imgur.com/VB8rRI2.png)
+
 A trident is a weapon for both melee and ranged combat, a rare drop from [drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned) or crafted using Guardian Spikes.
 
 ## Obtaining
