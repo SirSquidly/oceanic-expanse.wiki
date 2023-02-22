@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/RA780Qb.png)
 
-Shelly Sand is a block that is found in patches on beaches. Using or breaking it with a shovel gives specific items.
+Shelly Sand is a block that is found in [shell patches](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shell-Patches) on beaches. Using or breaking it with a shovel gives specific items.
 
 ## Obtaining
 
@@ -8,7 +8,7 @@ Shelly Sand is a block that is found in patches on beaches. Using or breaking it
 Shelly Sand can only be obtained using Silk Touch enchanted tools. If mined without, it is replaced with sand and spawns its loot.
 
 ### Natural Generation
-Shelly sand generates in patches on beaches, and is more likely to generate when exposed to air.
+Shelly sand generates in [shell patches](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shell-Patches) on beaches, and is more likely to generate when exposed to air.
 
 ## Usage
 
