@@ -1,3 +1,5 @@
+<img src='https://i.imgur.com/jA9ecz3.png' width='400'>
+
 A Palm Tree (previously Coconut Trees) is a variant of tree grown from [Coconut Saplings](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling), and used for growing and obtaining [Coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut).
 
 ## Structure
