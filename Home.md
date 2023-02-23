@@ -73,7 +73,7 @@ Current Items:
 
 Generation:
 * Warm Oceans
-* Coral Reefs
+* [Coral Reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs)
 * [Coquina Outcrops](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Outcrop)
 * Frozen Oceans
 * Icebergs
