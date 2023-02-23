@@ -1,3 +1,5 @@
+<img src='https://i.imgur.com/vagn3Lx.png' width='200'>
+
 Cod are a type of passive fish.
 
 ## Spawning
