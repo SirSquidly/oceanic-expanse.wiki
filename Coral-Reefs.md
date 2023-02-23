@@ -4,7 +4,7 @@ Coral reefs are dense, vibrant features of coral generating in the middle of war
 
 
 ## Generation
-Coral reefs generate in the center of warm oceans, and are noise-based. They generate extremely dense with coral and coral fans attached to coral blocks. Sea Pickles and Seagrass also generate in coral reefs, around or atop the larger coral features.
+Coral reefs generate in the center of warm oceans, and are noise-based. They generate extremely dense with coral and coral fans attached to coral blocks. [Sea pickles](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle) and Seagrass also generate in coral reefs, around or atop the larger coral features.
 
 Larger coral features generate in 3 distinct styles, each with unique shapes and size.
 
