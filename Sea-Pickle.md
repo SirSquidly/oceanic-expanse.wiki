@@ -1,3 +1,5 @@
+<img src='https://i.imgur.com/VSm9qGf.gif' width='200'>
+
 Sea Pickles are light-emitting colonies of stationary marine animals.
 
 ## Obtaining
