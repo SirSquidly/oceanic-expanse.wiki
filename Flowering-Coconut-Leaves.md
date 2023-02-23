@@ -1,4 +1,4 @@
-Flowering coconut leaves are non-harvestable block that spawn as part of [coconut trees](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Tree), and grows [coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut).
+Flowering coconut leaves are non-harvestable block that spawn as part of [palm trees](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree), and grows [coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut).
 
 ## Obtaining
 Flowering coconut leaves can be obtained using the creative menu or commands, but otherwise cannot be obtained in survival mode.
