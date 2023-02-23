@@ -78,7 +78,7 @@ Generation:
 * Frozen Oceans
 * Icebergs
 * [Palm Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree)
-* Kelp Forests
+* [Kelp Forests](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Kelp-Forests)
 * [Shell Patches](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shell-Patches)
 * [Shipwrecks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shipwreck)
 
