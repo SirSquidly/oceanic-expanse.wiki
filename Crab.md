@@ -1,5 +1,6 @@
-Crabs are neutral mobs. They dig up items from sand, which Players can barter fish for.
+<img src='https://i.imgur.com/vpBXVsA.png' width='200'>
 
+Crabs are neutral mobs. They dig up items from sand, which Players can barter fish for.
 
 ## Spawning
 Crabs spawn atop sand blocks in beach biomes, in groups of 1-5.
