@@ -1,3 +1,5 @@
+<img src='https://i.imgur.com/S0iRxHy.png' width='300'>
+
 Salmon are a type of passive fish.
 
 ## Spawning
