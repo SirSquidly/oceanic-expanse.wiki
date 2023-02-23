@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/VSm9qGf.gif' width='200'>
+<img src='https://i.imgur.com/VSm9qGf.gif' width='200'> <img src='https://i.imgur.com/AJKNP1j.gif' width='200'>
 
 Sea Pickles are light-emitting colonies of stationary marine animals.
 
