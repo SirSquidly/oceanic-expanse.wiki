@@ -1,6 +1,6 @@
 <img src='https://i.imgur.com/jA9ecz3.png' width='400'>
 
-A Palm Tree (previously Coconut Trees) is a variant of tree grown from [Coconut Saplings](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling), and used for growing and obtaining [Coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut).
+A Palm Tree (previously Coconut Trees) is a variant of tree grown from [palm saplings](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Sapling), and used for growing and obtaining [Coconuts](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut).
 
 ## Structure
 Palm Tree trunks are made of Palm/Jungle logs⁽¹⁾, and spawn 5 - 7 blocks tall, sometimes feature horizontal bending similar to Acacia trees. Unlike Acacia, this bending is more likely to occur around the middle up on the tree, and can only move up to two block out. 
