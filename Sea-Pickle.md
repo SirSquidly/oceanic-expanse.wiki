@@ -9,6 +9,9 @@ Sea pickles can be mined instantly by hand. Each colony drops as many pickles as
 ### Drops
 [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled) drop from 0 to 2 sea pickles. Each level of looting increases the max drop by 1.
 
+### Natural Generation
+Sea pickles generate in Warm Oceans and [coral reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs), in patches on the seafloor.
+
 ## Usage
 Sea pickles can be placed atop most blocks, up to four per block.
 Underwater, Sea Pickles produce light, with one pickle producing a light level of 6, +3 per each additional pickle (so  all four pickles produce a light level of 15).
