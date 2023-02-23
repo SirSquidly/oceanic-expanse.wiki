@@ -80,7 +80,7 @@ Generation:
 * [Palm Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree)
 * Kelp Forests
 * [Shell Patches](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shell-Patches)
-* Shipwrecks
+* [Shipwrecks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shipwreck)
 
 Effects:
 * [Conduit Power](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit-Power)
