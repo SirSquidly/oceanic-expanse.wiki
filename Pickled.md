@@ -1,3 +1,5 @@
+<img src='https://i.imgur.com/rCMYTt7.png' width='200'>
+
 Pickled are a subvariant of the Zombie, being a variant of the [Drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned), sharing many similarities.
 
 ## Spawning
