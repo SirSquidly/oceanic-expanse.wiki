@@ -5,7 +5,7 @@ Kelp forests are large patches of kelp that generate in the ocean.
 
 
 ## Generation
-Kelp forests generate in all ocean biomes, except frozen oceans and in coral reefs.
+Kelp forests generate in all ocean biomes, _except_ in frozen oceans and in [coral reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs).
 
 As per their name, kelp forests are closely interconnected, usually spanning multiple chunks in waving, tendril-like patterns.
 
