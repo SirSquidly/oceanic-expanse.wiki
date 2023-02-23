@@ -5,7 +5,7 @@ Drowned are an underwater zombie variant.
 Drowned spawn in Oceans and Rivers as long as there is proper darkness.
 
 ### Shipwrecks
-Drowned spawn in packs in/around Shipwrecks, with 1 pack spawning per chest⁽¹⁾.
+Drowned spawn in packs in/around [shipwrecks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shipwreck), with 1 pack spawning per chest⁽¹⁾.
 
 ## Variants
 ### Pickled
