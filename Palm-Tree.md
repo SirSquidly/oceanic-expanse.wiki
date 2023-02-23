@@ -22,4 +22,8 @@ Items obtained from Palm Trees:
 ## Breeding
 [Palm Saplings](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling) can be planted on any blocks of a sand or dirt material, such as gravel or grass blocks.
 
+## Trivia
+* In previous versions of the mod, palm trees were simply called coconut trees, but were re-named when palm logs were created. This was so the trees, and the wood, could possibly be expanded upon or reused for other purposes.
+
+#
 1. ↑ Changes depending on Config. If Palm Wood is disabled, Jungle is used instead
