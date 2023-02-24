@@ -72,7 +72,7 @@ Current Items:
 * [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)
 
 Generation:
-* Warm Oceans
+* [Warm Oceans](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Warm-Ocean)
 * [Coral Reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs)
 * [Coquina Outcrops](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Outcrop)
 * [Frozen Oceans](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Frozen-Ocean)
