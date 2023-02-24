@@ -25,6 +25,13 @@ Crabs are neutral, but if a player or mob attacks one, they will attack, dealing
 If an adult crab is standing on a sand-like material, such as gravel or sand, every game tick there is a 1⁄1000 chance the crab will dig. Doing this, a crab will obtain a random item from a loot table, which they will carry in their claw.
 
 Dig Loot Table:
+| Item             | Weight | Chance |
+| ---------------- | ------ | ------ |
+| Flint | ⁵⁰⁄₂₃₅     | 21.28%     |
+| Map | ⁵⁰⁄₂₃₅     | 21.28%     |
+| Map | ⁵⁰⁄₂₃₅     | 21.28%     |
+| Map | ⁵⁰⁄₂₃₅     | 21.28%     |
+
 80% Weight
 > Flint - Map - Jungle Sapling - [Palm Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Sapling) - [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)
 
