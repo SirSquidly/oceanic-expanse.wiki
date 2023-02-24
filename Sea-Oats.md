@@ -4,10 +4,10 @@ Sea Oats are a non-solid, two-block tall plant blocks capable of generating sand
 ### Breaking
 Sea Oats can be obtained using Shears or Silk Touch enchanted tools. If mined without, nothing is dropped.
 
-Natural generation
+### Natural Generation
 Sea Oats generate in Beach biomes touching other blocks, so they will regularly be found touching the edges of sand.
 
-Post-generation
+### Post-generation
 Using Bonemeal on Sea Oats makes it drop an item copy.
 
 ## Usage
