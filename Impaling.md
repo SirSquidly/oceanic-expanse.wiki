@@ -6,7 +6,7 @@ Each level of Impaling adds _2.5_⁽¹⁾ extra damage per hit.
 Impaling is only applied when dealing to _aquatic mobs_⁽¹⁾, which by default includes [cod](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cod), [crabs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab), [drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned), elder guardians, glow squids, guardians, [pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled), pufferfish, [salmon](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Salmon), squids, and [turtles](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle).
 
 ## Incompatibilities
-Impaling and [waterjet](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Waterjet) are mutually exclusive, and cannot be combined.
+Impaling and [Waterjet](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Waterjet) are mutually exclusive, and cannot be combined.
 
 ***
 1. ↑ Features are configurable.
