@@ -1,4 +1,4 @@
-Impaling is a trident enchantment that increases damage dealt to aquatic mobs.
+Impaling is a [trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident) enchantment that increases damage dealt to aquatic mobs.
 
 ## Usage
 Each level of Impaling adds _2.5_⁽¹⁾ extra damage per hit.
