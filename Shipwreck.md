@@ -16,6 +16,15 @@ Shipwrecks contain up to 3 loot chests, which generate in different sections of 
 ### Supply Chest
 Supply Chests generate 1-10 stacks of items, with an additional 20% chance to have heavy boots.
 
+| Item        | Stack Size  | Weight      |
+| ----------- | ----------- | ----------- |
+| Paper       | 1-12        | 1-12        |
+| Wheat       | 8-21        | 1-12        |
+| Wheat       | 8-21        | 1-12        |
+| Wheat       | 8-21        | 1-12        |
+| Wheat       | 8-21        | 1-12        |
+| Wheat       | 8-21        | 1-12        |
+
 > Paper (1-12) - Wheat (8-21) - Carrot (4-8) - Potato (2-6) - Poisonous Potato (2-6) - Coal (2-8) - Rotten Fles (5-24) - Gunpower (1-5) - Enchanted Leather Helmet⁽ᴱ⁾ - Enchanted Leather Chestplate⁽ᴱ⁾ - Enchanted Leather Leggings⁽ᴱ⁾ - Enchanted Leather Boots⁽ᴱ⁾ - Pumpkin (1-3) - TNT (1-2)
 
 E. ↑ All enchantments are equally probably, including treasure enchantments.
