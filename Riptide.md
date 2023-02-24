@@ -1,4 +1,4 @@
-Riptide is a trident enchantment that launches the user in the direction they are facing, when wet.
+Riptide is a [trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident) enchantment that launches the user in the direction they are facing, when wet.
 
 ## Usage
 Riptide tridents can only be used when a player stands in water or when exposed to rain. When used, rather than throwing the trident, the pla, a thrown trident launches the player with it. Players can reach greater heights by throwing a Riptide trident straight upward, and travel further distances by throwing it from a higher altitude.
