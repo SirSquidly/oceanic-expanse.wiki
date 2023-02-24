@@ -40,7 +40,7 @@ A trident with the riptide enchantment can be used to propel a player using an e
 ### Enchantments
 There are 5 exclusive enchantments for the trident:
 * [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling)
-* Impaling
+* [Impaling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Impaling)
 * Loyalty
 * [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide)
 * Waterjet
