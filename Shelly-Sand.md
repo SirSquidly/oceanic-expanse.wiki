@@ -16,11 +16,14 @@ Shelly sand generates in [shell patches](https://github.com/SirSquidly/Oceanic-E
 Using or breaking Shelly Sand with a shovel will spawn and item, and convert the Shelly Sand into regular sand.
 
 Loot Table:
-50% Weight
-> Stick - Iron Nugget - Gold Nugget - Barnacle Shells
 
-10% Weight
-> Glass Bottle - Turtle Scute - [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch)
-
-5% Weight
-> Nautilus Shell
+| Item             | Weight |
+| ---------------- | ------ |
+| Stick | 50     |
+| Iron Nugget| 50     |
+| Gold Nugget| 50     |
+| Barnacle Shells| 50     |
+| Glass Bottle | 10     |
+| Turtle Scute| 10     |
+| [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch)| 10     |
+| Nautilus Shell| 5     |
