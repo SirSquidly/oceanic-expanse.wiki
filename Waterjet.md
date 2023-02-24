@@ -1,0 +1,12 @@
+Waterjet is a [trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident) enchantment that increases damage to wet mobs.
+
+## Usage
+Each level of Waterjet adds _1_⁽¹⁾ extra damage per hit.
+
+Waterjet is only applied when the hit mob is wet: either by water or rain.
+
+## Incompatibilities
+Waterjet and Impaling are mutually exclusive, and cannot be combined.
+
+***
+1. ↑ Features are configurable.
