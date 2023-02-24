@@ -1,4 +1,4 @@
-Channeling is a trident enchantment that strikes lightning.
+Channeling is a [trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident) enchantment that strikes lightning.
 
 ## Usage
 Channeling summons a lightning bolt when a mob is hit by a thrown trident, if a [thunderstorm](https://minecraft.fandom.com/wiki/Thunderstorm) is currently occurring. The mob needs to be exposed to the sky for lighting to strike.
