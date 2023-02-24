@@ -17,13 +17,13 @@ Using or breaking Shelly Sand with a shovel will spawn and item, and convert the
 
 Loot Table:
 
-| Item             | Weight |
-| ---------------- | ------ |
-| Stick | 50     |
-| Iron Nugget| 50     |
-| Gold Nugget| 50     |
-| Barnacle Shells| 50     |
-| Glass Bottle | 10     |
-| Turtle Scute| 10     |
-| [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch)| 10     |
-| Nautilus Shell| 5     |
+| Item             | Weight | Chance |
+| ---------------- | ------ | ------ |
+| Stick | ⁵⁰⁄₂₃₅     | 21.28%     |
+| Iron Nugget| ⁵⁰⁄₂₃₅     | 21.28%     |
+| Gold Nugget| ⁵⁰⁄₂₃₅     | 21.28%     |
+| Barnacle Shells| ⁵⁰⁄₂₃₅     | 21.28%     |
+| Glass Bottle | ¹⁰⁄₂₃₅     | 4.26%     |
+| Turtle Scute| ¹⁰⁄₂₃₅     | 4.26%     |
+| [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch)| ¹⁰⁄₂₃₅     | 4.26%     |
+| Nautilus Shell| ⁵⁄₂₃₅   | 2.13%     |
