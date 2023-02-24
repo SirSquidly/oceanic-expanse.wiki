@@ -8,7 +8,7 @@ Dulse is a seaweed that can be planted underwater, or cooked to make Dried Dulse
 Dulse can be mined by hand. Each growth stage of Dulse adds an additional piece when mined. 
 
 ### Natural Generation
-Dulse generates in Frozen Oceans, in patches on the seafloor.
+Dulse generates in [frozen oceans](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Frozen-Ocean), in patches on the seafloor.
 
 ## Usage
 Dulse can be placed underwater, atop any solid block.
