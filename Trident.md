@@ -43,7 +43,7 @@ There are 5 exclusive enchantments for the trident:
 * [Impaling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Impaling)
 * Loyalty
 * [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide)
-* Waterjet
+* [Waterjet](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Waterjet)
 
 Tridents also accept the vanilla enchantments:
 * Unbreaking
