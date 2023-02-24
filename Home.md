@@ -13,7 +13,7 @@ Mobs:
 * [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled)
 
 Blocks:
-* Blue Ice
+* [Blue Ice](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Blue-Ice)
 * [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)
 * [Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves)
 * [Coconut Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling)
