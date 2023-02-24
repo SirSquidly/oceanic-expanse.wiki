@@ -88,7 +88,7 @@ Effects:
 
 Enchantments:
 * [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling)
-* Impaling
+* [Impaling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Impaling)
 * Loyalty
 * [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide)
 * Waterjet
