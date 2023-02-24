@@ -12,5 +12,6 @@ Warm ocean seafloors feature patches of seagrass, kelp forests, and patches of [
 
 
 ### Coral reefs
+_Main page: [Coral Reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs)_
 
-[Coral reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs) are dense clusters of coral that generates on the seafloor of warm oceans. Kelp forests do not generate within it.
+Coral reefs are dense clusters of coral that generates on the seafloor of warm oceans. Kelp forests do not generate within it.
