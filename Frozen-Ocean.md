@@ -5,7 +5,7 @@ Frozen oceans are large, icy sections of ocean with prominent icebergs.
 Like all ocean biomes, [shipwrecks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shipwreck) and ocean monuments generate. [Kelp forests](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Kelp-Forests) do not generate in frozen oceans.
 
 ### Icebergs
-Large icebergs generate on the frozen ocean surface, made of packed ice, snow blocks, and uncommonly blue ice.
+Large icebergs generate on the frozen ocean surface, made of packed ice, snow blocks, and uncommonly [blue ice](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Blue-Ice).
 
 ### Ice sheets
 Ice sheets generate in _large, spread out_ patches of ice across frozen ocean surfaces.
