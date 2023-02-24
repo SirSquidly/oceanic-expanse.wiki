@@ -27,20 +27,21 @@ If an adult crab is standing on a sand-like material, such as gravel or sand, ev
 Dig Loot Table:
 | Item             | Weight | Chance |
 | ---------------- | ------ | ------ |
-| Flint | ⁵⁰⁄₂₃₅     | 21.28%     |
-| Map | ⁵⁰⁄₂₃₅     | 21.28%     |
-| Map | ⁵⁰⁄₂₃₅     | 21.28%     |
-| Map | ⁵⁰⁄₂₃₅     | 21.28%     |
-
-80% Weight
-> Flint - Map - Jungle Sapling - [Palm Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Sapling) - [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)
-
-10% Weight
-> Leather Boots - Stick - Rotten Flesh - Bone - Glass Bottle - Paper
-
-5% Weight
-> Tripwire Hook - Emerald - Gold Nugget - Enchanted Fishing Rod
-
+| Flint | ⁸⁰⁄₄₈₀     | 16.67%     |
+| Map | ⁸⁰⁄₄₈₀     | 16.67%     |
+| Jungle Sapling| ⁸⁰⁄₄₈₀     | 16.67%    |
+| [Palm Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Sapling) | ⁸⁰⁄₄₈₀     | 16.67%     |
+| [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut) | ⁸⁰⁄₄₈₀     | 16.67%     |
+| Leather Boots | ¹⁰⁄₄₈₀     | 2.08%     |
+| Stick | ¹⁰⁄₄₈₀      | 2.08%     |
+| Rotten Flesh | ¹⁰⁄₄₈₀      | 2.08%     |
+| Bone | ¹⁰⁄₄₈₀     | 2.08%     |
+| Glass Bottle | ¹⁰⁄₄₈₀      | 2.08%     |
+| Paper | ¹⁰⁄₄₈₀     | 2.08%     |
+| Tripwire Hook | ⁵⁄₄₈₀      | 1.04%     |
+| Emerald | ⁵⁄₄₈₀      | 1.04%     |
+| Gold Nugget | ⁵⁄₄₈₀      | 1.04%     |
+| Enchanted Fishing Rod | ⁵⁄₄₈₀      | 1.04%     |
 
 If a crab digs while already holding an item, it will remove the item.
 
