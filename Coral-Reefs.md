@@ -1,6 +1,6 @@
 <img src='https://i.imgur.com/KalEqI4.png' width='500'>
 
-Coral reefs are dense, vibrant features of coral generating in the middle of warm oceans.
+Coral reefs are dense, vibrant features of coral generating in the middle of [warm oceans](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Warm-Ocean).
 
 
 ## Generation
