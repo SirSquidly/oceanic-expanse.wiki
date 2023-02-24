@@ -1,3 +1,4 @@
+<img src='https://i.imgur.com/I3xYlcM.png'>
 
 Warm oceans are large, sandy sections of ocean that can feature [coral reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs) near their center.
 
