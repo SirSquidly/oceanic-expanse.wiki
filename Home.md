@@ -91,7 +91,7 @@ Enchantments:
 * [Impaling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Impaling)
 * Loyalty
 * [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide)
-* Waterjet
+* [Waterjet](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Waterjet)
 
 Mechanics:
 * [Bucketting](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mechanics#bucketting)
