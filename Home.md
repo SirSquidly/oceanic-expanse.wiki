@@ -75,7 +75,7 @@ Generation:
 * Warm Oceans
 * [Coral Reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs)
 * [Coquina Outcrops](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Outcrop)
-* Frozen Oceans
+* [Frozen Oceans](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Frozen-Ocean)
 * Icebergs
 * [Palm Tree](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Tree)
 * [Kelp Forests](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Kelp-Forests)
