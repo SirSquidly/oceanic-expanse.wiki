@@ -1,3 +1,5 @@
+<img src='https://i.imgur.com/yc0GPHX.gif' width='600'>
+
 A conduit is a block that gives [Conduit Power](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit-Power) when active, and can attack nearby underwater hostile mobs.
 
 ## Obtaining
