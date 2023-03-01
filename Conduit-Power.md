@@ -11,5 +11,8 @@ The level of Conduit Power(higher levels only possible through commands) directl
 All given effects are only active when the entity's head remains submerged, and are otherwise removed.
 
 ## Causes
-* [Activated Conduit](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit#activating): Grants Conduit Power I for 10 seconds, refreshed every second.
-* Charm: Grants Conduit Power I for 0.9 seconds, at a cost of 1 durability each second.
+
+| Cause     | Potency | Length | Notes | 
+| --------- | ------ | ------ | ------ |
+| [Activated Conduit](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit#activating) | I   | 0:10   | Reapplied every second within range. |
+| Charm    | I   | 0:01   | Reapplied every second, at the cost of 1 durability each time. |
