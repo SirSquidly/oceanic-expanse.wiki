@@ -13,4 +13,4 @@ If the mod Aqua Acrobatics is installed, the pull will drag the affected entity 
 
 
 ## Causes
-* Heavy Boots: Gives Descent I for 10 seconds when worn.
+* [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots): Gives Descent I for 10 seconds when worn.
