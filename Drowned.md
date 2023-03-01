@@ -39,7 +39,7 @@ Main Hand (Mutually Exclusive):
 * 3.75% spawn with a Fishing Rod⁽¹⁾.
 
 Offhand:
-* 3% spawn with a Nautilus Shell.
+* 3% spawn with a [Nautilus Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Nautilus-Shell).
 
 Any Naturally spawned equipment has a 8.5% chance (+1% per Looting Level) to drop.
 
