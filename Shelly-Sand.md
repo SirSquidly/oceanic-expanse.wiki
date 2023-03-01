@@ -26,4 +26,4 @@ Loot Table:
 | Glass Bottle | ¹⁰⁄₂₃₅     | 4.26%     |
 | Turtle Scute| ¹⁰⁄₂₃₅     | 4.26%     |
 | [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch)| ¹⁰⁄₂₃₅     | 4.26%     |
-| Nautilus Shell| ⁵⁄₂₃₅   | 2.13%     |
+| [Nautilus Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Nautilus-Shell)| ⁵⁄₂₃₅   | 2.13%     |
