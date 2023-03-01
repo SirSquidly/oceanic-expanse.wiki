@@ -63,7 +63,7 @@ Current Items:
 * [Glow Ink Sac](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Ink-Sac)
 * [Heart of the Sea](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heart-of-the-Sea)
 * [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots)
-* Nautilus Shell
+* [Nautilus Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Nautilus-Shell)
 * Pearl
 * [Potion of the Turtle Master](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-the-turtle-master)
 * [Potion of Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-descent)
