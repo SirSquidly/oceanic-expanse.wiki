@@ -70,6 +70,7 @@ Current Items:
 * Scute
 * Spawn Bucket
 * [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)
+* [Turtle Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle-Shell)
 
 Generation:
 * [Warm Oceans](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Warm-Ocean)
