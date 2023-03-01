@@ -53,7 +53,7 @@ Blocks:
 * [Underwater Torch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Underwater-Torch)
 
 Current Items:
-* Barnacle Shells
+* [Barnacle Shells](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Barnacle-Shells)
 * Charm
 * [Chlorine](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Chlorine)
 * [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch)
