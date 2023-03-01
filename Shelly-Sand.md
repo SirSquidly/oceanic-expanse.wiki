@@ -22,7 +22,7 @@ Loot Table:
 | Stick | ⁵⁰⁄₂₃₅     | 21.28%     |
 | Iron Nugget| ⁵⁰⁄₂₃₅     | 21.28%     |
 | Gold Nugget| ⁵⁰⁄₂₃₅     | 21.28%     |
-| Barnacle Shells| ⁵⁰⁄₂₃₅     | 21.28%     |
+| [Barnacle Shells](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Barnacle-Shells)| ⁵⁰⁄₂₃₅     | 21.28%     |
 | Glass Bottle | ¹⁰⁄₂₃₅     | 4.26%     |
 | Turtle Scute| ¹⁰⁄₂₃₅     | 4.26%     |
 | [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch)| ¹⁰⁄₂₃₅     | 4.26%     |
