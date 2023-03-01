@@ -65,8 +65,8 @@ Current Items:
 * [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots)
 * Nautilus Shell
 * Pearl
-* Potion of the Turtle Master
-* Potion of Descent
+* [Potion of the Turtle Master](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-the-turtle-master)
+* [Potion of Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-descent)
 * Scute
 * Spawn Bucket
 * [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)
