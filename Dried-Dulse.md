@@ -4,7 +4,7 @@ Dried Dulse is a food item. It can be crafted into [dried dulse blocks](https://
 
 ## Obtaining
 ### Smelting
-Dulse can be cooked in a furnace to create dried dulse, and creates 0.1 experience.
+[Dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dulse) can be cooked in a furnace to create dried dulse, and creates 0.1 experience.
 
 ### Crafting
 A dried dulse block can be uncrafted into dried dulse
