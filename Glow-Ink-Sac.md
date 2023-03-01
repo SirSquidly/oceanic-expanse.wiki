@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/DxNc5ay.png)
 
-A glow ink sac is an item dropped by a glow squid on death.
+A glow ink sac is an item dropped by a [glow squid](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Squid) on death.
 
 ## Obtaining
 ### Mob Drops
