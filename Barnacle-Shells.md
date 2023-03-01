@@ -14,4 +14,4 @@ Barnacle shells can be used to craft [coquina](https://github.com/SirSquidly/Oce
 Barnacle shells can be used in an anvil to repair heavy boots, restoring 25% of the total durability while preserving the enchantments.
 
 ### Brewing Ingredient
-Barnacle shells can be used to brew descent potions from an awkward potion.
+Barnacle shells can be used to brew a [potion of descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-descent) from an awkward potion.
