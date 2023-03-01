@@ -37,7 +37,7 @@ E. ↑ All enchantments are equally probably, including treasure enchantments.
 
 | Item        | Stack Size | Chance |
 | ----------- | ---------- | ------ |
-| Heavy Boots | 1          | 20%    |
+| [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots) | 1          | 20%    |
 
 #
 ### Treasure Chest
