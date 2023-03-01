@@ -12,4 +12,4 @@ A heart of the sea is exclusively found within [shipwrecks](https://github.com/S
 
 ## Usage
 ### Crafting
-A heart of the sea and 8 nautilus shells can be used to craft a [conduit](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit).
+A heart of the sea and 8 [nautilus shells](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Nautilus-Shell) can be used to craft a [conduit](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit).
