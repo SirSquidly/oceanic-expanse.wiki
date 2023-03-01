@@ -16,7 +16,7 @@ Potions of Descent are brewed using [barnacle shells](https://github.com/SirSqui
 The potion of the Turtle Master gives the Resistance and Slowness status effects at level 3 for 20 seconds when used. When enhanced with glowstone dust, the status effects are upgraded to level 5. When extended with redstone dust, the status effect lengths are doubled.
 
 ### Obtaining
-Potions of the Turtle Master are brewed using a turtle shell and an awkward potion.
+Potions of the Turtle Master are brewed using a [turtle shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle-Shell) and an awkward potion.
 
 ### Length
 Base and enhanced lenths:
