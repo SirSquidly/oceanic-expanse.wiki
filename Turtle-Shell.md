@@ -4,7 +4,7 @@ A turtle shell is a rare armor piece that applies Water Breathing when worn outs
 
 ## Obtaining
 ### Crafting
-A turtle shell is crafted from 5 turtle scute.
+A turtle shell is crafted from 5 [scute](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Scute).
 
 ## Usage
 A turtle shell is equipped in the top armor slot like any other helmet.
