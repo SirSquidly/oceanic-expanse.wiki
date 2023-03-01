@@ -7,7 +7,7 @@ Glow squids spawn underwater in deep ocean biomes below Y-30, in groups of 2-4.
 
 ## Drops
 When killed, glow squids drop:
-* 0-2 Glow ink sacs (+1 per looting level)
+* 0-2 [Glow ink sacs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Ink-Sac) (+1 per looting level)
 * 1–3 Exp when killed by a player or tamed wolf.
 
 ## Behavior
