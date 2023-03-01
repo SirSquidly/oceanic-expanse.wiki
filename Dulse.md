@@ -1,7 +1,7 @@
 ![dulse](https://imgur.com/1S4pB1U.gif) ![](https://i.imgur.com/OP5BX0K.png)
 
 
-Dulse is a seaweed that can be planted underwater, or cooked to make Dried Dulse.
+Dulse is a seaweed that can be planted underwater, or cooked to make [dried dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Dulse).
 
 ## Obtaining
 ### Breaking
@@ -20,4 +20,4 @@ Bone meal can be used on Dulse.
 Using Shears on Dulse will lock it to it's current age.
 
 ### Smelting Ingredient
-Dulse can be smelted to cook Dried Dulse.
+Dulse can be smelted to cook [dried dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Dulse).
