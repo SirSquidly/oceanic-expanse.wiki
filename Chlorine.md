@@ -1,3 +1,5 @@
+![](https://i.imgur.com/C6zBvjB.png)
+
 Chlorine is a creative mode tool used for removing Seagrass.
 
 ## Obtaining
