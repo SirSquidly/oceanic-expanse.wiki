@@ -59,7 +59,7 @@ Current Items:
 * [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch)
 * [Cracked Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut)
 * [Dried Dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Dulse)
-* [Dried Kelp]([dried kelp](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Kelp))
+* [Dried Kelp](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Kelp)
 * [Glow Ink Sac](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Ink-Sac)
 * [Heart of the Sea](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heart-of-the-Sea)
 * [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots)
