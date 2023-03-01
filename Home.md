@@ -61,7 +61,7 @@ Current Items:
 * [Dried Dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Dulse)
 * Dried Kelp
 * [Glow Ink Sac](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Ink-Sac)
-* Heart of the Sea
+* [Heart of the Sea](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heart-of-the-Sea)
 * [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots)
 * Nautilus Shell
 * Pearl
