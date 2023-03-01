@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/mQ7WcY8.png)
 
-Dried dulse blocks are blocks used primarily for fuel or storage.
+Dried dulse blocks are storage blocks made of 9 [dried dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Dulse), and can be used as fuel.
 
 ## Obtaining
 ### Breaking
