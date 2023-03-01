@@ -7,7 +7,7 @@ A conduit is a block that gives [Conduit Power](https://github.com/SirSquidly/Oc
 Conduits can be mined by hand.
 
 ### Crafting
-Conduits can be crafted using a [heart of the sea](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heart-of-the-Sea) and eight Nautilus Shells.
+Conduits can be crafted using a [heart of the sea](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heart-of-the-Sea) and eight [nautilus shells](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Nautilus-Shell).
 
 ## Usage
 ### Activating
