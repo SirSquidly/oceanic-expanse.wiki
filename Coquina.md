@@ -10,7 +10,7 @@ Coquina requires a pickaxe to be picked up.
 Coquina spawns in [coquina outcrops](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Outcrop) on beaches.
 
 ### Crafting
-Coquina can be crafted from Barnacle Shells and Bonemeal.
+Coquina can be crafted from [barnacle shells](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Barnacle-Shells) and Bonemeal.
 
 ## Usage
 Coquina has a blast resistance of 9, putting it at the same amount as End stone.
