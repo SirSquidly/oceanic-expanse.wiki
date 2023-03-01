@@ -7,7 +7,7 @@ An underwater torch is a non-solid block that emits light underwater.
 Underwater Torches can be mined and collected instantly
 
 ### Crafting
-Underwater Torches can be crafted from a Glow Ink Sac and Iron Ingot.
+Underwater Torches can be crafted from a [glow ink sac](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Ink-Sac) and Iron Ingot.
 
 ## Usage
 <img align="right" img src='https://i.imgur.com/8X0UZkB.gif' width='300'>
