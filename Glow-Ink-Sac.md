@@ -8,4 +8,4 @@ Glow  Squids drop 0-2 glow ink sacs upon death. The maximum is increased by 1 pe
 
 ## Usage
 ### Crafting
-Glow ink sacs can be used to craft underwater torches.
+Glow ink sacs can be used to craft [underwater torches](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Underwater-Torch).
