@@ -1,0 +1,17 @@
+![](https://i.imgur.com/g9xAWpD.png)
+
+Barnacle shells are an item obtained from [shelly sand](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shelly-Sand). It is used in various recipes.
+
+## Obtaining
+### Shelly Sand
+Barnacle shells have a chance of being gathered from Shelly sand by either using a shovel on, or directly digging, the block.
+
+## Usage
+### Crafting
+Barnacle shells can be used to craft [coquina](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina).
+
+### Repairing
+Barnacle shells can be used in an anvil to repair heavy boots, restoring 25% of the total durability while preserving the enchantments.
+
+### Brewing Ingredient
+Barnacle shells can be used to brew descent potions from an awkward potion.
