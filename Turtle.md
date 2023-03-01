@@ -13,6 +13,10 @@ When killed, adult turtles drop:
 
 Like other baby animals, killing a baby turtle yields no experience
 
+When a baby turtle grows into an adult, it drops:
+* 1 [Scute](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Scute)
+
+
 ## Behavior
 Turtles move slowly on land, randomly about, but move surprisingly quick when in water. Like other passive mobs, when attacked, turtles panic and flee.
 
@@ -21,6 +25,9 @@ Turtles die instantly when struck my lightning.
 
 ### Home Beach
 Adult Turtles remember the spot they spawned at. Every tick there is a 1⁄1000 chance they decide to return home.
+
+### Babies
+When a baby turtle grows into an adult, it drops a [scute](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Scute).
 
 ## Entity Data
 * Going_Home: If the Turtle is currently headed home.
