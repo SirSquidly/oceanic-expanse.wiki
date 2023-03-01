@@ -58,7 +58,7 @@ Current Items:
 * [Chlorine](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Chlorine)
 * [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch)
 * [Cracked Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut)
-* Dried Dulse
+* [Dried Dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Dulse)
 * Dried Kelp
 * Glow Ink Sac
 * Heart of the Sea
