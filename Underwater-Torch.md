@@ -1,4 +1,4 @@
-![](https://i.imgur.com/s87DN76.png)
+<img src='https://i.imgur.com/s87DN76.png' width='150'>
 
 An underwater torch is a non-solid block that emits light underwater.
 
@@ -10,6 +10,7 @@ Underwater Torches can be mined and collected instantly
 Underwater Torches can be crafted from a Glow Ink Sac and Iron Ingot.
 
 ## Usage
+<img align="right" img src='https://i.imgur.com/8X0UZkB.gif' width='300'>
 An Underwater Torch can be placed on top or on the sides of most solid blocks, exactly like a normal torch. Unlike normal torches, Underwater torches can be placed and operate underwater.
 
 ### Light
