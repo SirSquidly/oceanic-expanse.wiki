@@ -50,7 +50,5 @@ Tridents also accept the vanilla enchantments:
 * Mending
 * Curse of Vanishing
 
-
-
-
+***
 1. ↑ Features are configurable.
