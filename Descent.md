@@ -13,4 +13,10 @@ If the mod Aqua Acrobatics is installed, the pull will drag the affected entity 
 
 
 ## Causes
-* [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots): Gives Descent I for 10 seconds when worn.
+| Cause     | Potency | Length | Notes | 
+| --------- | ------ | ------ | ------ |
+| [Potion of Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-descent) | I   | 2:00   |   |
+| Splash Potion of Descent    | I   | 2:00   |    |
+| Arrow of Descent     | I  | 0:15   |    |
+| Lingering Potion of Descent | I  | 0:30   |   |
+| [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots) | I  | 0:10   | Constantly reapplied when worn, never runs out. |
