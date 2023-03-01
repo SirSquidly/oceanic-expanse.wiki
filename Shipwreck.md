@@ -61,7 +61,7 @@ Pool 2
 
 | Item             | Stack Size | Chance |
 | ---------------- | ---------- | ------ |
-| Heart of the Sea | 1          | 20%    |
+| [Heart of the Sea](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heart-of-the-Sea) | 1          | 20%    |
 
 #
 ### Map Chest
