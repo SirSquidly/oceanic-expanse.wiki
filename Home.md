@@ -6,7 +6,7 @@ Mobs:
 * [Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab)
 * [Cod](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cod)
 * [Drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned)
-* Glow Squid
+* [Glow Squid](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Squid)
 * [Salmon](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Salmon)
 * Pufferfish
 * [Turtle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle)
