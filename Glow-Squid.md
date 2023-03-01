@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/9ujhvi4.gif' width='600'>
+<img src='https://i.imgur.com/QPOpr6i.gif' width='400'>
 
 A glow squid is a bio-luminescent variant of the squid, typically in deep oceans or underground waters.
 
