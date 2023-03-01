@@ -60,7 +60,7 @@ Current Items:
 * [Cracked Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut)
 * [Dried Dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Dulse)
 * Dried Kelp
-* Glow Ink Sac
+* [Glow Ink Sac](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Ink-Sac)
 * Heart of the Sea
 * Heavy Boots
 * Nautilus Shell
