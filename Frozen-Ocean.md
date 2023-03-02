@@ -13,4 +13,4 @@ Ice sheets generate in _large, spread out_ patches of ice across frozen ocean su
 ### Seafloor
 <img align="right" img src='https://i.imgur.com/ppufihY.png' width='400'>
 
-Frozen ocean seafloors feature scattered patches of sea stars, [dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dulse), [tube sponge](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tube-Sponge), and granite chunks. The seabed is only gravel                                                                                                                 
+Frozen ocean seafloors feature scattered patches of [sea stars](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Star), [dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dulse), [tube sponge](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tube-Sponge), and granite chunks. The seabed is only gravel                                                                                                                 
