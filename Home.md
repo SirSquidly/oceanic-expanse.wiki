@@ -34,7 +34,7 @@ Blocks:
 * [Dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dulse)
 * [Flowering Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Flowering-Coconut-Leaves)
 * [Guardian Spike](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Guardian-Spike)
-* Kelp
+* [Kelp](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Kelp)
 * [Palm Logs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Log)
 * [Palm Wood](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood)
 * [Palm Planks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
