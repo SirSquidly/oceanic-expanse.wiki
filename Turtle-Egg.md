@@ -1,6 +1,6 @@
 <img src='https://i.imgur.com/s5Kn3I6.gif' width='200'> <img src='https://i.imgur.com/b8dOAvi.png' width='75'>
 
-A turtle egg is a block containing a cluster of 1-4 eggs, which hatch into baby turtles.
+A turtle egg is a block containing a cluster of 1-4 eggs, which hatch into baby [turtle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle).
 
 ## Obtaining
 ### Breaking
@@ -15,9 +15,9 @@ Turtle eggs can be placed atop most blocks, up to four per block. They do not re
 ### Trampling⁽¹⁾
 When any living entity stands atop or jumps on turtle eggs, there is a chance of one of the eggs breaking.
 
-Zombie-type mobs (such as Zombies, Zombie Pigmen, Drowned, ect) will seek out and trample turtle eggs. They will only go to turtle eggs if there are 2 blocks of air above them, and it is within a 45x7x45 area. After reaching the egg, the zombie mob will jump repeatedly on the egg, trampling _1 egg_⁽¹⁾ every ~4 seconds.
+Zombie-type mobs (such as Zombies, Zombie Pigmen, [Drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned), ect) will seek out and trample turtle eggs. They will only go to turtle eggs if there are 2 blocks of air above them, and it is within a 45x7x45 area. After reaching the egg, the zombie mob will jump repeatedly on the egg, trampling _1 egg_⁽¹⁾ every ~4 seconds.
 
-Turtles cannot trample or break turtle eggs.
+[Turtles](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned) cannot trample or break turtle eggs.
 
 ### Hatching
 If turtle eggs are atop a sand block⁽²⁾, they will slowly hatch overtime. Hatching is displayed as visible cracks on the turtle eggs, and they will hatch after cracking 3 times.
