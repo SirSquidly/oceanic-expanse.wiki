@@ -4,7 +4,7 @@ Dried Kelp is a food item that can quickly be eaten by the player. It can be cra
 
 ## Obtaining
 ### Smelting
-Kelp can be cooked in a furnace to create dried kelp, and creates 0.1 experience.
+[Kelp](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Kelp) can be cooked in a furnace to create dried kelp, and creates 0.1 experience.
 
 ### Crafting
 A dried kelp block can be uncrafted into dried kelp.
