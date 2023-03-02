@@ -48,7 +48,7 @@ Blocks:
 * [Sea Star](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Star)
 * Seagrass
 * [Sea Pickle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle)
-* Turtle Egg
+* [Turtle Egg](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle-Egg)
 * [Tube Sponge](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tube-Sponge)
 * [Underwater Torch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Underwater-Torch)
 
