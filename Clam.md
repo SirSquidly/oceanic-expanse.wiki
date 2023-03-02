@@ -3,7 +3,7 @@
 A clam is a large, passive mob that launches entities atop it.
 
 ## Spawning
-Clam spawn underwater atop sand blocks, in any ocean biome. They rare to find outside of [warm oceans](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Warm-Ocean), due to the abundance of sand in that feature.
+Clam spawn underwater atop sand blocks, in any ocean biome. They are rare to find outside of [warm oceans](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Warm-Ocean), due to the abundance of sand in that feature.
 
 ## Drops
 When killed, clams drop:
