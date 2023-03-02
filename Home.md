@@ -49,7 +49,7 @@ Blocks:
 * Seagrass
 * [Sea Pickle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle)
 * Turtle Egg
-* Tube Sponge
+* [Tube Sponge](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tube-Sponge)
 * [Underwater Torch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Underwater-Torch)
 
 Current Items:
