@@ -45,7 +45,7 @@ Blocks:
 * [Palm Door](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
 * [Shelly Sand](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shelly-Sand)
 * [Sea Oats](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Oats)
-* Sea Star
+* [Sea Star](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Star)
 * Seagrass
 * [Sea Pickle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle)
 * Turtle Egg
