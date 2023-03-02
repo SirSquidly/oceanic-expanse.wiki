@@ -1,6 +1,6 @@
 <img src='https://i.imgur.com/h894aHk.png' width='400'>
 
-Kelp forests are large patches of kelp that generate in the ocean.
+Kelp forests are large patches of [kelp](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Kelp) that generate in the ocean.
 
 
 
