@@ -27,7 +27,7 @@ When a thrown trident impacts a mob, it deals _8 damage_⁽¹⁾ and costs 1 dur
 
 When a thrown trident lands on a block, it will stick into that block. A thrown trident will activate detectors like wooden buttons or pressure plates. It can be retrieved after. 
 
-Tridents enchanted with Loyalty will, upon impacting a mob or block, fly back to the owner. The speed of its return scales with the level of Loyalty. Returning Tridents will not deal damage to mobs, and can pass through blocks._ A Loyalty Trident thrown into the void will return_⁽¹⁾ when it reaches _y -15_⁽¹⁾.
+Tridents enchanted with [Loyalty](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Loyalty) will, upon impacting a mob or block, fly back to the owner. The speed of its return scales with the level of Loyalty. Returning Tridents will not deal damage to mobs, and can pass through blocks._ A Loyalty Trident thrown into the void will return_⁽¹⁾ when it reaches _y -15_⁽¹⁾.
 
 Tridents enchanted with [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling) will strike a lightning bolt when impacting a mob or _Iron Bars_⁽¹⁾, if there is currently a thunderstorm.
 
@@ -41,7 +41,7 @@ A trident with the riptide enchantment can be used to propel a player using an e
 There are 5 exclusive enchantments for the trident:
 * [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling)
 * [Impaling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Impaling)
-* Loyalty
+* [Loyalty](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Loyalty)
 * [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide)
 * [Waterjet](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Waterjet)
 
