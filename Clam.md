@@ -20,4 +20,6 @@ When it is closed, a clam has 20 armor points. When it opens, it loses this natu
 
 A clam will react to an entity atop it, first by shaking. After 2 seconds of shaking, they will flip open, launching the entity atop it directly up into the air, before closing again. The height of the launch depends on if the clam is submerged, with 15 block underwater, or 7 blocks when out of water.
 
+A clam cannot flip open if there is a solid block directly above it.
+
 Note that the clam's launch height is heavily affected by how much water the launched entity passes through, as water slows the launched entity. So a clam in one block of water can actually throw an entity 30 blocks into the air, as the thrown entity isn't slowed by water.
