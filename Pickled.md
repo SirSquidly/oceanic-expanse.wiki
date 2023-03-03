@@ -1,5 +1,7 @@
 <img src='https://i.imgur.com/pvHM2O3.png' width='200'>
 
+
+
 Pickled are a subvariant of the Zombie, being a variant of the [Drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned), sharing many similarities.
 
 ## Spawning
@@ -13,6 +15,7 @@ When killed, pickled drop:
 * 1 Gold Ingot (5% chance, +1% per looting level)
 
 ## Behavior
+<img align="right"  img src='https://i.imgur.com/p6FJqxI.gif' width='200'>
 Pickled function identically to [drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned), and thus very similarly to Zombies. Thy prefer traveling through water, not requiring oxygen, and moving faster than normal mobs in it.
 
 When outside of water or rain, the glowing green intestines of the pickles retract, and the Pickled begins to shake.
