@@ -10,6 +10,7 @@ When killed, clams drop:
 * 1–3 Exp when killed by a player or tamed wolf.
 
 ## Behavior
+<img align="right" img src='https://i.imgur.com/Gjqhm1i.gif' width='200'>
 Clams occasionally open, if there are no entities within a 7x7x7 area, beside other clams.
 
 When it is closed, a clam has 20 armor points. When it opens, it loses this natural armor and takes damage as normal.
