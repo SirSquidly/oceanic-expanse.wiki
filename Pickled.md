@@ -16,6 +16,7 @@ When killed, pickled drop:
 
 ## Behavior
 <img align="right"  img src='https://i.imgur.com/p6FJqxI.gif' width='200'>
+
 Pickled function identically to [drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned), and thus very similarly to Zombies. Thy prefer traveling through water, not requiring oxygen, and moving faster than normal mobs in it.
 
 When outside of water or rain, the glowing green intestines of the pickles retract, and the Pickled begins to shake.
