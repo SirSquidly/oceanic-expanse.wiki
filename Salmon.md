@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/S0iRxHy.png' width='300'>
+<img src='https://i.imgur.com/EX9hQU8.gif' width='300'>
 
 Salmon are a type of passive fish.
 
