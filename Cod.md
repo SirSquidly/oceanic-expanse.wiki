@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/vagn3Lx.png' width='200'>
+<img src='https://i.imgur.com/thO3Xcs.gif' width='200'>
 
 Cod are a type of passive fish.
 
