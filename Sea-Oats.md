@@ -1,4 +1,4 @@
-<img src='https://i.imgur.com/FvsYTlb.png' width='100'> <img src='https://i.imgur.com/CqRQ4fC.png' width='100'>
+<img src='https://i.imgur.com/FvsYTlb.png' width='100'> <img src='https://i.imgur.com/CqRQ4fC.png' width='100'> <img src='https://i.imgur.com/HOYpl63.png' width='75'>
 
 
 Sea Oats are a non-solid, plant blocks. They come in short and tall variants, with the tall variants capable of generating sand⁽²⁾.
