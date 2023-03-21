@@ -6,6 +6,13 @@ If the mob is named, the bucket adopts the name of the mob as "Bucket of [Name]"
 # Squid Flopping
 Outside of water, in the same way Fish do, Squids will begin flopping about trying to get back into water. The rate of their flopping increases when they run out of air and begin suffocating.
 
+# Squid Inking
+When a Squid is attacked, it will spawn a cloud of ink particles. This cloud comes out of the bottom of the squid, at the mouth. Any entity within the cloud is given Blindness for _5_⁽¹⁾ seconds.
+
+Baby Squids produce _less_ ink, and cannot cause blindness.
+
+Glow Squids (and Glow Squid Babies) have a custom colored ink.
+
 # Squid Pushing
 Using an empty hand on a Squid outside of water allows the player to give it a push. This is so Players can actually help said squids, as physically walking it it doesn't... work. Weird Vanilla Bug.
 
