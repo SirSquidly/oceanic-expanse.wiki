@@ -15,6 +15,9 @@ _Main page: [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled
 
 Pickled are functionally identical, except they are change visually when removed from water, and can drop [sea pickles](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle).
 
+### Drowned Captains⁽¹⁾
+Some drowned spawn as special 'captains', which have _unique textures_⁽¹⁾ and functionality. Drowned Captains feature _double_⁽¹⁾ the health of a regular drowned, will always pickup items, will always spawn with a Trident and Conch, and can summon more drowned.
+
 ### Armored Drowned⁽¹⁾
 Some Drowned may spawn wearing Armor, which can be randomly enchanted. This functions in the same way [Geared Zombies](https://minecraft.fandom.com/wiki/Zombie#Geared_zombies) do.
 
@@ -28,18 +31,19 @@ When in water, Drowned slightly tilt and bob their bodies⁽¹⁾.
 ## Drops
 When killed, drowned drop:
 * 0-2 Rotten Flesh (+1 per looting level)
-* 5 Exp when killed by a player or tamed wolf.
+* 5 Exp + 1-3 per equipment (+6 if a Captain or Baby)
 * 1 Gold Ingot (5% chance, +1% per looting level)
 
 ### Natural Equipment
 * Random Armor (If spawned wearing).
 
 Main Hand (Mutually Exclusive):
-* 6.25% spawn with a [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)⁽¹⁾.
+* 6.25% spawn with a [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)⁽¹⁾. (100% spawn if a Captain).
 * 3.75% spawn with a Fishing Rod⁽¹⁾.
 
 Offhand:
 * 3% spawn with a [Nautilus Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Nautilus-Shell).
+* 100% spawn with a Conch if a Captain.
 
 Any Naturally spawned equipment has a 8.5% chance (+1% per Looting Level) to drop.
 
@@ -57,6 +61,16 @@ When in water, Drowned will swim to match their target, and move in to attack. I
 Drowned that spawn holding a [trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident) will use it as a ranged weapon. They move within 20 blocks of their target, and throw their trident every 1.5 seconds. This will not remove their trident, and tridents thrown by Drowned cannot be picked up.
 
 If their target is within _3 blocks_⁽¹⁾, the Drowned will instead move to melee attack them with the Trident.
+
+### Conch Summoning
+Drowned Captains have the ability to spawn additional drowned, on a _10_⁽¹⁾ second cooldown. This summoning is done by blowing their conch, which then spawns one drowned within 10 blocks of itself within water. 
+
+
+The specifics of the spawning are first these requirements: 
+* There are _5_⁽¹⁾ or less drowned within 15 blocks of the Captain
+* The Captain is targeting an entity within 10 blocks of itself.  
+
+If these requirements are met, 50 attempts are made to spawn in a drowned. Each attempt will be within a 10 block area, but will keep 3 blocks away from the Captain, and 2 Blocks away from any players. Summoned drowned will also never spawn in the same space as another mob, and can only spawn in water.
 
 ***
 1. ↑ Features are configurable.
