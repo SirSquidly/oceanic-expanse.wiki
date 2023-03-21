@@ -26,7 +26,8 @@ When in water, Pickled will swim to match their target, and move in to attack. I
 
 ### Rick
 If a Pickled is named `Rick` (using either a name tag or a renamed spawn egg/spawn bucket), it it re-textured with a white shirt, all the green glowing intestines are shifted to a more bluish-green, a blue unibrow is added, and a bit of dripping from the mouth.
-This skin is based on the character Rick Sanchez from Rick and Morty, and specifically reverences the 'Pickle Rick' meme.
+
+This particular texture is based on the fictional character Rick Sanchez from the adult animated sci-fi sitcom series _Rick and Morty_, and specifically references the internet meme 'Pickle Rick', which held prominence in 2017.
 
 ## Trivia
 * The Pickled is based off of the Minecraft [Coral Crafters Skin Pack](https://www.minecraft.net/it-it/article/new-aquatic-skins-out-now), specifically the [Sea Pickle Wanderer](https://www.minecraft.net/it-it/article/new-aquatic-skins-out-now) skin. The facial structure and placement of sea pickle parts are directly inspired by the skin.
