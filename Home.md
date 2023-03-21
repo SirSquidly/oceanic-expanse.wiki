@@ -99,5 +99,6 @@ Enchantments:
 Mechanics:
 * [Bucketting](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mechanics#bucketting)
 * [Squid Flopping](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mechanics#squid-flopping)
+* Squid Inking
 * [Squid Pushing](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mechanics#squid-pushing)
 * [Underwater Bone Mealing](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mechanics#underwater-bone-mealing)
