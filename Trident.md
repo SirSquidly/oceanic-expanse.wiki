@@ -50,5 +50,14 @@ Tridents also accept the vanilla enchantments:
 * Mending
 * Curse of Vanishing
 
+## Entity Data
+* Returning: true if the trident is in the middle of returning to the user. It has no collision (to blocks or entites), when in this state.
+* Did_Lightning: If the trident has struck lightning. This is to make sure Channeling doesn't repeatedly strike.
+* Item: The item used for rendering the trident. Yes, this accepts any item.
+
+## Trivia
+* Due to the trident in this mod using an item to render, it is very easy for resource pack makers to alter the trident without needing to use optifine!
+
+
 ***
 1. ↑ Features are configurable.
