@@ -16,7 +16,8 @@ _Main page: [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled
 Pickled are functionally identical, except they are change visually when removed from water, and can drop [sea pickles](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle).
 
 ### Drowned Captains⁽¹⁾
-Some drowned spawn as special 'captains', which have _unique textures_⁽¹⁾ and functionality. Drowned Captains feature _double_⁽¹⁾ the health of a regular drowned, will always pickup items, will always spawn with a Trident and Conch, and can summon more drowned.
+<img align="right" img src='https://i.imgur.com/Ukbkwc8.png' width='200'>
+Some drowned spawn as special 'captains', which have a _unique purplish, decayed texture_⁽¹⁾ and functionality. Drowned Captains feature _double_⁽¹⁾ the health of a regular drowned, will always pickup items, will always spawn with a Trident and Conch, and can summon more drowned.
 
 ### Armored Drowned⁽¹⁾
 Some Drowned may spawn wearing Armor, which can be randomly enchanted. This functions in the same way [Geared Zombies](https://minecraft.fandom.com/wiki/Zombie#Geared_zombies) do.
