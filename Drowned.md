@@ -17,6 +17,7 @@ Pickled are functionally identical, except they are change visually when removed
 
 ### Drowned Captains⁽¹⁾
 <img align="right" img src='https://i.imgur.com/Ukbkwc8.png' width='200'>
+
 Some drowned spawn as special 'captains', which have a _unique purplish, decayed texture_⁽¹⁾ and functionality. Drowned Captains feature _double_⁽¹⁾ the health of a regular drowned, will always pickup items, will always spawn with a Trident and Conch, and can summon more drowned.
 
 ### Armored Drowned⁽¹⁾
