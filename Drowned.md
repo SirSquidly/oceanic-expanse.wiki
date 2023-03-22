@@ -76,6 +76,7 @@ If these requirements are met, 50 attempts are made to spawn in a drowned. Each 
 
 ## Trivia
 * Drowned Captains are based on vanilla minecraft's 'leader' zombies, which is an obscure, forgotten feature. I (mod dev) think the feature is neat, and can be reworked into something cool, like the Drowned Captains are.
+* The texture for Drowned Captains is based on vanilla minecraft's [early drowned texture](https://minecraft.fandom.com/wiki/Drowned?file=Drowned_old_img.png#Gallery) along with minecraft dungeons [1st variant drowned](https://minecraft.fandom.com/wiki/Minecraft_Dungeons:Drowned?file=Drowned_Variant_1.png).
 * In earlier versions of the mod, Drowned used gurgling sounds recorded by me (mod dev). They, uh, kinda sucked. Be glad I just use the vanilla ones.
 
 ***
