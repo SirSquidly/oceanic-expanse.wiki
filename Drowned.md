@@ -74,6 +74,8 @@ The specifics of the spawning are first these requirements:
 
 If these requirements are met, 50 attempts are made to spawn in a drowned. Each attempt will be within a 10 block area, but will keep 3 blocks away from the Captain, and 2 Blocks away from any players. Summoned drowned will also never spawn in the same space as another mob, and can only spawn in water.
 
+## Entity Data
+* isCaptain: Gives the drowned the captain texture, along with allowing it to summon. Note that summoning does not require the drowned to hold a conch.
 
 ## Trivia
 * Drowned Captains are based on vanilla minecraft's 'leader' zombies, which is an obscure, forgotten feature. I (mod dev) think the feature is neat, and can be reworked into something cool, like the Drowned Captains are.
