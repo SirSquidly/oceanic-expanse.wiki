@@ -11,6 +11,7 @@ Mobs:
 * [Glow Squid](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Squid)
 * [Salmon](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Salmon)
 * Pufferfish
+* Tropical Fish
 * [Turtle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle)
 * [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled)
 
