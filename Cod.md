@@ -3,7 +3,7 @@
 Cod are a type of passive fish.
 
 ## Spawning
-Cod spawn underwater in any variant of Oceans, in groups of 3-7.
+Cod spawn underwater in any variant of Oceans, in groups of 3-7. They only spawn within 1 block above sea level (Y=63) and 12 blocks below sea level (Y=50).
 
 ## Drops
 When killed, adult cod drop:
