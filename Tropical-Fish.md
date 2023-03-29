@@ -64,4 +64,4 @@ _22 specific variants use unique names. These 22 are:_⁽²⁾
 ***
 1. ↑ Tropical Fish actually always attempt to spawn in groups of 8, though their strict spawning rules usually don't allow the full group to spawn in.
 2. ↑ Features are configurable.
-3. ↑ Non-Default config, starts disabled.
+3. ↑ Alternative color names are Non-Default config, starts disabled.
