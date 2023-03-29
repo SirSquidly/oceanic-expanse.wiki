@@ -60,6 +60,8 @@ _22 specific variants use unique names. These 22 are:_⁽²⁾
 | Emperor Red Snapper | White-Red Clayfish | 234882305 |
 | Red Lipped Blenny | Gray-Red Snooper | 235340288 |
 
+## Entity Data
+* Variant: The variant of the tropical fish.
 
 ***
 1. ↑ Tropical Fish actually always attempt to spawn in groups of 8, though their strict spawning rules usually don't allow the full group to spawn in.
