@@ -42,10 +42,20 @@ _Some colors use non-default names. These include:_
 | Tomato Clownfish | Red-White Kob | 917504 |
 | Red Snapper | Red-White Blockfish | 918273 |
 | Red Cichlid | Red-White Betty | 918529 |
-| Clownfish | Orange-White Kob    | 65536 |
-| Clownfish | Orange-White Kob    | 65536 |
-| Clownfish | Orange-White Kob    | 65536 |
-| Clownfish | Orange-White Kob    | 65536 |
-| Clownfish | Orange-White Kob    | 65536 |
-| Clownfish | Orange-White Kob    | 65536 |
-| Clownfish | Orange-White Kob    | 65536 |
+| Ornate Butterflyfish | White-Orange Clayfish | 16778497|
+| Queen Angelfish| Lime-Light Blue Brinely | 50660352|
+| Cotton Candy Betta| Pink-Light Blue Spotty | 50726144 |
+| Threadfin| White-Yellow Flopper | 67108865 |
+| Goatfish | White-Yellow Spotty | 67110144 |
+| Yellow Tang | Yellow Flopper | 67371009 |
+| Yellowtail Parrotfish| Cyan-Yellow Dasher | 67699456 |
+| Dottyback | Purple-Yellow Blockfish | 67764993 |
+| Parrotfish | Cyan-Pink Dasher | 101253888 |
+| Moorish Idol | White-Gray Glitter | 117441025 |
+| Butterflyfish | White-Gray Clayfish | 117441793 |
+| Anemone | Orange-Gray Stripey | 117506305 |
+| Black Tang | Gray Flopper | 117899265 |
+| Cichlid | Blue-Gray SunStreak | 118161664 |
+| Blue Tang | Gray-Blue Flopper | 185008129 |
+| Emperor Red Snapper | White-Red Clayfish | 234882305 |
+| Red Lipped Blenny | Gray-Red Snooper | 235340288 |
