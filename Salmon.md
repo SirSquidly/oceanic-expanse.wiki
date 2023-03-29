@@ -3,7 +3,7 @@
 Salmon are a type of passive fish.
 
 ## Spawning
-Salmon spawn underwater in any variant of River, in groups of 1-5.
+Salmon spawn underwater in groups of 1-5. In Rivers, they can only spawn in there are less than 5 salmon within 32 blocks, while in Oceans they can only spawn if any ice blocks are above them. They only spawn within 1 block above sea level (Y=63) and 12 blocks below sea level (Y=50).
 
 Salmon spawn in 3 different sizes, 34% Small (NBT 'Size' 1), 51% Normal (NBT 'Size' 2), and 15% Large (NBT 'Size' 3). Using /summon, the player can spawn salmon of any size between 0-255.
 
