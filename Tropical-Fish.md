@@ -1,7 +1,7 @@
 Tropical Fish are a type of passive fish that comes in 2,700 colorful variants.
 
 ## Spawning
-Tropical Fish spawn underwater in Oceans, in groups of 1-8. They can only spawn if any coral blocks are below them. They only spawn within 1 block above sea level (Y=63) and 12 blocks below sea level (Y=50).
+Tropical Fish spawn underwater in Oceans, in groups of _1-8_⁽¹⁾. They can only spawn if any coral blocks are below them. They only spawn within 1 block above sea level (Y=63) and 12 blocks below sea level (Y=50).
 
 ## Drops
 When killed, adult tropical fish drop:
@@ -16,14 +16,14 @@ When outside of water, tropical fish flop about randomly. After 20 seconds outsi
 Tropical fish can be bred using any type of vanilla seeds.
 
 ## Variants
-Tropical fish come in many variants, with a combination of 2 shapes, 6 patterns, _15 colors_ for the body, and _15 colors_ for pattern. When spawning, 90% of tropical fish spawn within a set of 22 variants, while the rest are completely randomized. There are about 2,700 natural variants.
+Tropical fish come in many variants, with a combination of 2 shapes, 6 patterns, _15 colors_⁽²⁾ for the body, and _15 colors_⁽²⁾ for pattern. When spawning, 90% of tropical fish spawn within a set of 22 variants, while the rest are completely randomized. There are about 2,700 natural variants.
 
 ### Names
-When in a bucket, the _bucket name_ and _tooltip_ will display the exact variant of tropical fish with a unique name. This name is constructed based on their colors, pattern, and shape, in the format of [body color]-[pattern color (if not same as body)] [Combo of pattern and shape]. This leads to combinations such as "Grey Kob", "Red-Green Blockfish", and "Light Blue-Purple Spotty".
+When in a bucket, the _bucket name_⁽²⁾ and _tooltip_⁽²⁾ will display the exact variant of tropical fish with a unique name. This name is constructed based on their colors, pattern, and shape, in the format of [body color]-[pattern color (if not same as body)] [Combo of pattern and shape]. This leads to combinations such as "Grey Kob", "Red-Green Blockfish", and "Light Blue-Purple Spotty".
 
-_Natural tropical fish never use the color black._
+_Natural tropical fish never use the color black._⁽²⁾
 
-_Some colors use non-default names. These include:_
+_Some colors use non-default names. These include:_⁽³⁾
 
 | New Name | Default Color |
 | -------- | ------------- |
@@ -33,7 +33,7 @@ _Some colors use non-default names. These include:_
 | Teal     | Cyan          |
 | Plum     | Purple        |
 
-22 specific variants use unique names. These 22 
+_22 specific variants use unique names. These 22 are:_⁽²⁾
 
 | Name | Type | Variant |
 | ---- | ---- | ------- |
@@ -59,3 +59,9 @@ _Some colors use non-default names. These include:_
 | Blue Tang | Gray-Blue Flopper | 185008129 |
 | Emperor Red Snapper | White-Red Clayfish | 234882305 |
 | Red Lipped Blenny | Gray-Red Snooper | 235340288 |
+
+
+***
+1. ↑ Tropical Fish actually always attempt to spawn in groups of 8, though their strict spawning rules usually don't allow the full group to spawn in.
+2. ↑ Features are configurable.
+3. ↑ Non-Default config, starts disabled.
