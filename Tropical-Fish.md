@@ -1,7 +1,7 @@
 Tropical Fish are a type of passive fish that comes in 2,700 colorful variants.
 
 ## Spawning
-Tropical Fish spawn underwater in Oceans, in groups of _1-8_⁽¹⁾. They can only spawn if any coral blocks are below them. They only spawn within 1 block above sea level (Y=63) and 12 blocks below sea level (Y=50).
+Tropical Fish spawn underwater in Oceans, in groups of _1-8_⁽¹⁾. They can only spawn if any coral blocks are below them, making them common in [coral reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs). They only spawn within 1 block above sea level (Y=63) and 12 blocks below sea level (Y=50).
 
 ## Drops
 When killed, adult tropical fish drop:
