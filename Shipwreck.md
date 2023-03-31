@@ -76,4 +76,9 @@ Map Chests generate 3 stacks of items.
 | Compass | 1          | ¹⁄₃₈   | 2.63%  |
 | Map     | 1          | ¹⁄₃₈   | 2.63%  |
 #
+
+## Trivia
+* The shipwreck structures are actually recycled from shipwrecks I (mod dev) designed for a mod pack of mine.
+
+***
 1. ↑ Features are configurable.
