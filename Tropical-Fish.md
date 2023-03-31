@@ -1,3 +1,5 @@
+<img src='https://i.imgur.com/JmwXb0A.gif' width='200'>
+
 Tropical Fish are a type of passive fish that comes in 2,700 colorful variants.
 
 ## Spawning
