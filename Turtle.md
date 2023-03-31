@@ -23,6 +23,21 @@ Turtles move slowly on land, randomly about, but move surprisingly quick when in
 Turtles cannot be attached by leads, but can be tempted by seagrass.
 Turtles die instantly when struck my lightning.
 
+### Predators
+_Certain mobs_⁽¹⁾ target baby turtles, actively seeking out and attacking them. These include:
+
+| Predators |
+| -------- |
+| Zombie |
+| Husk |
+| Skeleton |
+| Stray |
+| Wither Skeleton |
+| Wild Wolf |
+| Wild Ocelot |
+| Drowned |
+| Pickled |
+
 ### Home Beach
 Adult Turtles remember the spot they spawned at. Every tick there is a 1⁄1000 chance they decide to return home.
 
@@ -35,3 +50,6 @@ When a baby turtle grows into an adult, it drops a [scute](https://github.com/Si
 * HomePosX: The X coordinate where the turtle spawned, and will go to lay an egg.
 * HomePosY: The Y coordinate where the turtle spawned, and will go to lay an egg.
 * HomePosZ: The Z coordinate where the turtle spawned, and will go to lay an egg.
+
+***
+1. ↑ Given list of predators is the default defined in the config. The config can be altered, adding or removing almost any mob.
