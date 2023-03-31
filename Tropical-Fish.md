@@ -65,6 +65,9 @@ _22 specific variants use unique names. These 22 are:_⁽²⁾
 ## Entity Data
 * Variant: The variant of the tropical fish.
 
+## Trivia
+* Originally, only Clownfish were actually planned to be made in the mod, with a model and unique texture made very early in the mods development. The rest of tropical fish were later added, because they are cool.
+
 ***
 1. ↑ Tropical Fish actually always attempt to spawn in groups of 8, though their strict spawning rules usually don't allow the full group to spawn in.
 2. ↑ Features are configurable.
