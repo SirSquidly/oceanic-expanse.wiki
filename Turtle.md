@@ -35,8 +35,8 @@ _Certain mobs_⁽¹⁾ target baby turtles, actively seeking out and attacking t
 | Wither Skeleton |
 | Wild Wolf |
 | Wild Ocelot |
-| Drowned |
-| Pickled |
+| [Drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned) |
+| [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled) |
 
 ### Home Beach
 Adult Turtles remember the spot they spawned at. Every tick there is a 1⁄1000 chance they decide to return home.
