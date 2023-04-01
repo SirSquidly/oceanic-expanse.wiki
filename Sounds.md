@@ -64,3 +64,15 @@ Sounds
 | Tropical Fish dies | When a tropical fish dies | entity.tropical_fish.death | subtitle.tropical_fish.death | Mojang Studios |
 | Tropical Fish flops | When a tropical fish flops on land | entity.tropical_fish.flop | subtitle.tropical_fish.flop | Mojang Studios |
 | Tropical Fish hurts | When a tropical fish is damaged | entity.tropical_fish.hurt | subtitle.tropical_fish.hurt | Mojang Studios |
+| Turtle breathes | Randomly from a turtle | entity.turtle.ambient | subtitle.turtle.ambient | Mojang Studios |
+| Turtle baby hurts | When a baby turtle is damaged | entity.turtle.baby_hurt | subtitle.turtle.baby_hurt | Mojang Studios |
+| Turtle hurts | When a turtle is damaged | entity.turtle.hurt | subtitle.turtle.hurt | Mojang Studios |
+| Turtle baby dies | When a turtle baby dies | entity.turtle.baby_death | subtitle.turtle.baby_death | Mojang Studios |
+| Turtle dies | When a turtle dies | entity.turtle.death | subtitle.turtle.death | Mojang Studios |
+| Turtle baby shambles | When a baby turtle walks on land | entity.turtle.baby_step | subtitle.turtle.baby_step | Mojang Studios |
+| Turtle shambles | When a turtle walks on land | entity.turtle.step | subtitle.turtle.step | Mojang Studios |
+| Turtle swims | When a turtle swims | entity.turtle.swim | subtitle.turtle.swim | Mojang Studios |
+| Conch blows | When a conch is used | item.conch.conch_blow1 | subtitle.conch_blow1 | Lost source(Freesound) |
+| Conch blows | When a conch is used | item.conch.conch_blow2 | subtitle.conch_blow2 | Edited from Sankh_conch.mp3([link](https://freesound.org/people/Odiasites.com/sounds/439477/)) |
+| Conch blows | When a conch is used | item.conch.conch_blow3 | subtitle.conch_blow3 | Edited from Snailhorn.wav([link](https://freesound.org/people/Ohrwurm/sounds/64830/)) |
+| Conch blows | When a conch is used | item.conch.conch_blow4 | subtitle.conch_blow4 | Takes from Dwarves Vs Zombies Horn of the Buffalo([link](https://dwarves-vs-zombies.fandom.com/wiki/BruceWillakers#Horn_of_the_Buffalo)) |
