@@ -30,3 +30,37 @@ Sounds
 | Clam shakes | When a clam shakes | entity.clam.shake | subtitle.clam.shake | Mojang Studios |
 | Clam opens | When a clam opens underwater | entity.clam.open | subtitle.clam.open | Mojang Studios |
 | Clam opens | When a clam opens on land | entity.clam.open_land | subtitle.clam.open_land | Edited from 'entity.clam.open' sounds |
+| Cod dies | When a cod dies | entity.cod.death | subtitle.cod.death | Mojang Studios |
+| Cod flops | When a cod flops on land | entity.cod.flop | subtitle.cod.flop | Mojang Studios |
+| Cod hurts | When a cod is damaged | entity.cod.hurt | subtitle.cod.hurt | Mojang Studios |
+| Crab chirps | Randomly from a crab | entity.crab.ambient | subtitle.crab.ambient | Edited from Crab([link](https://www.videvo.net/sound-effect/crab/699809/)) |
+| Crab snips angrily | Randomly when a crab is angry | entity.crab.angry | subtitle.crab.angry | Edited from Bolt Cutters One Sni TE2049701([link](https://www.videvo.net/sound-effect/bolt-cutters-one-sni-te2049701/236919/)) |
+| Crab dies | When a crab dies | entity.crab.death | subtitle.crab.death | Edited from Bone Crab Shell Break PE977209([link](https://www.videvo.net/sound-effect/bone-crab-shell-break-pe977209/236950/)) and 'entity.cod.death' |
+| Crab hurts | When a crab is damaged | entity.crab.hurt | subtitle.crab.hurt | Edited from Bone Crab Shell Break PE977204([link](https://www.videvo.net/sound-effect/bone-crab-shell-break-pe977204/236945/)) and Bone Crab Shell Break PE977209([link](https://www.videvo.net/sound-effect/bone-crab-shell-break-pe977209/236950/)) |
+| Drowned gurgles | Randomly from a drowned | entity.drowned.ambient | subtitle.drowned.ambient | Mojang Studios |
+| Drowned hurts | When a drowned is damaged | entity.drowned.hurt | subtitle.drowned.hurt | Mojang Studios |
+| Drowned dies | When a drowned dies | entity.drowned.death | subtitle.drowned.death | Mojang Studios |
+| Drowned steps | When a drowned steps | entity.drowned.step | subtitle.drowned.step | Mojang Studios |
+| Drowned throws Trident | When a drowned throws a trident | entity.drowned.throw | subtitle.drowned.throw | Mojang Studios |
+| Fish flops | When an fish without a unique flop sound flops | entity.fish.flop | subtitle.fish.flop | Mojang Studios |
+| - | When any fish swims | entity.fish.swim | - | Mojang Studios |
+| Pufferfish dies | When a pufferfish dies | entity.pufferfish.death | subtitle.pufferfish.death | Mojang Studios |
+| Pufferfish deflates | When a pufferfish deflates | entity.pufferfish.deflate | subtitle.pufferfish.deflate | Mojang Studios |
+| Pufferfish flops | When a pufferfish flops on land | entity.pufferfish.flop | subtitle.pufferfish.flop | Mojang Studios |
+| Pufferfish hurts | When a pufferfish is damaged | entity.pufferfish.hurt | subtitle.pufferfish.hurt | Mojang Studios |
+| Pufferfish inflates | When a pufferfish inflates | entity.pufferfish.inflate | subtitle.pufferfish.inflate | Mojang Studios |
+| Pufferfish stings | When a pufferfish attacks another entity | entity.pufferfish.sting | subtitle.pufferfish.sting | Mojang Studios |
+| Salmon dies | When a salmon dies | entity.salmon.death | subtitle.salmon.death | Mojang Studios |
+| Salmon flops | When a salmon flops on land | entity.salmon.flop | subtitle.salmon.flop | Mojang Studios |
+| Salmon hurts | When a salmon is damaged | entity.salmon.hurt | subtitle.salmon.hurt | Mojang Studios |
+| Trident clangs | When a player throws a trident | item.trident.throw | subtitle.trident.throw | Mojang Studios |
+| Trident vibrates | When a trident hits the ground | item.trident.impact | subtitle.trident.impact | Mojang Studios |
+| Trident stabs | When a trident hits a mob | item.trident.hit | subtitle.trident.hit | Mojang Studios |
+| Trident returns | When a loyalty trident begins returning | item.trident.return | subtitle.trident.return | Mojang Studios |
+| Trident zooms | When a riptide I trident is used | item.trident.riptide1 | subtitle.trident.riptide1 | Mojang Studios |
+| Trident zooms | When a riptide II trident is used | item.trident.riptide2 | subtitle.trident.riptide2 | Mojang Studios |
+| Trident zooms | When a riptide III trident is used | item.trident.riptide3 | subtitle.trident.riptide3 | Mojang Studios |
+| Trident thunder cracks | When a channeling trident summons lightning | item.trident.thunder | subtitle.trident.thunder | Mojang Studios |
+| Tropical Fish dies | When a tropical fish dies | entity.tropical_fish.death | subtitle.tropical_fish.death | Mojang Studios |
+| Tropical Fish flops | When a tropical fish flops on land | entity.tropical_fish.flop | subtitle.tropical_fish.flop | Mojang Studios |
+| Tropical Fish hurts | When a tropical fish is damaged | entity.tropical_fish.hurt | subtitle.tropical_fish.hurt | Mojang Studios |
