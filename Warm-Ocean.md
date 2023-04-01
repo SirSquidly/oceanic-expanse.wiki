@@ -1,9 +1,9 @@
 <img src='https://i.imgur.com/I3xYlcM.png'>
 
-Warm oceans are large, sandy sections of ocean that can feature [coral reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs) near their center.
+Warm oceans are large, sandy regions of ocean that can feature [coral reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs) near their center.
 
 ## Generation
-Like all ocean biomes, [shipwrecks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shipwreck) and ocean monuments generate. [Kelp forests](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Kelp-Forests) do generate, but not within coral reefs.
+Like all ocean regions, [shipwrecks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shipwreck) and ocean monuments generate. [Kelp forests](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Kelp-Forests) do generate, but not within coral reefs.
 
 ### Seafloor
 <img align="right" img src='https://i.imgur.com/hUbj8jg.png' width='300'>
