@@ -72,7 +72,7 @@ Sounds
 | Turtle baby shambles | When a baby turtle walks on land | entity.turtle.baby_step | subtitle.turtle.baby_step | Mojang Studios |
 | Turtle shambles | When a turtle walks on land | entity.turtle.step | subtitle.turtle.step | Mojang Studios |
 | Turtle swims | When a turtle swims | entity.turtle.swim | subtitle.turtle.swim | Mojang Studios |
-| Conch blows | When a conch is used | item.conch.conch_blow1 | subtitle.conch_blow1 | Lost source(Freesound) |
+| Conch blows | When a conch is used | item.conch.conch_blow1 | subtitle.conch_blow1 | Edited from Alpenhorn.aiff([[link](https://freesound.org/people/Danjocross/sounds/507468/)]) |
 | Conch blows | When a conch is used | item.conch.conch_blow2 | subtitle.conch_blow2 | Edited from Sankh_conch.mp3([link](https://freesound.org/people/Odiasites.com/sounds/439477/)) |
 | Conch blows | When a conch is used | item.conch.conch_blow3 | subtitle.conch_blow3 | Edited from Snailhorn.wav([link](https://freesound.org/people/Ohrwurm/sounds/64830/)) |
 | Conch blows | When a conch is used | item.conch.conch_blow4 | subtitle.conch_blow4 | Takes from Dwarves Vs Zombies Horn of the Buffalo([link](https://dwarves-vs-zombies.fandom.com/wiki/BruceWillakers#Horn_of_the_Buffalo)) |
