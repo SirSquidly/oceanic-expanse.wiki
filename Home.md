@@ -103,3 +103,5 @@ Mechanics:
 * [Squid Inking](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mechanics#squid-inking)
 * [Squid Pushing](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mechanics#squid-pushing)
 * [Underwater Bone Mealing](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mechanics#underwater-bone-mealing)
+
+* [Sounds](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sounds)
