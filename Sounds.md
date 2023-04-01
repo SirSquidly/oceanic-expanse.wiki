@@ -29,4 +29,4 @@ Sounds
 | Clam hurts | When a clam is damaged while closed | entity.clam.hurt_closed | subtitle.clam.hurt_closed | Edited from Arrow 02([link](https://www.videvo.net/sound-effect/arrow-02/398157/)), Wood Impact 01([link](https://www.videvo.net/sound-effect/wood-impact-01/426664/)), and Wood Impact 02([link](https://www.videvo.net/sound-effect/wood-impact-02/426665/))  |
 | Clam shakes | When a clam shakes | entity.clam.shake | subtitle.clam.shake | Mojang Studios |
 | Clam opens | When a clam opens underwater | entity.clam.open | subtitle.clam.open | Mojang Studios |
-| Clam opens | When a clam opens on land | entity.clam.open_land | subtitle.clam.open_land | Edited from 'entity.clam.open' |
+| Clam opens | When a clam opens on land | entity.clam.open_land | subtitle.clam.open_land | Edited from 'entity.clam.open' sounds |
