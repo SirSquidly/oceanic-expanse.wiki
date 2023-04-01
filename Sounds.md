@@ -1,8 +1,6 @@
+There are many sounds added in Oceanic Expanse for various mobs, interactions, items, ect, so it is important to keep a record of these sounds.
 
-
-Sounds
-
-
+## All mod sounds
 
 | Subtitle | Description | resource key | translation key | origin |
 | -------- | ----------- | ------------ | --------------- | ------ |
