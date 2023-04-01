@@ -5,7 +5,7 @@ Kelp forests are large patches of [kelp](https://github.com/SirSquidly/Oceanic-E
 
 
 ## Generation
-Kelp forests generate in all ocean biomes, _except_ in [frozen oceans](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Frozen-Ocean) and in [coral reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs).
+Kelp forests generate in all ocean regions, _except_ in [frozen oceans](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Frozen-Ocean) and in [coral reefs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coral-Reefs).
 
 As per their name, kelp forests are closely interconnected, usually spanning multiple chunks in waving, tendril-like patterns.
 
