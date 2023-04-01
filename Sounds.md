@@ -25,8 +25,8 @@ Sounds
 | Footsteps | Walking on a water plant | block.wet_grass.step | subtitle.wet_grass.step | Mojang Studios |
 | Clam closes | When a clam closes | entity.clam.close | subtitle.clam.close | Mojang Studios |
 | Clam dies | When a clam dies | entity.clam.death | subtitle.clam.death | Mojang Studios |
-| Clam hurts | When a clam is damaged while open | entity.clam.hurt | subtitle.clam.hurt | Mojang Studios |
-| Clam hurts | When a clam is damaged while closed | entity.clam.hurt_closed | subtitle.clam.hurt_closed | Mojang Studios |
+| Clam hurts | When a clam is damaged while open | entity.clam.hurt | subtitle.clam.hurt | Edited from Wood Impact 01([link](https://www.videvo.net/sound-effect/wood-impact-01/426664/)), Wood Impact 02([link](https://www.videvo.net/sound-effect/wood-impact-02/426665/)), Bag Drop 04([link](https://www.videvo.net/sound-effect/bag-drop-04/403026/)), and Bag Drop 06([link](https://www.videvo.net/sound-effect/bag-drop-06/403028/))  |
+| Clam hurts | When a clam is damaged while closed | entity.clam.hurt_closed | subtitle.clam.hurt_closed | Edited from Arrow 02([link](https://www.videvo.net/sound-effect/arrow-02/398157/)), Wood Impact 01([link](https://www.videvo.net/sound-effect/wood-impact-01/426664/)), and Wood Impact 02([link](https://www.videvo.net/sound-effect/wood-impact-02/426665/))  |
 | Clam shakes | When a clam shakes | entity.clam.shake | subtitle.clam.shake | Mojang Studios |
 | Clam opens | When a clam opens underwater | entity.clam.open | subtitle.clam.open | Mojang Studios |
 | Clam opens | When a clam opens on land | entity.clam.open_land | subtitle.clam.open_land | Edited from 'entity.clam.open' |
