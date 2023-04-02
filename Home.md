@@ -71,7 +71,7 @@ Current Items:
 * [Potion of the Turtle Master](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-the-turtle-master)
 * [Potion of Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-descent)
 * [Scute](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Scute)
-* Spawn Bucket
+* [Spawn Bucket](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Spawn-Bucket)
 * [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)
 * [Turtle Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle-Shell)
 
