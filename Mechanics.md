@@ -1,5 +1,5 @@
 # Bucketting
-Using a Bucket or Bucket of Water on an _applicable mob_⁽¹⁾ lets you obtain it in a mob bucket. 
+Using a Bucket or Bucket of Water on an _applicable mob_⁽¹⁾ lets you obtain it in a [spawn bucket](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Spawn-Bucket). 
 
 If the mob is named, the bucket adopts the name of the mob as "Bucket of [Name]".
 
