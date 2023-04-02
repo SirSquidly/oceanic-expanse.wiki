@@ -3,6 +3,23 @@ Using a Bucket or Bucket of Water on an _applicable mob_⁽¹⁾ lets you obtain
 
 If the mob is named, the bucket adopts the name of the mob as "Bucket of [Name]".
 
+### Buckettable Mobs
+_Certain mobs_⁽¹⁾ can be bucketted. These include:
+
+| Buckettable mobs |
+| -------- |
+| Baby Squid |
+| Baby Glow Squid |
+| Cod |
+| Salmon |
+| Pufferfish |
+| Tropical Fish |
+| Crab |
+
+***
+
+1. ↑ Given list of buckettable mobs is the default defined in the config. The config can be altered, adding or removing almost any mob.
+
 # Squid Flopping
 Outside of water, in the same way Fish do, Squids will begin flopping about trying to get back into water. The rate of their flopping increases when they run out of air and begin suffocating.
 
