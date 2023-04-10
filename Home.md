@@ -19,7 +19,6 @@ Blocks:
 * [Blue Ice](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Blue-Ice)
 * [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)
 * [Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Leaves)
-* [Coconut Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut-Sapling)
 * [Conduit](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit)
 * [Coquina](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina)
 * [Coquina Brick](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina-Brick)
