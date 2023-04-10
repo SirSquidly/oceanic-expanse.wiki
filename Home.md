@@ -40,6 +40,7 @@ Blocks:
 * [Palm Logs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Log)
 * [Palm Wood](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood)
 * [Palm Planks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
+* [Palm Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Sapling)
 * [Palm Slab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
 * [Palm Stairs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
 * [Palm Fence](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
