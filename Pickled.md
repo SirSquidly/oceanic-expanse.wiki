@@ -25,7 +25,7 @@ When outside of water or rain, the glowing green intestines of the pickles retra
 When in water, Pickled will swim to match their target, and move in to attack. If it is day, they will keep their lower body submerged in order not to burn.
 
 ### Rick
-If a Pickled is named `Rick` (using either a name tag or a renamed spawn egg/spawn bucket), it it re-textured with a white shirt, all the green glowing intestines are shifted to a more bluish-green, a blue unibrow is added, and a bit of dripping from the mouth.
+If a Pickled is named `Rick` (using either a name tag or a renamed spawn egg/spawn bucket), it is re-textured with a white shirt, all the green glowing intestines are shifted to a more bluish-green, a blue unibrow is added, and a bit of dripping from the mouth.
 
 This particular texture is based on the fictional character Rick Sanchez from the adult animated sci-fi sitcom series _Rick and Morty_, and specifically references the internet meme 'Pickle Rick', which held prominence in 2017.
 
