@@ -77,6 +77,11 @@ If these requirements are met, 50 attempts are made to spawn in a drowned. Each 
 ## Entity Data
 * isCaptain: Gives the drowned the captain texture, along with allowing it to summon. Note that summoning does not require the drowned to hold a conch.
 
+## History
+| Version | Changes |
+| ------- | ------- |
+| 1.0.4 | Removed `EntityAIMoveThroughVillage` and fixed the headlayer of baby drowned not rendering. |
+
 ## Trivia
 * Drowned Captains are based on vanilla minecraft's 'leader' zombies, which is an obscure, forgotten feature. I (mod dev) think the feature is neat, and can be reworked into something cool, like the Drowned Captains are.
 * The texture for Drowned Captains is based on vanilla minecraft's [early drowned texture](https://minecraft.fandom.com/wiki/Drowned?file=Drowned_old_img.png#Gallery) along with minecraft dungeons [1st variant drowned](https://minecraft.fandom.com/wiki/Minecraft_Dungeons:Drowned?file=Drowned_Variant_1.png).
