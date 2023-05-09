@@ -5,3 +5,4 @@ Compatibility between mods becomes complicated very fast, as varying standards a
 | Aqua Acrobatics | Compatable | When installed, the Descent effect is intensified to require fast swimming. |
 | Fluidlogged API | Compatable | Oceanic Expanse blocks are automatically fluidloggable, and worldgen is altered to allow surface plants. **This only functions in a freshly generated world, this is just how Fluidlogged works**. |
 | RandomTweaks | Major Incompatibility | RandomTweaks alters squid spawning in ways that lead to excessive Drowned spawns. This cannot be fixed on Oceanic Expanse's end. |
+| Special AI | Fixable Incompatibility | Drowned will cause crashing, as they are automatically given the Door Breaking AI. Adding `oe:drowned 0.0 oe:pickled 0.0` to the `door_breaking` `mob_list` in the config fixes this issue. |
