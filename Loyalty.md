@@ -7,3 +7,8 @@ Returning Tridents will not deal damage to mobs, and can pass through blocks. _A
 
 ## Incompatibilities
 Loyalty is mutually exclusive with [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide).
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Loyalty can be disabled in the mod config. |
