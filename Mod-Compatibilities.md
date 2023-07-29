@@ -6,6 +6,6 @@ Compatibility between mods becomes complicated very fast, as varying standards a
 | Enchantment Descriptions | Compatable  | Descriptions are added for Impaling, Waterjet, Channeling, and Riptide. |
 | Fluidlogged API | Compatable | Oceanic Expanse blocks are automatically fluidloggable, and worldgen is altered to allow surface plants. **This only functions in a freshly generated world, this is just how Fluidlogged works**. |
 | Just Enough Items (JEI) | Compatable  | Detailed Information is added for Barnacle Shells, Coconuts, Conduits, Guardian Spikes, Flowering Palm Tree Leaves, Sea Oats, Sea Pickles, and Shelly Sand. |
-| Potion Descriptions | Compatable  | Descriptions are added for Descent and Conduit Power. |
+| Potion Descriptions | Compatable  | Descriptions are added for [Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Descent#potion-descriptions) and Conduit Power. |
 | RandomTweaks | Major Incompatibility | RandomTweaks alters squid spawning in ways that lead to excessive Drowned spawns. This cannot be fixed on Oceanic Expanse's end. |
 | Special AI | Fixable Incompatibility | Drowned will cause crashing, as they are automatically given the Door Breaking AI. Adding `oe:drowned 0.0 oe:pickled 0.0` to the `door_breaking` `mob_list` in the config fixes this issue. |
