@@ -55,6 +55,11 @@ Tridents also accept the vanilla enchantments:
 * Did_Lightning: If the trident has struck lightning. This is to make sure Channeling doesn't repeatedly strike.
 * Item: The item used for rendering the trident. Yes, this accepts any item.
 
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Tridents no longer breaks blocks in Creative Mode |
+
 ## Trivia
 * Due to the trident in this mod using an item to render, it is very easy for resource pack makers to alter the trident without needing to use optifine!
 
