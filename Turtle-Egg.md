@@ -26,6 +26,11 @@ Each random tick, there is a 1/500 chance of an egg cracking. During night, betw
 
 When a crack occurs, all eggs in the block crack simultaneously.
 
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Turtle Egg Hardness and Blast Resistance are both set to 0.5 |
+
 ***
 1. ↑ Features are configurable.
 2. This works with vanilla normal and Red Sand, along with any modded sand extending vanilla's sand block.
