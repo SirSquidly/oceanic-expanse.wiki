@@ -25,6 +25,22 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 
 ## Changes
 
+### Enchantments
+
+#### [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling)
+* Can now be disabled in the config  
+
+#### [Impaling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Impaling)
+* Can now be disabled in the config  
+
+#### [Loyalty](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Loyalty)
+* Can now be disabled in the config  
+
+#### [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide)
+* Can now be disabled in the config  
+
+
+
 ### Items
 
 #### [Barnacle Shells](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Barnacle-Shells)
@@ -36,6 +52,19 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 
 #### [Dried Dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Dulse)
 * Changed the Saturation value to 3.6
+
+#### [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)
+* No longer breaks blocks in Creative Mode
+
+### Mobs
+
+#### [Drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned)
+* No longer spawn in dimensions outside of the Overworld
+
+#### [Glow Squid](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Squid)
+* Max spawn height changed to Y-40
+* Max spawn height is now configurable
+
 
 ## Bugfixes
 6 issues fixed
