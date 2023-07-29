@@ -15,3 +15,8 @@ Barnacle shells can be used in an anvil to repair heavy boots, restoring 25% of 
 
 ### Brewing Ingredient
 Barnacle shells can be used to brew a [potion of descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-descent) from an awkward potion.
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Barnacle Shells now be brewed in an Awkward Potion to create Potion of Descent. |
