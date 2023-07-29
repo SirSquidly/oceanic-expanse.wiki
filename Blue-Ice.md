@@ -23,6 +23,11 @@ Blue ice is not a storage block, and cannot be uncrafted.
 ### Light⁽²⁾
 Blue ice can emit light, as specified in the config.
 
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Blue Ice Hardness and Blast Resistance are both set to 2.8, and Blue Ice can now be broken faster using Pickaxes |
+
 ## Trivia
 * Blue ice being able to emit light is based on bedrock betas, where it gave off a light level of 4.
 
