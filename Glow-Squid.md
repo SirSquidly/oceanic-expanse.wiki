@@ -3,7 +3,7 @@
 A glow squid is a bio-luminescent variant of the squid, typically in deep oceans or underground waters.
 
 ## Spawning
-Glow squids spawn underwater in deep ocean biomes below Y-30, in groups of 2-4.
+Glow squids spawn underwater in deep ocean biomes below _Y-40_⁽¹⁾, in groups of 2-4.
 
 ## Drops
 When killed, glow squids drop:
@@ -16,5 +16,10 @@ Glow squid swim about aimlessly. They constantly emit shimmering particles.
 When hurt, they stop glowing for 5 seconds, and gain a speed boost.
 
 When outside of water, glow squids flop about randomly. After 20 seconds outside of water, they will begin to suffocate.
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Glow Squids spawn height had been adjusted to below Y-40, and is now configurable. |
 
 1. ↑ Features are configurable.
