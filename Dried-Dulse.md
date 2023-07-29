@@ -15,3 +15,8 @@ Dried dulse restores 3 hunger and 3.6 saturation, making it equal to a carrot.
 
 ### Crafting Ingredient
 9 dried dulse can be crafted into a dried dulse block.
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| 1.0.7 | Set the Saturation value to 3.6 |
