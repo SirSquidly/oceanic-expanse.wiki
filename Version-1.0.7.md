@@ -27,7 +27,7 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 
 ### Items
 
-#### Barnacle Shells
+#### [Barnacle Shells](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Barnacle-Shells)
 * Used to brew Potions of Descent
 
 #### [Cracked Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut)
