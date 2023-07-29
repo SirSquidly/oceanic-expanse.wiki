@@ -8,5 +8,10 @@ Waterjet is only applied when the hit mob is wet: either by water or rain.
 ## Incompatibilities
 Waterjet and [Imapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Impaling) are mutually exclusive, and cannot be combined.
 
+## Mod Compatibility
+### Enchantment Descriptions
+The following description is attached to Waterjet when Enchantment Descriptions is installed:  
+`Increases the damage to wet mobs.`
+
 ***
 1. ↑ Features are configurable.
