@@ -9,3 +9,8 @@ If the player use riptide near a mob or another player, the trident deals throwi
 
 ## Incompatibilities
 Riptide is mutually exclusive with Loyalty and [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling).
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Riptide can be disabled in the mod config. |
