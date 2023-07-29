@@ -25,11 +25,17 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 
 ## Changes
 
-### Barnacle Shells
+### Items
+
+#### Barnacle Shells
 * Used to brew Potions of Descent
 
-### Coconut
+#### [Cracked Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut)
+* Changed the Saturation value to 0.6
 * Added Ore Dictionary entries `cropCoconut` and `foodCoconutMilk`
+
+#### [Dried Dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Dulse)
+* Changed the Saturation value to 3.6
 
 ## Bugfixes
 6 issues fixed
