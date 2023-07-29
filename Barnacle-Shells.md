@@ -19,4 +19,4 @@ Barnacle shells can be used to brew a [potion of descent](https://github.com/Sir
 ## History
 | Version | Changes |
 | ------- | ------- |
-| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Barnacle Shells now be brewed in an Awkward Potion to create Potion of Descent. |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Barnacle Shells can now be brewed in an Awkward Potion to create Potion of Descent. |
