@@ -19,4 +19,4 @@ Dried dulse restores 3 hunger and 3.6 saturation, making it equal to a carrot.
 ## History
 | Version | Changes |
 | ------- | ------- |
-| 1.0.7 | Set the Saturation value to 3.6 |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Set the Saturation value to 3.6 |
