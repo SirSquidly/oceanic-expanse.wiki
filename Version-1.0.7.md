@@ -27,14 +27,36 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 
 ### Blocks
 
+#### [Blue Ice](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Blue-Ice)
+* Changed Hardness and Blast Resistance to 2.8
+* Mined faster using Pickaxes
+
+#### Coral
+* Changed Hardness to 1.5 and Blast Resistance to 6.5
+
+#### Coral Block
+* Changed Hardness to 1.5 and Blast Resistance to 6.5
+
+#### Coral Fan
+* Changed Hardness to 1.5 and Blast Resistance to 6.5
+
 #### Dead Coral
 * Can now be obtained without Silk Touch
+* Changed Hardness to 1.5 and Blast Resistance to 6.5
 
 #### Dead Coral Blocks
 * Can now be obtained without Silk Touch
+* Changed Hardness to 1.5 and Blast Resistance to 6.5
 
 #### Dead Coral Fans
 * Can now be obtained without Silk Touch
+* Changed Hardness to 1.5 and Blast Resistance to 6.5
+
+#### [Shelly Sand](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shelly-Sand)
+* Changed Hardness and Blast Resistance to 0.5
+
+#### [Turtle Egg](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle-Egg)
+* Changed Hardness and Blast Resistance to 0.5
 
 ### Enchantments
 
