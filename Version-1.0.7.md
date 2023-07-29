@@ -16,10 +16,13 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 * Added JEI information for:  
    * Barnacle Shells  
    * Coconut  
-   * Coconut  
-   * Coconut  
-   * Coconut  
-   * Coconut  
+   * Conduit  
+   * Guardian Spike  
+   * Flowering Palm Leaves  
+   * Sea Oats  
+   * Sea Pickles  
+   * Shelly Sand  
+
 ## Changes
 
 ### Barnacle Shells
