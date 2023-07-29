@@ -6,6 +6,7 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 * Added Enchantment Descriptions support for:  
    * [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling)  
    * [Impaling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Impaling)  
+   * [Loyalty](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Loyalty)  
    * [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide)  
    * [Waterjet](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Waterjet)  
 
