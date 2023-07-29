@@ -81,7 +81,7 @@ If these requirements are met, 50 attempts are made to spawn in a drowned. Each 
 | Version | Changes |
 | ------- | ------- |
 | 1.0.4 | Removed `EntityAIMoveThroughVillage` and fixed the headlayer of baby drowned not rendering. |
-| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Removed the ability for Drowned to spawn in any dimensions outside of the Overworld. |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Drowned now will not spawn in dimensions outside of the Overworld. |
 
 ## Trivia
 * Drowned Captains are based on vanilla minecraft's 'leader' zombies, which is an obscure, forgotten feature. I (mod dev) think the feature is neat, and can be reworked into something cool, like the Drowned Captains are.
