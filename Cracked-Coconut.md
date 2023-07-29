@@ -18,4 +18,4 @@ Crafting a Cracked coconut with a bucket produces a bucket of milk.
 ## History
 | Version | Changes |
 | ------- | ------- |
-| 1.0.7 | Set the Saturation value to 3.6 |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Set the Saturation value to 3.6 |
