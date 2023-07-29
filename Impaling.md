@@ -8,6 +8,11 @@ Impaling is only applied when dealing to _aquatic mobs_⁽¹⁾, which by defaul
 ## Incompatibilities
 Impaling and [Waterjet](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Waterjet) are mutually exclusive, and cannot be combined.
 
+## Mod Compatibility
+### Enchantment Descriptions
+The following description is attached to Impaling when Enchantment Descriptions is installed:  
+`Increases the damage dealt to aquatic mobs.`
+
 
 ## History
 | Version | Changes |
