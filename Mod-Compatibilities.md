@@ -9,3 +9,9 @@ Compatibility between mods becomes complicated very fast, as varying standards a
 | Potion Descriptions | Compatable  | Descriptions are added for [Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Descent#potion-descriptions) and Conduit Power. |
 | RandomTweaks | Major Incompatibility | RandomTweaks alters squid spawning in ways that lead to excessive Drowned spawns. This cannot be fixed on Oceanic Expanse's end. |
 | Special AI | Fixable Incompatibility | Drowned will cause crashing, as they are automatically given the Door Breaking AI. Adding `oe:drowned 0.0 oe:pickled 0.0` to the `door_breaking` `mob_list` in the config fixes this issue. |
+
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added Enchantment Descriptions, Potions Descriptions, and JEI support. |
