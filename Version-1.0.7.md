@@ -25,6 +25,17 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 
 ## Changes
 
+### Blocks
+
+#### Dead Coral
+* Can now be obtained without Silk Touch
+
+#### Dead Coral Blocks
+* Can now be obtained without Silk Touch
+
+#### Dead Coral Fans
+* Can now be obtained without Silk Touch
+
 ### Enchantments
 
 #### [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling)
