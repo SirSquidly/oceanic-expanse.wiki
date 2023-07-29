@@ -83,6 +83,9 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 #### [Dried Dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Dulse)
 * Changed the Saturation value to 3.6
 
+#### [Potion of Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-descent)
+* Can be brewed from an Awkward Potion and Barnacle Shells, making it obtainable in Survival Mode
+
 #### [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)
 * No longer breaks blocks in Creative Mode
 
