@@ -8,5 +8,11 @@ Impaling is only applied when dealing to _aquatic mobs_⁽¹⁾, which by defaul
 ## Incompatibilities
 Impaling and [Waterjet](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Waterjet) are mutually exclusive, and cannot be combined.
 
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Impaling can be disabled in the mod config. |
+
 ***
 1. ↑ Features are configurable.
