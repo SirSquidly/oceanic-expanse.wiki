@@ -33,9 +33,6 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 #### [Impaling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Impaling)
 * Can now be disabled in the config  
 
-#### [Loyalty](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Loyalty)
-* Can now be disabled in the config  
-
 #### [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide)
 * Can now be disabled in the config  
 
