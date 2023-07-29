@@ -10,7 +10,12 @@ Alternatively, a coconut falling over 6 blocks will break into 2 cracked coconut
 
 ## Usage
 ### Food
-Raw cod restores 3 hunger and 4.0 saturation.
+Cracked Coconuts restores 3 hunger and 3.6 saturation.
 
 ### Crafting Ingredient
 Crafting a Cracked coconut with a bucket produces a bucket of milk.
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| 1.0.7 | Set the Saturation value to 3.6 |
