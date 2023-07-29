@@ -9,14 +9,6 @@ When the affected entity is falling, it will be pulled down, increasing and mult
 ### In Water
 When the affected entity is in Water, they are pulled down in the same manner as falling. This behavior is altered if Aqua Acrobatics is installed.
 
-## Mod Compatibility
-### Aqua Acrobatics
-If the mod Aqua Acrobatics is installed, the pull when submerged in water is more intense, requiring the player to Sprint-Swim in order to elevate themselves.
-
-### Potion Descriptions
-The following description is attached to Descent when Potion Descriptions is installed:  
-`Pulls affected entities downward.`
-
 ## Causes
 | Cause     | Potency | Length | Notes | 
 | --------- | ------ | ------ | ------ |
@@ -25,3 +17,12 @@ The following description is attached to Descent when Potion Descriptions is ins
 | Arrow of Descent     | I  | 0:15   |    |
 | Lingering Potion of Descent | I  | 0:30   |   |
 | [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots) | I  | 0:10   | Constantly reapplied when worn, never runs out. |
+
+
+## Mod Compatibility
+### Aqua Acrobatics
+If the mod Aqua Acrobatics is installed, the pull when submerged in water is more intense, requiring the player to Sprint-Swim in order to elevate themselves.
+
+### Potion Descriptions
+The following description is attached to Descent when Potion Descriptions is installed:  
+`Pulls affected entities downward.`
