@@ -2,7 +2,7 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 
 ## Additions
 
-### Mod Compatibility
+### [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)
 * Added Enchantment Descriptions support for:  
    * Channeling  
    * Impaling  
