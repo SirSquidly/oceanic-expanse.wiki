@@ -19,6 +19,11 @@ Channeling and [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Ript
 | [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Channeling can be disabled in the mod config. |
 
 
+## Mod Compatibility
+### Enchantment Descriptions
+The following description is attached to Channeling when Enchantment Descriptions is installed:  
+`Strikes lightning when impacting a mob or lightning rod during a thunderstorm.`
+
 ***
 
 1. ↑ Features are configurable.
