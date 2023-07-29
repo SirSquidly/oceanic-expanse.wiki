@@ -4,24 +4,24 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 
 ### [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)
 * Added Enchantment Descriptions support for:  
-   * Channeling  
-   * Impaling  
-   * Riptide  
-   * Waterjet  
+   * [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling)  
+   * [Impaling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Impaling)  
+   * [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide)  
+   * [Waterjet](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Waterjet)  
 
 * Added Potion Descriptions support for:  
-   * Conduit Power  
+   * [Conduit Power](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit-Power)  
    * [Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Descent)  
 
 * Added JEI information for:  
-   * Barnacle Shells  
-   * Coconut  
-   * Conduit  
-   * Guardian Spike  
-   * Flowering Palm Leaves  
-   * Sea Oats  
-   * Sea Pickles  
-   * Shelly Sand  
+   * [Barnacle Shells](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Barnacle-Shells)  
+   * [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut)  
+   * [Conduit](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit)  
+   * [Guardian Spike](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Guardian-Spike)  
+   * [Flowering Coconut Leaves](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Flowering-Coconut-Leaves)  
+   * [Shelly Sand](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shelly-Sand)  
+   * [Sea Oats](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Oats)  
+   * [Sea Pickles](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle)  
 
 ## Changes
 
