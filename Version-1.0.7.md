@@ -11,7 +11,7 @@ Version 1.0.7 is an update for Oceanic Expanse that adds minor mods compatibilit
 
 * Added Potion Descriptions support for:  
    * Conduit Power  
-   * Descent  
+   * [Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Descent)  
 
 * Added JEI information for:  
    * Barnacle Shells  
