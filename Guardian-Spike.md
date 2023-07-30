@@ -19,6 +19,7 @@ Guardian Spikes can be crafted with Prismarine Shards to create a [trident](http
 
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Just Enough Items (JEI)
 The following information is attached to Guardian Spikes when JEI is installed:  
 `Guardian Spikes are primarily used to craft Tridents. They are either dropped by an Elder Guardian, or very rarely dropped from a normal Guardian.`  
