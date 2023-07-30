@@ -17,4 +17,4 @@ The following description is attached to Loyalty when Enchantment Descriptions i
 ## History
 | Version | Changes |
 | ------- | ------- |
-| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added a Enchantment Descriptions description. |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added an Enchantment Descriptions description. |
