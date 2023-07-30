@@ -28,3 +28,8 @@ If the mod Aqua Acrobatics is installed, the pull when submerged in water is mor
 ### Potion Descriptions
 The following description is attached to Descent when Potion Descriptions is installed:  
 `Pulls affected entities downward.`
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added a description when Potion Descriptions is installed. |
