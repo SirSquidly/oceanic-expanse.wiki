@@ -18,4 +18,14 @@ Falling onto Guardian Spikes multiplies fall damage by _1.5_⁽¹⁾. Mobs immun
 Guardian Spikes can be crafted with Prismarine Shards to create a [trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident).
 
 
+## Mod Compatibility
+### Just Enough Items (JEI)
+The following information is attached to Guardian Spikes when JEI is installed:  
+`Guardian Spikes are primarily used to craft Tridents. They are either dropped by an Elder Guardian, or very rarely dropped from a normal Guardian.`  
+`  `  
+`Falling onto a Guardian Spike multiplies fall damage by 2.`  
+
+
+***
+
 1. ↑ Features are configurable.
