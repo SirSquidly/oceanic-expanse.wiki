@@ -29,6 +29,7 @@ Conduits emit a light level of _15_⁽¹⁾, no matter the state.
 
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Just Enough Items (JEI)
 The following information is attached to the Conduit when JEI is installed:  
 `A Conduit gives the Conduit Power effect when active, and can attack nearby underwater hostile mobs.`  
