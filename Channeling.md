@@ -20,6 +20,7 @@ Channeling and [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Ript
 
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Enchantment Descriptions
 The following description is attached to Channeling when Enchantment Descriptions is installed:  
 `Strikes lightning when impacting a mob or lightning rod during a thunderstorm.`
