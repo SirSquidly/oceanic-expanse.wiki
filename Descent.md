@@ -32,4 +32,4 @@ The following description is attached to Descent when Potion Descriptions is ins
 ## History
 | Version | Changes |
 | ------- | ------- |
-| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added a description when Potion Descriptions is installed. |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added a Potion Description description. |
