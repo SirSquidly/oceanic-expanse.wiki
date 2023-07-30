@@ -21,3 +21,8 @@ The following information is attached to Flowering Palm Leaves when JEI is insta
 `  `  
 `They cannot be obtained in survival.`  
 
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added JEI information. |
