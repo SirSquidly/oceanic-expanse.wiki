@@ -18,6 +18,7 @@ All given effects are only active when the entity's head remains submerged, and 
 | Charm    | I   | 0:01   | Reapplied every second, at the cost of 1 durability each time. |
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Potion Descriptions
 The following description is attached to Conduit Power when Potion Descriptions is installed:  
 `Grants Water Breathing, Night Vision, and Haste when submerged in water.`
