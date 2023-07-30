@@ -25,6 +25,18 @@ If the bottom half of tall sea oats are touching a solid side of a block, it wil
 
 Using a shovel on sandy sea oats drops a copy of the sand block the oats are planted on, and reverts to its default state.
 
+
+
+## Mod Compatibility
+### Just Enough Items (JEI)
+The following information is attached to Sea Oats when JEI is installed:  
+`Sea Oats come in Short and Tall variants, with the Tall variant able to generate Sand.`  
+`  `  
+`If Tall Sea Oats have a block touching 1 side, they have a chance to become sandy on the bottom. Using a Shovel on the Tall Sea Oats will harvest a duplicate of the sand it is planted on.`  
+`  `  
+`Using Shears on Tall Sea Oats will cut it into Short Sea Oats, while using Bonemeal on Short Sea Oats will grow it into Tall Sea Oats.`
+
+
 ***
 1. ↑ Features are configurable.
 2. ↑ This applies to any vanilla Sand (normal and red), along with any modded blocks extended from BlockSand.
