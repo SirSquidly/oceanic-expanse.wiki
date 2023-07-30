@@ -28,6 +28,7 @@ Using a shovel on sandy sea oats drops a copy of the sand block the oats are pla
 
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Just Enough Items (JEI)
 The following information is attached to Sea Oats when JEI is installed:  
 `Sea Oats come in Short and Tall variants, with the Tall variant able to generate Sand.`  
