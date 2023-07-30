@@ -11,3 +11,12 @@ Flowering coconut leaves spawn as part of [coconut trees](https://github.com/Sir
 
 ## Usage
 Each random tick, there is a 20% chance of spawning a [coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut) below it, as long as the space below is only occupied by air. Bonemeal can be used to imminently run this chance. 
+
+
+## Mod Compatibility
+### Just Enough Items (JEI)
+The following information is attached to Flowering Palm Leaves when JEI is installed:  
+`Flowering Palm Leaves grow Coconuts on their bottom, and can be bonemealed.`  
+`  `  
+`They cannot be obtained in survival.`  
+
