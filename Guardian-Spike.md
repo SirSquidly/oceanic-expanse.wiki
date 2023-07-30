@@ -27,6 +27,12 @@ The following information is attached to Guardian Spikes when JEI is installed:
 `Falling onto a Guardian Spike multiplies fall damage by 2.`  
 
 
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added JEI information. |
+
+
 ***
 
 1. ↑ Features are configurable.
