@@ -14,6 +14,7 @@ Each random tick, there is a 20% chance of spawning a [coconut](https://github.c
 
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Just Enough Items (JEI)
 The following information is attached to Flowering Palm Leaves when JEI is installed:  
 `Flowering Palm Leaves grow Coconuts on their bottom, and can be bonemealed.`  
