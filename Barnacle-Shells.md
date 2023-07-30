@@ -28,4 +28,4 @@ The following information is attached to Barnacle Shells when JEI is installed:
 ## History
 | Version | Changes |
 | ------- | ------- |
-| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Barnacle Shells can now be brewed in an Awkward Potion to create Potion of Descent. |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Barnacle Shells can now be brewed in an Awkward Potion to create Potion of Descent, and added JEI information. |
