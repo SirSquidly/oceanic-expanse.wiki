@@ -18,6 +18,7 @@ Barnacle shells can be used to brew a [potion of descent](https://github.com/Sir
 
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Just Enough Items (JEI)
 The following information is attached to Barnacle Shells when JEI is installed:  
 `Barnacle Shells can be used to craft Coquina, or brew Potions of Descent.  `  
