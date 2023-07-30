@@ -36,6 +36,12 @@ The following information is attached to Coconuts when JEI is installed:
 `If a coconut falls from a height greater than 5 blocks or is mined with any tool, it will drop 2 Cracked Coconuts.  `  
 
 
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added JEI information. |
+
+
 ***
 
 1. ↑ Features are configurable.
