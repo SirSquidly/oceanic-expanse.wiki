@@ -11,6 +11,7 @@ If the player use riptide near a mob or another player, the trident deals throwi
 Riptide is mutually exclusive with Loyalty and [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling).
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Enchantment Descriptions
 The following description is attached to Riptide when Enchantment Descriptions is installed:  
 `Launches the owner in the direction they are facing, if they are wet.`
