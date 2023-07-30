@@ -22,3 +22,9 @@ _Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/
 ### Potion Descriptions
 The following description is attached to Conduit Power when Potion Descriptions is installed:  
 `Grants Water Breathing, Night Vision, and Haste when submerged in water.`
+
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added a description when Potion Descriptions is installed. |
