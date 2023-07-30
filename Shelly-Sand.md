@@ -40,4 +40,4 @@ The following information is attached to Shelly Sand when JEI is installed:
 ## History
 | Version | Changes |
 | ------- | ------- |
-| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Shelly Sand Hardness and Blast Resistance are both set to 0.5 |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Shelly Sand Hardness and Blast Resistance are both set to 0.5, and added JEI information. |
