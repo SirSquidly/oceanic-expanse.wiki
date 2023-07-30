@@ -40,6 +40,13 @@ The following information is attached to the Conduit when JEI is installed:
 `  `  
 `If there are at lest 42 block in the frame, the conduit will begin 'hunting', dealing damage to any wet hostile mobs within 8 blocks.`  
 
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added JEI information. |
+
+
 ## Trivia
 * The Eye of the Sea in the Conduit is rendered using a separate entity, which exists only to be rendered by the conduit tile entity.
 * The _Conduit Pulse_⁽¹⁾ feature came from me (mod dev) gaslighting myself because of a bad gif on the Minecraft Wiki ([link](https://minecraft.fandom.com/wiki/Conduit?file=Activated_conduit.gif#Gallery)).
