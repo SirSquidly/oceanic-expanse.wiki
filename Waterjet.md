@@ -14,5 +14,10 @@ _Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/
 The following description is attached to Waterjet when Enchantment Descriptions is installed:  
 `Increases the damage to wet mobs.`
 
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added a description when Enchantment Descriptions is installed. |
+
 ***
 1. ↑ Features are configurable.
