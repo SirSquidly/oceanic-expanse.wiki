@@ -31,6 +31,7 @@ Loot Table:
 
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Just Enough Items (JEI)
 The following information is attached to Shelly Sand when JEI is installed:  
 `Shelly Sand can be either right-clicked with a shovel or mined to obtain loot. It can also be directly obtained using Silk Touch.`  
