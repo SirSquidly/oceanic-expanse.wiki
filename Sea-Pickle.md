@@ -22,3 +22,11 @@ Using Bonemeal on sea pickle(s) increases the amount in a colony by 1 - 3 pickle
 
 ### Smelting Ingredient
 Sea pickles can be smelted to produce lime dye.
+
+
+## Mod Compatibility
+### Just Enough Items (JEI)
+The following information is attached to Sea Pickles when JEI is installed:  
+`Sea Pickles can be placed into groups up to 4. When underwater, they emit light.`  
+`  `  
+`Using Bonemeal on a colony of Sea Pickles less than 4 will increase the number. If the colony is atop a Coral Block, Sea Pickles can be spread atop nearby Coral Blocks.`  
