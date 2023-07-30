@@ -3,7 +3,7 @@ Compatibility between mods becomes complicated very fast, as varying standards a
 | Mod Name | Compatibility | Notes |
 | ---------------- | ------ | ------ |
 | Aqua Acrobatics | Compatable | When installed, the [the Descent effect is intensified to require fast swimming](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Descent#aqua-acrobatics). |
-| Enchantment Descriptions | Compatable  | Descriptions are added for Impaling, Waterjet, Channeling, and Riptide. |
+| Enchantment Descriptions | Compatable  | Descriptions are added for [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling#enchantment-descriptions), [Impaling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Impaling#enchantment-descriptions), [Loyalty](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Loyalty#enchantment-descriptions), and [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide#enchantment-descriptions). |
 | Fluidlogged API | Compatable | Oceanic Expanse blocks are automatically fluidloggable, and worldgen is altered to allow surface plants. **This only functions in a freshly generated world, this is just how Fluidlogged works**. |
 | Just Enough Items (JEI) | Compatable  | Detailed Information is added for Barnacle Shells, Coconuts, Conduits, Guardian Spikes, Flowering Palm Tree Leaves, Sea Oats, Sea Pickles, and Shelly Sand. |
 | Potion Descriptions | Compatable  | Descriptions are added for [Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Descent#potion-descriptions) and Conduit Power. |
