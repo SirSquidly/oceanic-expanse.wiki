@@ -38,6 +38,11 @@ The following information is attached to Sea Oats when JEI is installed:
 `Using Shears on Tall Sea Oats will cut it into Short Sea Oats, while using Bonemeal on Short Sea Oats will grow it into Tall Sea Oats.`
 
 
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added JEI information. |
+
 ***
 1. ↑ Features are configurable.
 2. ↑ This applies to any vanilla Sand (normal and red), along with any modded blocks extended from BlockSand.
