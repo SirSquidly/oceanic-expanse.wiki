@@ -19,4 +19,4 @@ The following description is attached to Riptide when Enchantment Descriptions i
 ## History
 | Version | Changes |
 | ------- | ------- |
-| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Riptide can be disabled in the mod config, and added a description when Enchantment Descriptions is installed. |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Riptide can be disabled in the mod config, and added a Enchantment Descriptions description. |
