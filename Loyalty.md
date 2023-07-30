@@ -9,6 +9,7 @@ Returning Tridents will not deal damage to mobs, and can pass through blocks. _A
 Loyalty is mutually exclusive with [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide).
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Enchantment Descriptions
 The following description is attached to Loyalty when Enchantment Descriptions is installed:  
 `Returns to the owner upon impacting a mob or block.`
