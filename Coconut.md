@@ -24,4 +24,17 @@ A falling coconut damages any player, mod, or item it falls on. This damage is p
 
 A coconut falling from a height greater than or equal to 6 blocks⁽¹⁾ will instead break upon touching the ground, dropping two cracked coconuts.
 
+
+## Mod Compatibility
+### Just Enough Items (JEI)
+The following information is attached to Coconuts when JEI is installed:  
+`Coconuts are a gravity-affected block.  `  
+`  `  
+`If a coconut lands on a mob, it will deal damage equal to [distance fallen] - 1, capped at 19 damage.  `  
+`  `  
+`If a coconut falls from a height greater than 5 blocks or is mined with any tool, it will drop 2 Cracked Coconuts.  `  
+
+
+***
+
 1. ↑ Features are configurable.
