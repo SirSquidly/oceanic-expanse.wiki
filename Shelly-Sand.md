@@ -29,6 +29,13 @@ Loot Table:
 | [Nautilus Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Nautilus-Shell)| ⁵⁄₂₃₅   | 2.13%     |
 
 
+
+## Mod Compatibility
+### Just Enough Items (JEI)
+The following information is attached to Shelly Sand when JEI is installed:  
+`Shelly Sand can be either right-clicked with a shovel or mined to obtain loot. It can also be directly obtained using Silk Touch.`  
+
+
 ## History
 | Version | Changes |
 | ------- | ------- |
