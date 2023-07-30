@@ -22,7 +22,7 @@ The following description is attached to Channeling when Enchantment Description
 ## History
 | Version | Changes |
 | ------- | ------- |
-| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Channeling can be disabled in the mod config, and added a Enchantment Descriptions description. |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Channeling can be disabled in the mod config, and added an Enchantment Descriptions description. |
 
 ***
 
