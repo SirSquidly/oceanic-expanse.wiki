@@ -25,6 +25,7 @@ Sea pickles can be smelted to produce lime dye.
 
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Just Enough Items (JEI)
 The following information is attached to Sea Pickles when JEI is installed:  
 `Sea Pickles can be placed into groups up to 4. When underwater, they emit light.`  
