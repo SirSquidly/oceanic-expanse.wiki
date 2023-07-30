@@ -19,7 +19,9 @@ When the affected entity is in Water, they are pulled down in the same manner as
 | [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots) | I  | 0:10   | Constantly reapplied when worn, never runs out. |
 
 
-## [Mod Compatability](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)
+## Mod Compatability
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
+
 ### Aqua Acrobatics
 If the mod Aqua Acrobatics is installed, the pull when submerged in water is more intense, requiring the player to Sprint-Swim in order to elevate themselves.
 
