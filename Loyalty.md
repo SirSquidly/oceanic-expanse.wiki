@@ -13,3 +13,8 @@ _Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/
 ### Enchantment Descriptions
 The following description is attached to Loyalty when Enchantment Descriptions is installed:  
 `Returns to the owner upon impacting a mob or block.`
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added a description when Enchantment Descriptions is installed. |
