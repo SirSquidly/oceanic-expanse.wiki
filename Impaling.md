@@ -18,7 +18,7 @@ The following description is attached to Impaling when Enchantment Descriptions 
 ## History
 | Version | Changes |
 | ------- | ------- |
-| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Impaling can be disabled in the mod config, and added a Enchantment Descriptions description. |
+| [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Impaling can be disabled in the mod config, and added an Enchantment Descriptions description. |
 
 ***
 1. ↑ Features are configurable.
