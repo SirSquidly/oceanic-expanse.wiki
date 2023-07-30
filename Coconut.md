@@ -26,6 +26,7 @@ A coconut falling from a height greater than or equal to 6 blocks⁽¹⁾ will i
 
 
 ## Mod Compatibility
+_Main page: [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)_  
 ### Just Enough Items (JEI)
 The following information is attached to Coconuts when JEI is installed:  
 `Coconuts are a gravity-affected block.  `  
