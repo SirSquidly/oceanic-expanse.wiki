@@ -1,5 +1,5 @@
 ![Mod Card](https://i.imgur.com/OaWvxJL.png "Oceanic Expanse - 1.1 Card")
-1.1.0: Back up your world before updating! Worlds made PRE-1.1.0 WITH Fluidlogged API are NOT COMPATIBLE WITH THE CURRENT VERSION! YOU HAVE BEEN WARNED.
+1.1.0: Backup your world before updating! Worlds made PRE-1.1.0 WITH Fluidlogged API are **NOT COMPATIBLE** WITH THE CURRENT VERSION!
 
 Also, requires MixinBooter.
 
