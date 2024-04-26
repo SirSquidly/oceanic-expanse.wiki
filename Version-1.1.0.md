@@ -41,33 +41,76 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 ### Enchantments
 
 #### Mob Stomp
+* Exclusive to the [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots).
+* Deals damage to a mob when landing on them, proportional to the distance fallen, multiplied by the enchantment level.
+* Resets fall damage on a successful stomp.
+* Has 2 levels.
+* Takes 1 Durability Damage on a successful stomp.
+* Bounces the user back up after a successful bounce, proportional to the damage dealt.
 
 ### Items
 #### Bleak Mulch
+* Removes Seagrass in a 15x15x15 area.
+* Crafted using 1 Pearl and 1 Prismarine Shard.
+
 #### Cooked Crab
+* Restores 6 hunger and 7.2 saturation.
+
 #### Cooked Lobster
+* Restores 8 hunger and 12.8 saturation.
+
 #### Crab Bisque
+* Restores 10 hunger and 16 saturation.
+* Crafted using 1 Bowl, 1 Bucket of Milk, 1 Cooked Crab, and 1 Crustacean Shell.
+
 #### Crustacean Shell
+* Used to craft Coquina, Bonemeal, Crab Bisque, and Lobster Bisque.
+
 #### Conduit Charm
+* Automatically activates when underwater, and without Conduit Power.
+* Operates in Pulses, granting Conduit Power for 5 seconds.
+* Also grants Conduit Power to any players in a 16x16x16 area.
+* Make a beat and particle pull each Pulse.
+* Takes Durability Damage on each Pulse
+* Lasts for 2.5 minutes of constant usage.
+* Crafted using 1 Pearl, 2 Nautilus Shells, and 5 Iron Nuggets.
+* Cannot be given Mending or Unbreaking.
+
 #### Glow Item Frame
+* A variant of the item frame.
+* Has a slight glow, but doesn't produce light.
+* Renders held items fullbright.
+* Can be placed on ceilings and floors.
+* Crafted using 1 Glow Ink Sac and 1 Item Frame.
+
 #### Lobster Bisque
+* Restores 14 hunger and 22.4 saturation.
+* Crafted using 1 Bowl, 1 Bucket of Milk, 1 Cooked Lobster, and 1 Crustacean Shell.
+
 #### Raw Crab
 * Drops from crabs.
+* Restores 2 hunger and 1.6 saturation.
 * Can be cooked into Cooked Crab.
 
 #### Raw Lobster
 * Drops from lobsters.
+* Restores 3 hunger and 0.9 saturation.
 * Can be cooked into Cooked Lobster.
 
 #### Sponge Chunk
+* Collects water in a 5x5x5 area.
+* Holds up to 30 Water.
+* Cook in a furnace to dry.
+* Used to craft Sponge blocks if dry, or Wet Sponge when wet.
 
 #### Tropical Slimeball
 * Drops from Tropical Slimes.
-* Removes 1.5 shanks and restores 4 air bubbles. Does not affect Saturation.
+* Removes 3 hunger and restores 4 air bubbles. Does not affect Saturation.
 * Used to craft Tropical Slime Blocks.
 * Eaten at double the speed of normal food items.
 
 #### Palm Boats
+* A new boat type, crafted from Palm Planks.
 
 ### Mobs
 #### [Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster)
