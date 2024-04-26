@@ -2,7 +2,7 @@
 
 Version 1.1.0, referred to as **Shine & Brine**, is a major update for Oceanic Expanse released on April 24, 2024. 
 
-It focused on adding additional deep sea/sea floor features such as Lobsters, Tropical Slimes, additional valuables such as the Pearl and Prismarine Pots, along with adding additional depth and polish to existing features such as the [Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab), [Clam](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Clam), [Drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned), [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident), and Heavy Boots. 
+It focused on adding additional deep sea/sea floor features such as [Lobsters](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster), Tropical Slimes, additional valuables such as the Pearl and Prismarine Pots, along with adding additional depth and polish to existing features such as the [Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab), [Clam](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Clam), [Drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned), [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident), and Heavy Boots. 
 
 ## Additions
 
@@ -34,7 +34,7 @@ It focused on adding additional deep sea/sea floor features such as Lobsters, Tr
 #### Palm Boats
 
 ### Mobs
-#### Lobster
+#### [Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster)
 #### Tropical Slime
 
 ## Changes
