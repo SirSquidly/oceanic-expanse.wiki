@@ -9,10 +9,34 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 ### Blocks
 
 #### Tropical Slime Block
+* Pushes and pulls adjacent blocks, just like normal Slime Blocks.
+* Cannot be pulled by a Sticky Piston.
+* Has Momentum-Based collision, allowing fast entities to pass straight through.
+* Tropical Slimes always move straight through.
+* Crafted using 9 Tropical Slimeballs, can be reversed.
+
 #### Prismarine Pot
+* A new container, with 4 slots.
+* Crafted using 1 Pearl, and 7 Prismarine Shards.
+* Drops 3 (+ Fortune Level) to 7 Prismarine Shards when mined without Silk Touch.
+* Can be plugged using a Wood Button, preventing access.
+* Dramatically increases in hardness when plugged.
+* In Creative Mode, can be un-plugged using an Axe.
+
 #### Pickled Head
+* Outputs a comparator signal depending on weather. 3 in Rain, 7 in Thunder.
+* Changes appearance when wet.
+* Plays Drowned sounds when attached to a Noteblock.
+* Dropped by killing a Pickled with a Charged Creeper explosion.
+* Rarely dropped by bonemealing a Pickled, at a 6.9% chance.
+
 #### Nacre Block
+* Crafted using 1 Pearl.
+* Slowly changes in hue.
+
 #### Smooth Nacre Block
+* Currently unobtainable.
+* Slowly changes in hue.
 
 ### Enchantments
 
@@ -28,14 +52,44 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 #### Glow Item Frame
 #### Lobster Bisque
 #### Raw Crab
+* Drops from crabs.
+* Can be cooked into Cooked Crab.
+
 #### Raw Lobster
+* Drops from lobsters.
+* Can be cooked into Cooked Lobster.
+
 #### Sponge Chunk
+
 #### Tropical Slimeball
+* Drops from Tropical Slimes.
+* Removes 1.5 shanks and restores 4 air bubbles. Does not affect Saturation.
+* Used to craft Tropical Slime Blocks.
+* Eaten at double the speed of normal food items.
+
 #### Palm Boats
 
 ### Mobs
 #### [Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster)
+* Come in 9 variants, or split-colored.
+* Come in varying sizes, which affect their health, speed, damage, and drops.
+* Consume food items given to them, or collected from the floor.
+* Attempt to molt after 2.5 minutes, requiring enough fullness to succeed.
+* Molting increases their size by 1, drops a Crustacean Shell, and gives them Weakness for 15 seconds.
+* Can be saddled and ridden at sizes over 12.
+* Using shears on a saddled lobster removes the saddle.
+* Can be bred using Clownfish. One will then search for a Water block, then spawn the baby.
+
 #### Tropical Slime
+* A variant of Slime, spawning on the ocean floor of Slime Chunks.
+* Spawns at a Medium Size, with rare Large sizes only spawning based on Regional Difficulty.
+* Spawns a Tropical Fish on death.
+* Hostile only to wet players.
+* Bucketing kills them instantly, instead giving a Bucket of Tropical Fish.
+* Burning evaporates them!
+* Also spawn in Jungle Biomes, depending on the Moon Phase.
+* Has custom sound effects!
+
 
 ## Changes
 
