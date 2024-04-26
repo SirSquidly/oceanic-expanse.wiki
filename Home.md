@@ -11,7 +11,7 @@ Mobs:
 * [Cod](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cod)
 * [Drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned)
 * [Glow Squid](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Squid)
-* Lobster
+* [Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster)
 * [Salmon](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Salmon)
 * [Pufferfish](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pufferfish)
 * [Tropical Fish](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tropical-Fish)
