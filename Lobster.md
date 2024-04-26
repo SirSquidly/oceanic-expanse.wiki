@@ -24,7 +24,7 @@ Lobsters have 1 invisible item slot, being their Mainhand. Interacting with a lo
 Every second, lobsters will eat their held items, adding to their fullness. Any eaten item will only increase fullness by 1.
 
 ### Molting
-Every _2.5 minutes_, Lobsters will be ready to molt. Molting requires the lobster to be an adult, and to be 'full enough'. 
+Every _2.5 minutes_⁽¹⁾, Lobsters will be ready to molt. Molting requires the lobster to be an adult, and to be 'full enough'. 
 
 The formula for full enough is `fullness * 0.75 / current size > 1`.
 
@@ -59,7 +59,7 @@ Lobsters come in 9 base colors, along with having the chance to be split-colored
 
 
 ### Names
-When in a bucket, the bucket name and tooltip will display the exact variant of lobster with a unique name. This name is formatted as [first color]-[secondary color (if not same as body)] Lobster. This leads to combinations such as "Brown Lobster" and "Blue-Red Lobster".
+When in a bucket, the bucket name and tooltip will display the exact variant of lobster with a unique name. This name is formatted as [first color]-[secondary color (if not same as first)] Lobster. This leads to combinations such as "Brown Lobster" and "Blue-Red Lobster".
 
 Split-colored lobsters that are Orange and Black (or reverse) display the custom name "Halloween Lobster".
 
@@ -68,8 +68,7 @@ Split-colored lobsters that are Orange and Black (or reverse) display the custom
 * Size: The size of the lobster. The sizes that spawn naturally are between 1 - 4. Values that are greater than 126 get clamped to 126.
 * Variant: The variant of the lobster.
 * Saddle: If a saddle is on the lobster.
-* MoltCooldown: Number of ticks before a Lobster can molt. Molting occurs at 0 and this timer gets reset to _3000_.
+* MoltCooldown: Number of ticks before a Lobster can molt. Molting occurs at 0 and this timer gets reset to _3000_⁽¹⁾.
 
 ***
-1. ↑ Tropical Fish actually always attempt to spawn in groups of 8, though their strict spawning rules usually don't allow the full group to spawn in.
-2. ↑ Features are configurable.
+1. ↑ Features are configurable.
