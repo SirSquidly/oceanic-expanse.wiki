@@ -231,6 +231,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 #### [Heart of the Sea](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heart-of-the-Sea)
 * Replaced the Texture.
 
+<img align="left" img src='https://minecraft.wiki/images/Ink_Sac_JE1_BE1.png?2f56f' width='40'>
+
 #### Ink Sac
 * Using sprays glow ink.
 * Mobs within the ink cloud are given Blindness, and Glowing for 5 seconds.
@@ -240,6 +242,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 #### Pearl
 * Implemented.
 * Replaced the Texture.
+
+<img align="left" img src='https://minecraft.wiki/images/Water_Bucket_JE1_BE1.png?17e70' width='40'>
 
 #### [Spawn Bucket](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Spawn-Bucket)
 * Displays the variant/color name of Lobsters and Crabs.
@@ -272,7 +276,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Now only avoid ambiently opening if a player is near.
 * Expanded their detection to 8x8x8.
 
-<img align="left" img src='https://i.imgur.com/vpBXVsA.png' width='40'>
+<img align="left" img src='https://i.imgur.com/GKa0nHE.png' width='40'>
 
 #### [Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab)
 * Digging has been completely overhauled, and replaced:
