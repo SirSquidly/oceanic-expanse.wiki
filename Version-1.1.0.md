@@ -53,20 +53,30 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Bounces the user back up after a successful bounce, proportional to the damage dealt.
 
 ### Items
+
+<img align="left" img src='https://i.imgur.com/h1mdBKS.png' width='40'>
+
 #### Bleak Mulch
 * Removes Seagrass in a 15x15x15 area.
 * Crafted using 1 Pearl and 1 Prismarine Shard.
 
+<img align="left" img src='https://i.imgur.com/Yn4m6cW.png' width='40'>
+
 #### Cooked Crab
 * Restores 6 hunger and 7.2 saturation.
 
+<img align="left" img src='https://i.imgur.com/leNboSb.png' width='40'>
+
 #### Cooked Lobster
 * Restores 8 hunger and 12.8 saturation.
+
+<img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
 
 #### Crab Bisque
 * Restores 10 hunger and 16 saturation.
 * Crafted using 1 Bowl, 1 Bucket of Milk, 1 Cooked Crab, and 1 Crustacean Shell.
 
+<img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
 #### Crustacean Shell
 * Used to craft Coquina, Bonemeal, Crab Bisque, and Lobster Bisque.
 
