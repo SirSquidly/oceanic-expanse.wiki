@@ -1,4 +1,4 @@
-<img align="right" img src='https://i.imgur.com/OaWvxJL.png' width='400'>
+<img align="right" img src='https://i.imgur.com/nBNH2kh.gif' width='400'>
 
 Version 1.1.0, referred to as **Shine & Brine**, is a major update for Oceanic Expanse released on April 24, 2024. 
 
@@ -8,7 +8,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 ### Blocks
 
-<img align="left" img src='https://i.imgur.com/RwsqWyA.png' width='40'>
+<img align="left" img src='https://i.imgur.com/VTG577h.png' width='40'>
 
 #### Tropical Slime Block
 * Pushes and pulls adjacent blocks, just like normal Slime Blocks.
@@ -16,6 +16,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Has Momentum-Based collision, allowing fast entities to pass straight through.
 * Tropical Slimes always move straight through.
 * Crafted using 9 Tropical Slimeballs, can be reversed.
+
+<img align="left" img src='https://i.imgur.com/o9obHNA.gif' width='60'>
 
 #### Prismarine Pot
 * A new container, with 4 slots.
@@ -115,6 +117,9 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * A new boat type, crafted from Palm Planks.
 
 ### Mobs
+
+<img align="left" img src='https://i.imgur.com/OAL1lKo.png' width='60'>
+
 #### [Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster)
 * Come in 9 variants, or split-colored.
 * Come in varying sizes, which affect their health, speed, damage, and drops.
@@ -124,6 +129,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Can be saddled and ridden at sizes over 12.
 * Using shears on a saddled lobster removes the saddle.
 * Can be bred using Clownfish. One will then search for a Water block, then spawn the baby.
+
+<img align="left" img src='https://i.imgur.com/kT6zVM6.png' width='40'>
 
 #### Tropical Slime
 * A variant of Slime, spawning on the ocean floor of Slime Chunks.
