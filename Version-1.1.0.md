@@ -27,6 +27,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Dramatically increases in hardness when plugged.
 * In Creative Mode, can be un-plugged using an Axe.
 
+<img align="left" img src='https://i.imgur.com/5qG6tqK.gif' width='30'>
+
 #### Pickled Head
 * Outputs a comparator signal depending on weather. 3 in Rain, 7 in Thunder.
 * Changes appearance when wet.
