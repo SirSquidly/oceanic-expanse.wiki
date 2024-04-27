@@ -1,3 +1,5 @@
+<img src='https://i.imgur.com/OAL1lKo.png' width='300'>
+
 Lobsters are a neutral mob found on Sea Floors. They are a source of Raw Lobster and Crustacean Shells, can be grown to larger sizes, and can be Saddled and ridden when large enough.
 
 ## Spawning
