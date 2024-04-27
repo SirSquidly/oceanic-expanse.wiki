@@ -90,6 +90,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Crafted using 1 Pearl, 2 Nautilus Shells, and 5 Iron Nuggets.
 * Cannot be given Mending or Unbreaking.
 
+<img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
+
 #### Glow Item Frame
 * A variant of the item frame.
 * Has a slight glow, but doesn't produce light.
@@ -97,15 +99,20 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Can be placed on ceilings and floors.
 * Crafted using 1 Glow Ink Sac and 1 Item Frame.
 
+<img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
+
 #### Lobster Bisque
 * Restores 14 hunger and 22.4 saturation.
 * Crafted using 1 Bowl, 1 Bucket of Milk, 1 Cooked Lobster, and 1 Crustacean Shell.
+
+<img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
 
 #### Raw Crab
 * Drops from crabs.
 * Restores 2 hunger and 1.6 saturation.
 * Can be cooked into Cooked Crab.
 
+<img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
 #### Raw Lobster
 * Drops from lobsters.
 * Restores 3 hunger and 0.9 saturation.
