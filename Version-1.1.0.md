@@ -122,6 +122,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Restores 3 hunger and 0.9 saturation.
 * Can be cooked into Cooked Lobster.
 
+<img align="left" img src='https://i.imgur.com/rkzOEVe.gif' width='40'>
+
 #### Sponge Chunk
 * Collects water in a 5x5x5 area.
 * Holds up to 30 Water.
