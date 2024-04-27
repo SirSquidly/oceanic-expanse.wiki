@@ -182,7 +182,9 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 ### Items
 
-#### Glow Ink Sac
+<img align="left" img src='https://i.imgur.com/DxNc5ay.png' width='40'>
+
+#### [Glow Ink Sac](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Ink-Sac)
 * Using sprays ink.
 * Mobs within the ink cloud are given Blindness for 5 seconds.
 
@@ -204,7 +206,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 #### Spawn Egg
 * Tweaked the Crab spawn egg color.
 
-<img align="left" img src='https://i.imgur.com/9PgVb2s.gif' width='40'>
+<img align="left" img src='https://i.imgur.com/VB8rRI2.png' width='40'>
 
 #### [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)
 * Added new 1st and 3ed person animations.
@@ -218,7 +220,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 ### Mobs
 
-<img align="left" img src='https://i.imgur.com/9PgVb2s.gif' width='40'>
+<img align="left" img src='https://i.imgur.com/dsTWgqV.png' width='40'>
+
 #### [Clam](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Clam)
 * Spawn occasionally carrying Sand, Gravel, or Pearls.
 * Have a 100% chance to drop held items on death.
@@ -226,6 +229,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Empty clams can have items placed into them, by interacting while it is open.
 * Now only avoid ambiently opening if a player is near.
 * Expanded their detection to 8x8x8.
+
+<img align="left" img src='https://i.imgur.com/vpBXVsA.png' width='40'>
 
 #### [Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab)
 * Digging has been completely overhauled, and replaced:
@@ -243,9 +248,13 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Added 'HasEgg' nbt tag, if the crab has to go drop off a baby.
 * Replaced the Texture.
 
+<img align="left" img src='https://i.imgur.com/thO3Xcs.gif' width='40'>
+
 #### [Cod](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cod)
 * Smoothed all animations.
 * Added side-to-side flopping animations.
+
+<img align="left" img src='https://i.imgur.com/SoudBBn.png' width='40'>
 
 #### [Drowned](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Drowned)
 * Smoothed trident raising animations, and made more natural.
@@ -257,6 +266,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Smoothed all animations.
 * Added side-to-side flopping animations.
 
+<img align="left" img src='https://i.imgur.com/EX9hQU8.gif' width='40'>
+
 #### [Salmon](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Salmon)
 * Smoothed all animations.
 * Added side-to-side flopping animations.
@@ -264,9 +275,13 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 #### Squid
 * Has a sound when spraying ink.
 
+<img align="left" img src='https://i.imgur.com/JmwXb0A.gif' width='40'>
+
 #### [Tropical Fish](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tropical-Fish)
 * Smoothed all animations.
 * Added side-to-side flopping animations.
+
+<img align="left" img src='https://i.imgur.com/MqnrncA.png' width='40'>
 
 #### [Turtle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle)
 * Renders slightly larger when carrying an egg.
