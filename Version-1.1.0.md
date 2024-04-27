@@ -8,6 +8,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 ### Blocks
 
+<img align="left" img src='https://i.imgur.com/RwsqWyA.png' width='40'>
+
 #### Tropical Slime Block
 * Pushes and pulls adjacent blocks, just like normal Slime Blocks.
 * Cannot be pulled by a Sticky Piston.
