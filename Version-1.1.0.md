@@ -76,9 +76,12 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Restores 10 hunger and 16 saturation.
 * Crafted using 1 Bowl, 1 Bucket of Milk, 1 Cooked Crab, and 1 Crustacean Shell.
 
-<img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
+<img align="left" img src='https://i.imgur.com/M2N1SCn.png' width='40'>
+
 #### Crustacean Shell
 * Used to craft Coquina, Bonemeal, Crab Bisque, and Lobster Bisque.
+
+<img align="left" img src='https://i.imgur.com/9zp7L6R.png' width='40'>
 
 #### Conduit Charm
 * Automatically activates when underwater, and without Conduit Power.
@@ -90,7 +93,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Crafted using 1 Pearl, 2 Nautilus Shells, and 5 Iron Nuggets.
 * Cannot be given Mending or Unbreaking.
 
-<img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
+<img align="left" img src='https://i.imgur.com/rMJpoye.png' width='40'>
 
 #### Glow Item Frame
 * A variant of the item frame.
@@ -99,20 +102,21 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Can be placed on ceilings and floors.
 * Crafted using 1 Glow Ink Sac and 1 Item Frame.
 
-<img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
+<img align="left" img src='https://i.imgur.com/9VHY8Qx.png' width='40'>
 
 #### Lobster Bisque
 * Restores 14 hunger and 22.4 saturation.
 * Crafted using 1 Bowl, 1 Bucket of Milk, 1 Cooked Lobster, and 1 Crustacean Shell.
 
-<img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
+<img align="left" img src='https://i.imgur.com/Rgsm6Ad.png' width='40'>
 
 #### Raw Crab
 * Drops from crabs.
 * Restores 2 hunger and 1.6 saturation.
 * Can be cooked into Cooked Crab.
 
-<img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
+<img align="left" img src='https://i.imgur.com/aiHYHfY.png' width='40'>
+
 #### Raw Lobster
 * Drops from lobsters.
 * Restores 3 hunger and 0.9 saturation.
@@ -124,11 +128,15 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Cook in a furnace to dry.
 * Used to craft Sponge blocks if dry, or Wet Sponge when wet.
 
+<img align="left" img src='https://i.imgur.com/uDSktu6.png' width='40'>
+
 #### Tropical Slimeball
 * Drops from Tropical Slimes.
 * Removes 3 hunger and restores 4 air bubbles. Does not affect Saturation.
 * Used to craft Tropical Slime Blocks.
 * Eaten at double the speed of normal food items.
+
+<img align="left" img src='https://i.imgur.com/otUvqsU.png' width='40'>
 
 #### Palm Boats
 * A new boat type, crafted from Palm Planks.
@@ -214,12 +222,16 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Using sprays ink.
 * Mobs within the ink cloud are given Blindness for 5 seconds.
 
+<img align="left" img src='https://i.imgur.com/OlQhoSl.png' width='40'>
+
 #### [Heart of the Sea](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heart-of-the-Sea)
 * Replaced the Texture.
 
 #### Ink Sac
 * Using sprays glow ink.
 * Mobs within the ink cloud are given Blindness, and Glowing for 5 seconds.
+
+<img align="left" img src='https://i.imgur.com/056MShB.png' width='40'>
 
 #### Pearl
 * Implemented.
