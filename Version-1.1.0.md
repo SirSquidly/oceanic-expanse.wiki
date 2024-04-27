@@ -307,6 +307,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Added player-style swimming animations when going directly up or down to a target.
 * No longer in-fight with fellow Drowned.
 * Added a unique loot table for Drowned Captains.
+* Can spawn with their equipment enchanted.
 
 #### [Pufferfish](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pufferfish)
 * Smoothed all animations.
@@ -332,10 +333,59 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 #### [Turtle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle)
 * Renders slightly larger when carrying an egg.
 
+### [Mod Compatibilities](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Mod-Compatibilities)
+
+#### Enchantment Descriptions
+* Added an Enchantment Description for Mob Stomp.
+
+#### Fluidlogged API
+* Added Prismarine Pots to the Fluidlogged API.
+
+#### JEI
+* Removed Double Slabs from appearing in the menu.
+
+***
+
+## Removals
+
+### Blocks
+
+<img align="left" img src='https://i.imgur.com/PI83QMp.gif' width='40'>
+
+#### Kelp Stem
+* Removed to consolidate into Kelp.
+
+#### Tall Seagrass
+* Removed to consolidate into Seagrass.
+
+
+### Items
+
+<img align="left" img src='https://i.imgur.com/C6zBvjB.png' width='40'>
+
+#### [Bleach](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Chlorine)
+* Removed and replaced by Bleak Mulch.
 
 ## Bugfixes
 
+* [#31](https://github.com/SirSquidly/Oceanic-Expanse/issues/31) - BucketMobEvent causing a crash.
+* [#36](https://github.com/SirSquidly/Oceanic-Expanse/issues/36) - Certain blocks don't filter light, when using Fluidlogged API.
+* [#42](https://github.com/SirSquidly/Oceanic-Expanse/issues/42) - Disabling Channeling also disables Loyalty.
+* [#45](https://github.com/SirSquidly/Oceanic-Expanse/issues/45) - InjectAIEvent causing a crash.
+* [#48](https://github.com/SirSquidly/Oceanic-Expanse/issues/48) - Shear on short Sea Oats returns 2.
+* [#49](https://github.com/SirSquidly/Oceanic-Expanse/issues/49) - Fish do not despawn.
+* [#50](https://github.com/SirSquidly/Oceanic-Expanse/issues/50) - Multiple blocks don't support modded shears.
+* [#54](https://github.com/SirSquidly/Oceanic-Expanse/issues/54) - Multiple world gen issues if blocks are disabled.
+* [#55](https://github.com/SirSquidly/Oceanic-Expanse/issues/55) - Slabs cause items, particles, ect to render pitch black atop them.
+* [#56](https://github.com/SirSquidly/Oceanic-Expanse/issues/56) - Descent pulls down Creative/Spectator Mode players.
+* [#57](https://github.com/SirSquidly/Oceanic-Expanse/issues/57) - Bucketed Mobs keep their Leash.
+* [#59](https://github.com/SirSquidly/Oceanic-Expanse/issues/59) - InjectAIEvent causing a crash.
 * Fixed bouncing Tridents repeatedly dealing attack damage.
 * Fixed bouncing Tridents repeatedly taking durability damage.
+* Fixed Clam Death not using the correct Subtitles.
+* Fixed Conduits making active sounds, when not active.
+* Fixed Conduit Power nullifying Descent.
+* Fixed Spawn Buckets holding Null causing a crash.
 * Fixed Tridents not taking damage when used for a melee attack.
 * Fixed Tridents not taking damage when used to mine blocks.
+* Fixed Turtles not moving on land.
