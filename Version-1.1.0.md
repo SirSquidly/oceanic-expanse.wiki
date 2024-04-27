@@ -133,21 +133,48 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 * Also spawn in Jungle Biomes, depending on the Moon Phase.
 * Has custom sound effects!
 
+### World generation
+
+#### Monument Pots
+* Generates within Ocean Monuments.
+* Uses it's own loot table, `oe:chests/monument_mystic`.
+
+### Gameplay
+
+#### Drown Conversion
+* Zombies underwater for ~16 seconds convert into Drowned.
+
+#### Drown Disabling
+* Most undead mobs no longer loose air underwater.
+
+#### Swim Removal
+* Most undead mobs no longer Swim, instead sinking into water.
+
+
+***
 
 ## Changes
 
 ### Blocks
 
+<img align="left" img src='https://i.imgur.com/0TyF1p8.png' width='40'>
+
 #### [Blue Ice](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Blue-Ice)
 * Crafted using 9 Packed Ice.
+
+<img align="left" img src='https://i.imgur.com/yR0e5F8.png' width='40'>
 
 #### [Coquina](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coquina)
 * Recipe changed to Bonemeal and either [Barnacle Shells](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Barnacle-Shells), [Turtle Scute](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Scute), or Crustacean Shell.
 * Recipe changed to only give 1.
 
+<img align="left" img src='https://i.imgur.com/LN93e0o.png' width='40'>
+
 #### [Palm Planks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
 * Can be crafted using [Stripped Palm Log](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Log).
 * Can be crafted using [Stripped Palm Wood](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood).
+
+<img align="left" img src='https://i.imgur.com/9PgVb2s.gif' width='40'>
 
 #### [Tube Sponge](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tube-Sponge)
 * Changed shear harvest to drop 2, if harvested at full age, making tube sponges farmable.
@@ -155,8 +182,16 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 ### Items
 
+#### Glow Ink Sac
+* Using sprays ink.
+* Mobs within the ink cloud are given Blindness for 5 seconds.
+
 #### [Heart of the Sea](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heart-of-the-Sea)
 * Replaced the Texture.
+
+#### Ink Sac
+* Using sprays glow ink.
+* Mobs within the ink cloud are given Blindness, and Glowing for 5 seconds.
 
 #### Pearl
 * Implemented.
@@ -168,6 +203,8 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 #### Spawn Egg
 * Tweaked the Crab spawn egg color.
+
+<img align="left" img src='https://i.imgur.com/9PgVb2s.gif' width='40'>
 
 #### [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)
 * Added new 1st and 3ed person animations.
@@ -181,6 +218,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 ### Mobs
 
+<img align="left" img src='https://i.imgur.com/9PgVb2s.gif' width='40'>
 #### [Clam](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Clam)
 * Spawn occasionally carrying Sand, Gravel, or Pearls.
 * Have a 100% chance to drop held items on death.
