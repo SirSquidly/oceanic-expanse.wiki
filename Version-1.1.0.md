@@ -1,4 +1,4 @@
-<img align="right" img src='https://i.imgur.com/nBNH2kh.gif' width='400'>
+<img align="right" img src='https://i.imgur.com/OaWvxJL.png' width='400'>
 
 Version 1.1.0, referred to as **Shine & Brine**, is a major update for Oceanic Expanse released on April 24, 2024. 
 
