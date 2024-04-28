@@ -4,7 +4,7 @@ Crab Bisque is a food item.
 
 ## Obtaining
 ### Crafting
-Crab Bisque can be crafted using [Cooked Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cooked-Crab), 1 Crustacean Shell, 1 Milk Bucket, and 1 Bowl.
+Crab Bisque can be crafted using a [Cooked Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cooked-Crab), a [Crustacean Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crustacean-Shell), a Milk Bucket, and a Bowl.
 
 ## Usage
 ### Food
