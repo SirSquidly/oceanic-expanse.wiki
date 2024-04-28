@@ -8,6 +8,9 @@ Repeatedly hitting a palm boat will make it drop as an item. Tools and weapons t
 ### Crafting
 Palm Boats can be crafted using 5 [Palm Planks](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks).
 
+## Usage
+Palm Boats share the same uses, properties, and rotation as vanilla boats.
+
 ## History
 | Version | Changes |
 | ------- | ------- |
