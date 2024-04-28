@@ -9,9 +9,9 @@ Lobsters spawn in different sizes, between 1 - 4.
 
 ## Drops
 When killed, adult lobsters drop:
-* 1 Raw Lobster
+* 1 [Raw Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Raw-Lobster)
 * 1–3 Exp when killed by a player or tamed wolf.
-* 0-1 Crustacean Shell
+* 0-1 [Crustacean Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crustacean-Shell)
 
 The drops of the lobster are multiplied by `size / 3`, rounded down. Along with this, each level of Looting has a 50% chance to add 1 more set of drops. Exp drops are not affected.
 
