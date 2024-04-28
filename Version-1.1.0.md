@@ -58,34 +58,34 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 <img align="left" img src='https://i.imgur.com/h1mdBKS.png' width='40'>
 
-#### Bleak Mulch
+#### [Bleak Mulch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Bleak-Mulch)
 * Removes Seagrass in a 15x15x15 area.
 * Crafted using 1 Pearl and 1 Prismarine Shard.
 
 <img align="left" img src='https://i.imgur.com/Yn4m6cW.png' width='40'>
 
-#### Cooked Crab
+#### [Cooked Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cooked-Crab)
 * Restores 6 hunger and 7.2 saturation.
 
 <img align="left" img src='https://i.imgur.com/leNboSb.png' width='40'>
 
-#### Cooked Lobster
+#### [Cooked Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cooked-Lobster)
 * Restores 8 hunger and 12.8 saturation.
 
 <img align="left" img src='https://i.imgur.com/kcsEqd1.png' width='40'>
 
-#### Crab Bisque
+#### [Crab Bisque](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab-Bisque)
 * Restores 10 hunger and 16 saturation.
 * Crafted using 1 Bowl, 1 Bucket of Milk, 1 Cooked Crab, and 1 Crustacean Shell.
 
 <img align="left" img src='https://i.imgur.com/M2N1SCn.png' width='40'>
 
-#### Crustacean Shell
+#### [Crustacean Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crustacean-Shell)
 * Used to craft Coquina, Bonemeal, Crab Bisque, and Lobster Bisque.
 
 <img align="left" img src='https://i.imgur.com/9zp7L6R.png' width='40'>
 
-#### Conduit Charm
+#### [Conduit Charm](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit-Charm)
 * Automatically activates when underwater, and without Conduit Power.
 * Operates in Pulses, granting Conduit Power for 5 seconds.
 * Also grants Conduit Power to any players in a 16x16x16 area.
@@ -97,7 +97,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 <img align="left" img src='https://i.imgur.com/rMJpoye.png' width='40'>
 
-#### Glow Item Frame
+#### [Glow Item Frame](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Item-Frame)
 * A variant of the item frame.
 * Has a slight glow, but doesn't produce light.
 * Renders held items fullbright.
@@ -106,27 +106,27 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 <img align="left" img src='https://i.imgur.com/9VHY8Qx.png' width='40'>
 
-#### Lobster Bisque
+#### [Lobster Bisque](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster-Bisque)
 * Restores 14 hunger and 22.4 saturation.
 * Crafted using 1 Bowl, 1 Bucket of Milk, 1 Cooked Lobster, and 1 Crustacean Shell.
 
 <img align="left" img src='https://i.imgur.com/Rgsm6Ad.png' width='40'>
 
-#### Raw Crab
+#### [Raw Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Raw-Crab)
 * Drops from crabs.
 * Restores 2 hunger and 1.6 saturation.
 * Can be cooked into Cooked Crab.
 
 <img align="left" img src='https://i.imgur.com/aiHYHfY.png' width='40'>
 
-#### Raw Lobster
+#### [Raw Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Raw-Lobster)
 * Drops from lobsters.
 * Restores 3 hunger and 0.9 saturation.
 * Can be cooked into Cooked Lobster.
 
 <img align="left" img src='https://i.imgur.com/rkzOEVe.gif' width='40'>
 
-#### Sponge Chunk
+#### [Sponge Chunk](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sponge-Chunk)
 * Collects water in a 5x5x5 area.
 * Holds up to 30 Water.
 * Cook in a furnace to dry.
@@ -134,7 +134,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 <img align="left" img src='https://i.imgur.com/uDSktu6.png' width='40'>
 
-#### Tropical Slimeball
+#### [Tropical Slimeball](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tropical-Slimeball)
 * Drops from Tropical Slimes.
 * Removes 3 hunger and restores 4 air bubbles. Does not affect Saturation.
 * Used to craft Tropical Slime Blocks.
@@ -142,7 +142,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 <img align="left" img src='https://i.imgur.com/otUvqsU.png' width='40'>
 
-#### Palm Boats
+#### [Palm Boat](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Boat)
 * A new boat type, crafted from Palm Planks.
 
 ### Mobs
