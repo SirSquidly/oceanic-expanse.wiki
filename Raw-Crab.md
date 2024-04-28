@@ -5,7 +5,7 @@ A Raw Crab is a food item that can be eaten or cooked into a Cooked Crab.
 
 ## Obtaining
 ### Mob Drops
-#### Lobsters
+#### Crabs
 Adult [Crabs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab) drop 1 raw lobster when killed. Each level of Looting adds 0-1 more raw crab. 
 
 ## Usage
