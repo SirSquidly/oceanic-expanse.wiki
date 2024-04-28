@@ -10,7 +10,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 <img align="left" img src='https://i.imgur.com/VTG577h.png' width='40'>
 
-#### Tropical Slime Block
+#### [Tropical Slime Block](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tropical-Slime-Block)
 * Pushes and pulls adjacent blocks, just like normal Slime Blocks.
 * Cannot be pulled by a Sticky Piston.
 * Has Momentum-Based collision, allowing fast entities to pass straight through.
@@ -19,7 +19,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 <img align="left" img src='https://i.imgur.com/o9obHNA.gif' width='60'>
 
-#### Prismarine Pot
+#### [Prismarine Pot](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Prismarine-Pot)
 * A new container, with 4 slots.
 * Crafted using 1 Pearl, and 7 Prismarine Shards.
 * Drops 3 (+ Fortune Level) to 7 Prismarine Shards when mined without Silk Touch.
@@ -29,7 +29,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 <img align="left" img src='https://i.imgur.com/5qG6tqK.gif' width='30'>
 
-#### Pickled Head
+#### [Pickled Head](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled-Head)
 * Outputs a comparator signal depending on weather. 3 in Rain, 7 in Thunder.
 * Changes appearance when wet.
 * Plays Drowned sounds when attached to a Noteblock.
