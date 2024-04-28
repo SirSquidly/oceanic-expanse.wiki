@@ -1,6 +1,6 @@
 <img src='https://i.imgur.com/leNboSb.png' width='100'>
 
-A Cooked Lobster is a food item that can be eaten or crafted into Lobster Bisque.
+A Cooked Lobster is a food item that can be eaten or crafted into [Lobster Bisque](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster-Bisque).
 
 
 ## Obtaining
@@ -18,7 +18,7 @@ For example, a size 10 lobster killed with Looting 3, while on fire, will drop 3
 Cooked Lobster restores 8 hunger and 12.8 saturation.
 
 ### Crafting Ingredient
-Cooked Lobster, 1 Crustacean Shell, 1 Milk Bucket, and 1 Bowl can be used to craft Lobster Bisque.
+Cooked Lobster, 1 Crustacean Shell, 1 Milk Bucket, and 1 Bowl can be used to craft [Lobster Bisque](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster-Bisque).
 
 ### Lobsters
 Cooked Lobster can be used to lead [Lobsters](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster), and can be given to or collected by Lobsters to [eat](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster#eating).
