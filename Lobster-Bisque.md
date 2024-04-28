@@ -4,7 +4,7 @@ Lobster Bisque is a food item.
 
 ## Obtaining
 ### Crafting
-Lobster Bisque can be crafted using [Cooked Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cooked-Lobster), 1 Crustacean Shell, 1 Milk Bucket, and 1 Bowl.
+Lobster Bisque can be crafted using a [Cooked Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cooked-Lobster), a [Crustacean Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crustacean-Shell), a Milk Bucket, and a Bowl.
 
 ## Usage
 ### Food
