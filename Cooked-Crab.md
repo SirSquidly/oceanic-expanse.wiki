@@ -1,6 +1,6 @@
 <img src='https://i.imgur.com/Yn4m6cW.png' width='100'>
 
-Cooked Crab is a food item that can be eaten or crafted into Crab Bisque.
+Cooked Crab is a food item that can be eaten or crafted into [Crab Bisque](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab-Bisque).
 
 
 ## Obtaining
@@ -16,7 +16,7 @@ Adult [Crabs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab) drop 1 co
 Cooked Crab restores 6 hunger and 7.2 saturation.
 
 ### Crafting Ingredient
-Cooked Crab, 1 Crustacean Shell, 1 Milk Bucket, and 1 Bowl can be used to craft Crab Bisque.
+Cooked Crab, 1 Crustacean Shell, 1 Milk Bucket, and 1 Bowl can be used to craft [Crab Bisque](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab-Bisque).
 
 ### Lobsters
 Cooked Crab can be used to lead [Lobsters](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster), and can be given to or collected by Lobsters to [eat](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster#eating).
