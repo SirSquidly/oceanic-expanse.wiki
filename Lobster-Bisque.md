@@ -12,7 +12,7 @@ Lobster Bisque restores 14 hunger and 22.4 saturation. This gives it the highest
 
 The bowl is returned to the player after being eaten, identically to the vanilla soups and stews.
 
-_If `enableBisqueMilkEffect` is set `true`, it also removes any status effects a Milk Bucket would._⁽¹⁾
+_It also removes any status effects a Milk Bucket would._⁽¹⁾
 
 ## History
 | Version | Changes |
@@ -22,4 +22,4 @@ _If `enableBisqueMilkEffect` is set `true`, it also removes any status effects a
 
 ***
 
-1. ↑ Non-Default config, starts disabled.
+1. ↑ Features are configurable.
