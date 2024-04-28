@@ -26,4 +26,4 @@ Cooked Lobster can be used to lead [Lobsters](https://github.com/SirSquidly/Ocea
 ## History
 | Version | Changes |
 | ------- | ------- |
-| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | <img src='https://i.imgur.com/leNboSb.png' width='30'> Added Raw Lobster. |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | <img src='https://i.imgur.com/leNboSb.png' width='30'> Added Cooked Lobster. |
