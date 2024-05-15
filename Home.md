@@ -53,49 +53,49 @@ Blocks:
 * [Palm Fence](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
 * [Palm Fence Gate](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
 * [Palm Door](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Planks)
-* Prismarine Pot
+* [Pickled Head](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled-Head)
+* [Prismarine Pot](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Prismarine-Pot)
 * [Shelly Sand](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Shelly-Sand)
 * [Sea Oats](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Oats)
 * [Sea Star](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Star)
 * Seagrass
 * [Sea Pickle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Pickle)
 * Smooth Nacre Block
-* Tropical Slime Block
+* [Tropical Slime Block](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tropical-Slime-Block)
 * [Turtle Egg](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle-Egg)
 * [Tube Sponge](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tube-Sponge)
 * [Underwater Torch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Underwater-Torch)
 
 Current Items:
 * [Barnacle Shells](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Barnacle-Shells)
-* Bleak Mulch
-* Conduit Charm
+* [Bleak Mulch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Bleak-Mulch)
+* [Conduit Charm](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit-Charm)
 * [Chlorine](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Chlorine)
 * [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch)
-* Cooked Crab
-* Cooked Lobster
-* Crab Bisque
+* [Cooked Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cooked-Crab)
+* [Cooked Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cooked-Lobster)
+* [Crab Bisque](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab-Bisque)
 * [Cracked Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Cracked-Coconut)
-* Crustacean Shell
+* [Crustacean Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crustacean-Shell)
 * [Dried Dulse](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Dulse)
 * [Dried Kelp](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Dried-Kelp)
 * [Glow Ink Sac](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Ink-Sac)
-* Glow Item Frame
+* [Glow Item Frame](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Glow-Item-Frame)
 * [Heart of the Sea](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heart-of-the-Sea)
 * [Heavy Boots](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Heavy-Boots)
-* Lobster Bisque
+* [Lobster Bisque](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Lobster-Bisque)
 * [Nautilus Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Nautilus-Shell)
-* Palm Boat
+* [Palm Boat](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Boat)
 * Pearl
-* Pickled Head
 * [Potion of the Turtle Master](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-the-turtle-master)
 * [Potion of Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Potions#potion-of-descent)
-* Raw Crab
-* Raw Lobster
+* [Raw Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Raw-Crab)
+* [Raw Lobster](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Raw-Lobster)
 * [Scute](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Scute)
 * [Spawn Bucket](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Spawn-Bucket)
-* Sponge Chunk
+* [Sponge Chunk](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sponge-Chunk)
 * [Trident](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Trident)
-* Tropical Slimeball
+* [Tropical Slimeball](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tropical-Slimeball)
 * [Turtle Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle-Shell)
 
 Generation:
