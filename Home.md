@@ -3,6 +3,8 @@
 Welcome to the Oceanic-Expanse wiki!
 Pages are still being updated for the new update, sorry for any delays!
 
+For details on content dropped in the most recent large update, check the [Version 1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) page!
+
 Mobs:
 * Baby Squid
 * Baby Glow Squid
