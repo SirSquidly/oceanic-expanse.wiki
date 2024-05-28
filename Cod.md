@@ -16,3 +16,9 @@ When outside of water, cod flop about randomly. After 20 seconds outside of wate
 
 ### Breeding
 Cod can be bred using any type of vanilla seeds.
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| 1.0.0 | Added Cod. |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Smoothened all animations, and added flopping animations. |
