@@ -55,7 +55,7 @@ When a baby turtle grows into an adult, it drops a [scute](https://github.com/Si
 | Version | Changes |
 | ------- | ------- |
 | 1.0.0 | Added Turtles. |
-| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Turtles render slightly larger when carrying an egg. |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Turtles now render slightly larger when carrying an egg. |
 
 ***
 1. ↑ Given list of predators is the default defined in the config. The config can be altered, adding or removing almost any mob.
