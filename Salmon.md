@@ -25,6 +25,12 @@ When feeding a Salmon using any breeding items, they will grow in size. This gro
 ## Entity Data
 * Size: The size of the Salmon and it's hitbox. This value is zero-based, so 0 is the smallest size.
 
+## History
+| Version | Changes |
+| ------- | ------- |
+| 1.0.0 | Added Salmon. |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Smoothened all animations, and added flopping animations. |
+
 ***
 1. ↑ Features are configurable.
 2. ↑ Non-Default config, starts disabled.
