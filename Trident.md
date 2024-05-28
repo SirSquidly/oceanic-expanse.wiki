@@ -23,7 +23,7 @@ Attacking a mob using the trident deals _9 melee damage_⁽¹⁾, and costs 1 du
 ### Ranged attack
 Holding the use key while holding a Trident charges it. When released at or near full charge, the trident exits the player's inventory, thrown through the air as a projectile.
 
-When a thrown trident impacts a mob, it deals _8 damage_⁽¹⁾ and costs 1 durability to the trident. After hitting a mob, it will bounce off.
+When a thrown trident impacts a mob, it deals _8 damage_⁽¹⁾ and costs 1 durability to the trident. After hitting a mob, it will bounce off. Thrown Tridents will pass through a mob if it is being ridden by the Trident's user.
 
 When a thrown trident lands on a block, it will stick into that block. A thrown trident will activate detectors like wooden buttons or pressure plates. It can be retrieved after. 
 
@@ -31,8 +31,12 @@ Tridents enchanted with [Loyalty](https://github.com/SirSquidly/Oceanic-Expanse/
 
 Tridents enchanted with [Channeling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Channeling) will strike a lightning bolt when impacting a mob or _Iron Bars_⁽¹⁾, if there is currently a thunderstorm.
 
+When powered, a dispenser can throw a trident in the direction it is facing. Dispensed Tridents still utilize their enchantments, such as Loyalty Tridents staying in the Dispenser.
+
 ### Magic/Riptide attack
 If the player use [Riptide](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Riptide) near a mob or another player, the trident deals throwing damage. Using riptide costs 1 durability, with an addition 1 durability per mob damaged. This damage bypasses shields.
+
+When a Riptide Trident is thrown from a dispenser, it's speed is multiplied by the level of Riptide, making it dramatically faster. _If enabled in config, a player can free throw a Riptide Trident by sneaking._
 
 ### Elytra
 A trident with the riptide enchantment can be used to propel a player using an elytra, but only if they are wet (exposed to rain, or in water).
@@ -50,6 +54,8 @@ Tridents also accept the vanilla enchantments:
 * Mending
 * Curse of Vanishing
 
+While other vanilla enchantments cannot be applied to the Trident in survival, the Trident can actually utilize them. This includes almost every Sword and Bow enchantment, such as Infinity Tridents creating clones, which break upon impact. These use the original enchantment formulas, and thus act the same as the vanilla enchantments.
+
 ## Entity Data
 * Returning: true if the trident is in the middle of returning to the user. It has no collision (to blocks or entites), when in this state.
 * Did_Lightning: If the trident has struck lightning. This is to make sure Channeling doesn't repeatedly strike.
@@ -59,6 +65,7 @@ Tridents also accept the vanilla enchantments:
 | Version | Changes |
 | ------- | ------- |
 | [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Tridents no longer breaks blocks in Creative Mode |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Tridents take damage when mining blocks or attacking mobs. Tridents no longer impact ridden mobs. Tridents can be shot from Dispensers. Tridents how have 1st and 3ed person animations. Tridents can utilize any vanilla enchantments. |
 
 ## Trivia
 * Due to the trident in this mod using an item to render, it is very easy for resource pack makers to alter the trident without needing to use optifine!
