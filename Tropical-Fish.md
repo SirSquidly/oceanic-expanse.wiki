@@ -69,7 +69,7 @@ _22 specific variants use unique names. These 22 are:_⁽²⁾
 | Version | Changes |
 | ------- | ------- |
 | 1.0.0 | Added Tropical Fish. |
-| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Smoothened all animations, and added flopping animations. |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Smoothed all animations, and added flopping animations. |
 
 ## Trivia
 * Originally, only Clownfish were actually planned to be made in the mod, with a model and unique texture made very early in the mods development. The rest of tropical fish were later added, because they are cool.
