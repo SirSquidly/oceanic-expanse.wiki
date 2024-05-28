@@ -41,6 +41,12 @@ Pufferfish will also never attack creepers, though they will inflate.
 ### Breeding
 Pufferfish can be bred using beetroot seeds, melon seeds, or carrots.
 
+## History
+| Version | Changes |
+| ------- | ------- |
+| 1.0.0 | Added Pufferfish. |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Smoothed all animations, and added flopping animations. |
+
 ## Trivia
 * Pufferfish were one of the first mobs added to the mod!
 
