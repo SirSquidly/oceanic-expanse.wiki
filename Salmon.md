@@ -29,7 +29,7 @@ When feeding a Salmon using any breeding items, they will grow in size. This gro
 | Version | Changes |
 | ------- | ------- |
 | 1.0.0 | Added Salmon. |
-| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Smoothened all animations, and added flopping animations. |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Smoothed all animations, and added flopping animations. |
 
 ***
 1. ↑ Features are configurable.
