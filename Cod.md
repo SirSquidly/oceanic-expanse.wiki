@@ -21,4 +21,4 @@ Cod can be bred using any type of vanilla seeds.
 | Version | Changes |
 | ------- | ------- |
 | 1.0.0 | Added Cod. |
-| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Smoothened all animations, and added flopping animations. |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Smoothed all animations, and added flopping animations. |
