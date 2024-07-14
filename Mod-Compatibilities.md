@@ -9,9 +9,11 @@ Compatibility between mods becomes complicated very fast, as varying standards a
 | Potion Descriptions | Compatable  | Descriptions are added for [Descent](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Descent#potion-descriptions) and [Conduit Power](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit-Power#potion-descriptions). |
 | RandomTweaks | Major Incompatibility | RandomTweaks alters squid spawning in ways that lead to excessive Drowned spawns. This cannot be fixed on Oceanic Expanse's end. |
 | Special AI | Fixable Incompatibility | Drowned will cause crashing, as they are automatically given the Door Breaking AI. Adding `oe:drowned 0.0 oe:pickled 0.0` to the `door_breaking` `mob_list` in the config fixes this issue. |
-| Trident | Compatable  | Trident adds animations to Oceanic Expanse's own Trident! Thank you [ji_GGO](https://www.curseforge.com/members/ji_ggo)! |
+| Trident | Major Incompatibility | Hard crash due to Trident trying to hook into Oceanic Expanse's Trident using Mixins. Versions below 1.1.0 are fully compatible. |
+| VanillaFix | Major Incompatibility | Hard crash when starting game, VanillaFix has major incompatibilities with various mods utilizing Mixins. |
 
 ## History
 | Version | Changes |
 | ------- | ------- |
 | [1.0.7](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.0.7) | Added Enchantment Descriptions, Potions Descriptions, and JEI support. |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Changes to the Trident's code lead to a major incompatibility with the Trident mod. |
