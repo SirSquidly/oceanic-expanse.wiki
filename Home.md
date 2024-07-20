@@ -17,7 +17,7 @@ Mobs:
 * [Salmon](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Salmon)
 * [Pufferfish](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pufferfish)
 * [Tropical Fish](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tropical-Fish)
-* Tropical Slime
+* [Tropical Slime](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tropical-Slime)
 * [Turtle](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Turtle)
 * [Pickled](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Pickled)
 
