@@ -161,7 +161,7 @@ It focused on adding additional deep sea/sea floor features such as [Lobsters](h
 
 <img align="left" img src='https://i.imgur.com/kT6zVM6.png' width='40'>
 
-#### Tropical Slime
+#### [Tropical Slime](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tropical-Slime)
 * A variant of Slime, spawning on the ocean floor of Slime Chunks.
 * Spawns at a Medium Size, with rare Large sizes only spawning based on Regional Difficulty.
 * Spawns a Tropical Fish on death.
