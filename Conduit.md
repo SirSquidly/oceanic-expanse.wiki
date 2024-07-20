@@ -48,7 +48,7 @@ The following information is attached to the Conduit when JEI is installed:
 
 
 ## Trivia
-* The Eye of the Sea in the Conduit is rendered using a separate entity, which exists only to be rendered by the conduit tile entity.
+* The [Eye of the Sea](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit-Eye) in the Conduit is rendered using a separate entity, which exists only to be rendered by the conduit tile entity.
 * The _Conduit Pulse_⁽¹⁾ feature came from me (mod dev) gaslighting myself because of a bad gif on the Minecraft Wiki ([link](https://minecraft.fandom.com/wiki/Conduit?file=Activated_conduit.gif#Gallery)).
 
 ***
