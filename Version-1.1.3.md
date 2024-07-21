@@ -1,4 +1,4 @@
-1.0.7 is a minor bug fix update for Oceanic Expanse, released on July 20, 2024, adding multiple new languages and 
+1.0.7 is a minor bug fix update for Oceanic Expanse, released on July 20, 2024, adding multiple new languages and multiple server bug fixes.
 
 ## Additions
 
