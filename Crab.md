@@ -18,6 +18,8 @@ If a crab is killed while holding a totem of undying, then the crab consumes the
 ## Behavior
 Crabs in water can step up a full block.
 
+As they are arthropods, Crabs are affected by the Bane of Arthropods enchantment.
+
 ### Attacking
 Crabs are neutral, but if a player or mob attacks one, they will attack, dealing 1 damage or the damage of whatever item they are holding. Immediately after attacking once, the crab will become neutral.
 
