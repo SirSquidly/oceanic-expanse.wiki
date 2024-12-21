@@ -20,6 +20,8 @@ For example, a size 10 lobster killed with Looting 3 will drop 3-6 Raw Lobster a
 ## Behavior
 Lobsters move at a slow speed, and are barely affected by the drag of water. Lobsters are neutral, retaliating when hurt, but only once.
 
+As they are arthropods, Lobsters are affected by the Bane of Arthropods enchantment.
+
 ### Eating
 Lobsters have 1 invisible item slot, being their Mainhand. Interacting with a lobster while holding any Fish, Kelp, Dried Kelp, Raw Crab, Cooked Crab, Raw Lobster, Cooked Lobster, or Crustacean Shell will give 1 to the lobster. Any of these items left on the floor for over 5 seconds near the lobster will also be collected. Lobsters will not seek out floor items.
 
