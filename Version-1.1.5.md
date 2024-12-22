@@ -2,6 +2,21 @@
 
 ## Changes
 
+### Blocks
+
+#### [Conduit](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conduit)
+* Changed Hardness and Blast Resistance to 3
+* Now drops when mined without a Pickaxe
+  * Pickaxe is still the assigned tool
+
+
+#### [Palm Log](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Log)
+* Can now be smelted into Charcoal
+
+
+#### [Palm Wood](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Wood)
+* Can now be smelted into Charcoal
+
 ### Mobs
 
 #### [Tropical Slime](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tropical-Slime)
