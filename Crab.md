@@ -1,13 +1,15 @@
-<img src='https://i.imgur.com/vpBXVsA.png' width='200'>
+<img src='https://i.imgur.com/GKa0nHE.png' width='200'>
 
-Crabs are neutral mobs. They dig up items from sand, which Players can barter fish for.
+Crabs are neutral mobs found on beaches which dig up items from sand, and are a source of Crab Meat and Crustacean Shells.
 
 ## Spawning
 Crabs spawn atop sand blocks in beach biomes, in groups of 1-5.
 
 ## Drops
 When killed, adult crabs drop:
+* 1 [Raw Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Raw-Crab)
 * 1–3 Exp when killed by a player or tamed wolf.
+* 1 [Crustacean Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crustacean-Shell) (10% chance)
 
 Like other baby animals, killing a baby crab yields no experience
 
@@ -16,38 +18,48 @@ Crabs drop any item they have dug up or picked up and are still holding.
 If a crab is killed while holding a totem of undying, then the crab consumes the totem and revives itself instead of dropping the totem.
 
 ## Behavior
-Crabs in water can step up a full block.
+Crabs in water can step up a full block. Occasionally, if underwater, they will release bubble particles from their mouth. This does not alter their oxygen level, as crabs can breathe underwater.
 
 As they are arthropods, Crabs are affected by the Bane of Arthropods enchantment.
 
 ### Attacking
-Crabs are neutral, but if a player or mob attacks one, they will attack, dealing 1 damage or the damage of whatever item they are holding. Immediately after attacking once, the crab will become neutral.
+Crabs are neutral, retaliating when hurt, but only once. While they normally deal 1 damage, this is overridden by held equipment (such as when holding a sword).
+
+### Breeding
+Crabs can be bred using Clownfish, making one of the crabs pregnant, similar to Turtles. The pregnant Crab then searches for a nearby Water Block, where it will then spawn the baby crab. The baby's color is random.
+
+### Dancing
+Crabs begin to dance if a music disc is inserted into a nearby jukebox, bobbing and spawning block particles. This is a reference to the Crab Rave meme.
+
+They will only dance if they are within 3 blocks of the Jukebox when the music disc is added, and will stop if they wander out of this range.
+
+## Crab Offering
+_Main page: [Crab Offering](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab-Offering)_
 
 ### Digging
-If an adult crab is standing on a sand-like material, such as gravel or sand, every game tick there is a 1⁄1000 chance the crab will dig. Doing this, a crab will obtain a random item from a loot table, which they will carry in their claw.
+Adult Crabs have a 1⁄1000 chance per tick to dig for an item when atop valid blocks. Digging takes 3 seconds, giving them a random item from the [chart](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab-Offering#digging-loot-tables), or removes the held item if they already have one.
 
-Dig Loot Table:
-| Item             | Weight | Chance |
-| ---------------- | ------ | ------ |
-| Flint | ⁸⁰⁄₄₈₀     | 16.67%     |
-| Map | ⁸⁰⁄₄₈₀     | 16.67%     |
-| Jungle Sapling| ⁸⁰⁄₄₈₀     | 16.67%    |
-| [Palm Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Sapling) | ⁸⁰⁄₄₈₀     | 16.67%     |
-| [Coconut](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Coconut) | ⁸⁰⁄₄₈₀     | 16.67%     |
-| Leather Boots | ¹⁰⁄₄₈₀     | 2.08%     |
-| Stick | ¹⁰⁄₄₈₀      | 2.08%     |
-| Rotten Flesh | ¹⁰⁄₄₈₀      | 2.08%     |
-| Bone | ¹⁰⁄₄₈₀     | 2.08%     |
-| Glass Bottle | ¹⁰⁄₄₈₀      | 2.08%     |
-| Paper | ¹⁰⁄₄₈₀     | 2.08%     |
-| Tripwire Hook | ⁵⁄₄₈₀      | 1.04%     |
-| Emerald | ⁵⁄₄₈₀      | 1.04%     |
-| Gold Nugget | ⁵⁄₄₈₀      | 1.04%     |
-| Enchanted Fishing Rod | ⁵⁄₄₈₀      | 1.04%     |
+If they have no item and wander atop a nonvalid block mid-animation, the digging is canceled. If a nearby player is holding a fish, they will not remove their held item by digging.
 
-If a crab digs while already holding an item, it will remove the item.
+### Eating
+Crabs holding an item will take and consume fish, either picking up dropped fish item or by a player using fish on them. After holding the fish for 3 seconds, they will come it and have a 50% chance to make them drop their held item. Consuming the fish restores as much of the crab's health as it would restore hunger points when eaten by the player.
 
-### Crab Bartering
-Crabs holding items can be traded with by picking up dropped fish, or by being right-clicked by the player with a fish. The crab will hold the fish for 3 seconds, then will eat the fish, and has a 50% chance to drop the held item. When eating the fish, the crab restores as much of their health as the fish would restore hunger points when eaten by the player
+If a player uses a fish a crab that has no held item, it will still take and eat the fish.
 
-If a player right-clicks a crab that has no items, the crab will still take and eat the fish.
+
+## History
+| Version | Changes |
+| ------- | ------- |
+| 1.0.0 | <img src='https://i.imgur.com/vpBXVsA.png' width='30'> Added Crabs. |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | <img src='https://i.imgur.com/GKa0nHE.png' width='30'> Overhauled Crabs. Tweaked the angle of the claws. Added 5 new variants depending on biome. Crabs now spawn in all vanilla Beaches. Crabs can be bred, and will deposit babies into water. Crabs now drop 0-1 Raw Crab and a 10% chance of a Crustacean Shell. Crabs raise their claws when angry. Crabs ambiently release bubbles when underwater. Crab Digging now gives items from separate loot tables depending on the dug block. Crabs no longer dig to remove an item if a nearby player is holding fish. |
+| 1.1.2 | Crabs now have equal path finding preference between land and water. |
+
+## Gallery
+
+### Renders
+
+| <img src='https://i.imgur.com/vpBXVsA.png' width='150'> |
+| :------------------------------------------------------ |
+| The crab model and texture, prior to version 1.1.0.     |
+
+
