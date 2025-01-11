@@ -1,4 +1,4 @@
-Offering is a feature that allows players to feed crabs to possibly obtain their held item.
+Offering is a feature that allows players to feed [crabs](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab) to possibly obtain their held item.
 
 ## Mechanics
 
@@ -12,6 +12,8 @@ If a player uses a fish a crab that has no held item, it will still take and eat
 
 
 ## Digging Loot tables⁽¹⁾
+_For the loot table prior to 1.1.0, see [Crab/Digging](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crab/a19d8363caa501bf8f0c92edd5c0363754af7e39#digging)_
+
 The block an adult crab finishes the digging animation atop determines which loot table they will pull from. 
 
 ### Gravel
@@ -67,6 +69,11 @@ The block an adult crab finishes the digging animation atop determines which loo
 | Gold Nugget | ⁵⁄₅₀     | 10%     |
 | Enchanted Stone Sword | ¹⁄₅₀     | 2%     |
 
+## History
+| Version | Changes |
+| ------- | ------- |
+| 1.0.0 | Added Crab Offering. |
+| [1.1.0](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Version-1.1.0) | Revamped the crab offering system with separate loot tables depending on the dug block, each with different items, and can be easily configured. |
 
 ***
 1. ↑ All valid dig blocks and their loot tables are defined in the config.
