@@ -1,6 +1,6 @@
 <img src='https://i.imgur.com/GKa0nHE.png' width='200'>
 
-Crabs are neutral mobs found on beaches which dig up items from sand, and are a source of Crab Meat and Crustacean Shells.
+Crabs are neutral mobs found on beaches which dig up items from sand, and are a source of [Raw Crab](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Raw-Crab) and [Crustacean Shell](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Crustacean-Shell).
 
 ## Spawning
 Crabs spawn atop sand blocks in beach biomes, in groups of 1-5.
