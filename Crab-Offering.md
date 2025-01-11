@@ -1,8 +1,11 @@
 Offering is a feature that allows players to feed crabs to possibly obtain their held item.
 
 ## Mechanics
+
+### Digging
 Adult crabs standing atop any valid blocks⁽¹⁾ have a 1⁄1000 chance every tick to dig for an item. After 3 seconds of digging, a random item from the relevant digging loot table is given to them in their main hand. If they already have a held item when digging, they will instead remove the item. If a crab without any held item wanders atop an unsupported block mid-animation, this will cancel the digging. Crabs holding items will not dig if a nearby player is holding a fish.
 
+### Eating
 Adult Crabs holding an item then can be offered to by picking up dropped fish, or by the player using a fish on them. The crab will hold the fish for 3 seconds, before consuming it, and has a 50% chance to drop the held item. Consuming the fish restores as much of the crab's health as it would restore hunger points when eaten by the player.
 
 If a player uses a fish a crab that has no held item, it will still take and eat the fish.
