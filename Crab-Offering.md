@@ -30,7 +30,7 @@ The block an adult crab finishes the digging animation atop determines which loo
 | Item             | Weight | Chance |
 | ---------------- | ------ | ------ |
 | Paper | ¹³⁄₅₀     | 26%     |
-| Palm Sapling | ¹³⁄₅₀     | 26%     |
+| [Palm Sapling](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Palm-Sapling) | ¹³⁄₅₀     | 26%     |
 | Stick | ⁹⁄₅₀     | 18%    |
 | Iron Nugget | ⁹⁄₅₀     | 18%     |
 | Gold Nugget | ⁵⁄₅₀     | 10%     |
@@ -50,11 +50,11 @@ The block an adult crab finishes the digging animation atop determines which loo
 ### Shelly Sand
 | Item             | Weight | Chance |
 | ---------------- | ------ | ------ |
-| Barnacle Shells | ¹³⁄₅₀     | 26%     |
-| Sea Star | ¹³⁄₅₀     | 26%     |
+| [Barnacle Shells](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Barnacle-Shells) | ¹³⁄₅₀     | 26%     |
+| [Sea Star](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Sea-Star) | ¹³⁄₅₀     | 26%     |
 | Glass Bottle | ⁹⁄₅₀     | 18%    |
-| Turtle Scute | ⁹⁄₅₀     | 18%     |
-| Conch | ⁵⁄₅₀     | 10%     |
+| [Turtle Scute](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Scute) | ⁹⁄₅₀     | 18%     |
+| [Conch](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Conch) | ⁵⁄₅₀     | 10%     |
 | Enchanted Bow | ¹⁄₅₀     | 2%     |
 
 ### Soul Sand
