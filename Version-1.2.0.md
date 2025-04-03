@@ -1,4 +1,4 @@
-<img align="right" img src='https://i.imgur.com/OaWvxJL.png' width='400'>
+<img align="right" img src='https://i.imgur.com/El2VCut.png' width='400'>
 
 Version 1.2.0, referred to as **Magic (and also Dolphins) Update**, is a major update for Oceanic Expanse released on April 2, 2025. 
 
@@ -209,6 +209,11 @@ It adds new uses for Pearls in Stagnants, Magic Conches, Underwater TNT, along w
 * Passively swim away from nearby Players.
 * Children inherit persistence from the primary parent.
 * Now faces their movement direction.
+
+<img align="left" img src='https://i.imgur.com/kT6zVM6.png' width='40'>
+
+#### [Tropical Slime](https://github.com/SirSquidly/Oceanic-Expanse/wiki/Tropical-Slime)
+* Immune to evaporating when under the effect of Fire Resistance.
 
 <img align="left" img src='https://i.imgur.com/MqnrncA.png' width='40'>
 
